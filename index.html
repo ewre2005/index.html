@@ -1,0 +1,4069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SRIC | Chhattisgarh Swami Vivekanand Technical University, Bhilai</title>
+
+<meta name="description"
+content="Sponsored Research and Industrial Consultancy Cell, Chhattisgarh Swami Vivekanand Technical University, Bhilai">
+
+<style>
+.about-text p,
+.info-card p,
+.service-card p,
+.panel-description,
+.contact-card p {
+    text-align: justify;
+}
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Segoe UI",Arial,Helvetica,sans-serif;
+    color:#222;
+    background:#f5f7fa;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+img{
+    max-width:100%;
+}
+
+.container{
+    width:92%;
+    max-width:1400px;
+    margin:auto;
+}
+
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.topbar{
+    background:#082c57;
+    color:#fff;
+    font-size:13px;
+    padding:7px 4%;
+}
+
+.topbar-inner{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+}
+
+.top-links{
+    display:flex;
+    gap:18px;
+}
+
+.top-links a:hover{
+    color:#ffd15c;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.header{
+    background:#fff;
+    padding:15px 4%;
+    border-bottom:1px solid #ddd;
+}
+
+.header-inner{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.logo{
+    width:82px;
+    height:82px;
+    object-fit:contain;
+    border-radius:10%;
+}
+
+.brand h1{
+    font-size:25px;
+    color:#082c57;
+    margin-bottom:2px;
+}
+
+.brand h2{
+    font-size:18px;
+    font-weight:600;
+    color:#555;
+}
+
+.brand p{
+    color:#777;
+    font-size:13px;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.navbar{
+    background:#123f73;
+    color:#fff;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.nav-inner{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+}
+
+.nav-links{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.nav-links a{
+    display:block;
+    padding:14px 17px;
+    font-size:14px;
+    transition:.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    background:#e4a400;
+    color:#fff;
+}
+
+.menu-btn{
+    display:none;
+    border:0;
+    background:none;
+    color:#fff;
+    font-size:25px;
+    cursor:pointer;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero{
+    min-height:390px;
+    background:
+        linear-gradient(
+            rgba(5,37,73,.84),
+            rgba(12,74,125,.82)
+        ),
+        linear-gradient(135deg,#123f73,#0a6ca8);
+    color:#fff;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    max-width:1400px;
+    width:92%;
+    margin:auto;
+}
+
+.hero-tag{
+    display:inline-block;
+    border:1px solid rgba(255,255,255,.5);
+    padding:7px 15px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:18px;
+}
+
+.hero h1{
+    font-size:44px;
+    line-height:1.2;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:800px;
+    color:#e9f2fb;
+    font-size:17px;
+}
+
+.hero-buttons{
+    margin-top:25px;
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-block;
+    padding:11px 20px;
+    border-radius:5px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    border:1px solid transparent;
+}
+
+.btn-primary{
+    background:#e4a400;
+    color:#fff;
+}
+
+.btn-primary:hover{
+    background:#c88e00;
+}
+
+.btn-outline{
+    border-color:#fff;
+    color:#fff;
+}
+
+.btn-outline:hover{
+    background:#fff;
+    color:#123f73;
+}
+
+
+/* =========================================================
+   SECTION
+========================================================= */
+
+section{
+    scroll-margin-top:70px;
+}
+
+.section{
+    padding:65px 0;
+}
+
+.section-light{
+    background:#fff;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:38px;
+}
+
+.section-title .small-title{
+    color:#e0a000;
+    font-size:13px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.section-title h2{
+    color:#092f5b;
+    font-size:31px;
+    margin:5px 0 10px;
+}
+
+.section-title p{
+    color:#6d7379;
+    max-width:800px;
+    margin:auto;
+}
+
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr;
+    gap:35px;
+    align-items:start;
+}
+
+.about-text{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 3px 16px rgba(0,0,0,.07);
+}
+
+.about-text h3{
+    color:#092f5b;
+    margin-bottom:14px;
+    font-size:23px;
+}
+
+.about-text p{
+    margin-bottom:13px;
+    color:#555;
+}
+
+.about-list{
+    list-style:none;
+    margin-top:20px;
+}
+
+.about-list li{
+    padding:10px 0 10px 28px;
+    border-bottom:1px solid #eee;
+    position:relative;
+}
+
+.about-list li:before{
+    content:"✓";
+    position:absolute;
+    left:0;
+    color:#e0a000;
+    font-weight:bold;
+}
+
+.about-side{
+    display:grid;
+    gap:17px;
+}
+
+.info-card{
+    background:#fff;
+    padding:22px;
+    border-radius:10px;
+    box-shadow:0 3px 16px rgba(0,0,0,.07);
+    border-left:4px solid #123f73;
+}
+
+.info-card h4{
+    color:#092f5b;
+    margin-bottom:6px;
+}
+
+.info-card p{
+    color:#666;
+    font-size:14px;
+}
+
+
+/* =========================================================
+   STATS
+========================================================= */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.stat-card{
+    background:#fff;
+    border-radius:10px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 3px 15px rgba(0,0,0,.07);
+    border-top:4px solid #123f73;
+}
+
+.stat-icon{
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.stat-number{
+    font-size:29px;
+    font-weight:700;
+    color:#092f5b;
+}
+
+.stat-label{
+    color:#777;
+    font-size:14px;
+}
+
+.stat-note{
+    color:#999;
+    font-size:11px;
+    margin-top:3px;
+}
+
+
+/* =========================================================
+   PROJECT SECTION
+========================================================= */
+
+.project-summary{
+    margin-bottom:30px;
+}
+
+.panel{
+    background:#fff;
+    border-radius:10px;
+    padding:27px;
+    box-shadow:0 3px 15px rgba(0,0,0,.07);
+    margin-bottom:30px;
+}
+
+.panel-title{
+    color:#092f5b;
+    font-size:22px;
+    margin-bottom:6px;
+}
+
+.panel-description{
+    color:#777;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+
+/* =========================================================
+   CHART
+========================================================= */
+
+.chart-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    margin-bottom:18px;
+}
+
+.chart-select{
+    padding:9px 12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    background:#fff;
+}
+
+.chart-container{
+    height:410px;
+    position:relative;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.table-responsive{
+    overflow-x:auto;
+}
+
+.project-table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:1050px;
+}
+
+.project-table th{
+    background:#123f73;
+    color:#fff;
+    padding:12px 10px;
+    text-align:left;
+    font-size:13px;
+    position:sticky;
+    top:0;
+}
+
+.project-table td{
+    padding:11px 10px;
+    border-bottom:1px solid #e5e8ec;
+    vertical-align:top;
+    font-size:13px;
+}
+
+.project-table tbody tr:hover{
+    background:#f1f6fb;
+}
+
+.project-table tfoot th{
+    background:#e9eef5;
+    color:#092f5b;
+}
+
+.amount{
+    text-align:right;
+    white-space:nowrap;
+}
+
+.center{
+    text-align:center;
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.database-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.filters{
+    display:flex;
+    gap:9px;
+    flex-wrap:wrap;
+}
+
+.search-box,
+.year-select{
+    border:1px solid #ccd4dd;
+    border-radius:5px;
+    padding:10px 12px;
+    background:#fff;
+}
+
+.search-box{
+    width:310px;
+    max-width:100%;
+}
+
+.project-count{
+    color:#777;
+    font-size:13px;
+    margin:15px 0;
+}
+
+
+/* =========================================================
+   SERVICES
+========================================================= */
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.service-card{
+    background:#fff;
+    border-radius:10px;
+    padding:27px;
+    box-shadow:0 3px 15px rgba(0,0,0,.07);
+    transition:.25s;
+}
+
+.service-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 7px 22px rgba(0,0,0,.12);
+}
+
+.service-icon{
+    font-size:32px;
+    margin-bottom:12px;
+}
+
+.service-card h3{
+    color:#092f5b;
+    margin-bottom:8px;
+}
+
+.service-card p{
+    color:#666;
+    font-size:14px;
+}
+
+
+/* =========================================================
+   PROCESS
+========================================================= */
+
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.process-card{
+    background:#fff;
+    border-radius:10px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 3px 15px rgba(0,0,0,.07);
+}
+
+.process-number{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#123f73;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 14px;
+    font-weight:bold;
+}
+
+.process-card h3{
+    color:#092f5b;
+    font-size:18px;
+    margin-bottom:7px;
+}
+
+.process-card p{
+    color:#666;
+    font-size:13px;
+}
+
+
+/* =========================================================
+   NOTICES
+========================================================= */
+
+.notice-grid{
+    display:grid;
+    grid-template-columns:1.3fr 1fr;
+    gap:25px;
+}
+
+.notice-list{
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 3px 15px rgba(0,0,0,.07);
+}
+
+.notice-item{
+    padding:17px 20px;
+    border-bottom:1px solid #eee;
+    display:flex;
+    gap:15px;
+}
+
+.notice-item:last-child{
+    border-bottom:0;
+}
+
+.notice-date{
+    min-width:70px;
+    text-align:center;
+    background:#edf3f8;
+    color:#123f73;
+    padding:7px;
+    border-radius:5px;
+    font-weight:bold;
+    font-size:12px;
+}
+
+.notice-content h4{
+    color:#092f5b;
+    font-size:15px;
+    margin-bottom:3px;
+}
+
+.notice-content p{
+    color:#777;
+    font-size:12px;
+}
+
+
+/* =========================================================
+   DOWNLOADS
+========================================================= */
+
+.download-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.download-item{
+    background:#fff;
+    padding:18px 20px;
+    border-radius:8px;
+    box-shadow:0 3px 12px rgba(0,0,0,.06);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+}
+
+.download-item h4{
+    color:#092f5b;
+    font-size:15px;
+}
+
+.download-item p{
+    color:#777;
+    font-size:12px;
+}
+
+.download-btn{
+    background:#123f73;
+    color:#fff;
+    padding:8px 13px;
+    border-radius:5px;
+    font-size:12px;
+    white-space:nowrap;
+}
+
+.download-btn:hover{
+    background:#e0a000;
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.contact-card{
+    background:#fff;
+    padding:28px;
+    border-radius:10px;
+    box-shadow:0 3px 15px rgba(0,0,0,.07);
+}
+
+.contact-card h3{
+    color:#092f5b;
+    margin-bottom:18px;
+}
+
+.contact-row{
+    display:flex;
+    gap:15px;
+    margin-bottom:18px;
+}
+
+.contact-icon{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#edf3f8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+}
+
+.contact-row h4{
+    color:#123f73;
+    font-size:14px;
+}
+
+.contact-row p{
+    color:#666;
+    font-size:13px;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer{
+    background:#071f3c;
+    color:#fff;
+    padding:45px 0 20px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:30px;
+}
+
+.footer-col h3{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.footer-col p,
+.footer-col li{
+    color:#cbd8e5;
+    font-size:13px;
+}
+
+.footer-col ul{
+    list-style:none;
+}
+
+.footer-col li{
+    padding:6px 0;
+}
+
+.footer-col li a:hover{
+    color:#ffd15c;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.15);
+    margin-top:30px;
+    padding-top:18px;
+    text-align:center;
+    color:#aebdcc;
+    font-size:12px;
+}
+
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+
+#topButton{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:43px;
+    height:43px;
+    border:0;
+    border-radius:50%;
+    background:#e0a000;
+    color:#fff;
+    cursor:pointer;
+    display:none;
+    z-index:1000;
+    font-size:20px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:1100px){
+
+    .stats{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .service-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .process-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .footer-grid{
+        grid-template-columns:2fr 1fr 1fr;
+    }
+
+}
+
+@media(max-width:800px){
+
+    .topbar-inner{
+        flex-direction:column;
+        gap:5px;
+    }
+
+    .menu-btn{
+        display:block;
+        margin-left:auto;
+    }
+
+    .nav-inner{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+        flex-direction:column;
+    }
+
+    .nav-links.show{
+        display:flex;
+    }
+
+    .nav-links a{
+        border-top:1px solid rgba(255,255,255,.1);
+    }
+
+    .hero{
+        min-height:350px;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .about-grid,
+    .notice-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .download-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .top-links{
+        display:none;
+    }
+
+    .header-inner{
+        gap:12px;
+    }
+
+    .logo{
+        width:62px;
+        height:62px;
+    }
+
+    .brand h1{
+        font-size:18px;
+    }
+
+    .brand h2{
+        font-size:14px;
+    }
+
+    .brand p{
+        font-size:10px;
+    }
+
+    .hero h1{
+        font-size:27px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    .section{
+        padding:45px 0;
+    }
+
+    .section-title h2{
+        font-size:25px;
+    }
+
+    .stats,
+    .service-grid,
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .chart-container{
+        height:320px;
+    }
+
+    .chart-header{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .database-header{
+        align-items:stretch;
+    }
+
+    .search-box{
+        width:100%;
+    }
+
+    .filters{
+        flex-direction:column;
+    }
+
+    .year-select{
+        width:100%;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+
+
+/* =========================================================
+   COLLAPSIBLE SUBJECT MATTER EXPERT SECTION
+========================================================= */
+.expert-section-toggle{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:8px 0 0;
+}
+
+.expert-toggle-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    border:1px solid #123f73;
+    background:#123f73;
+    color:#fff;
+    padding:11px 20px;
+    border-radius:6px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.2s ease;
+}
+
+.expert-toggle-btn:hover{
+    background:#e0a000;
+    border-color:#e0a000;
+}
+
+.expert-toggle-icon{
+    display:inline-block;
+    font-size:16px;
+    line-height:1;
+    transition:transform .25s ease;
+}
+
+.expert-toggle-btn[aria-expanded="true"] .expert-toggle-icon{
+    transform:rotate(180deg);
+}
+
+.expert-directory-wrap{
+    display:none;
+    animation:expertReveal .25s ease;
+}
+
+.expert-directory-wrap.is-open{
+    display:block;
+}
+
+@keyframes expertReveal{
+    from{opacity:0;transform:translateY(-8px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+/* =========================================================
+   INTEGRATED SUBJECT MATTER EXPERT DIRECTORY
+========================================================= */
+
+.expert-directory-wrap{
+    margin-top:30px;
+}
+
+.expert-summary{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:14px;
+    margin-bottom:28px;
+}
+
+.expert-stat{
+    background:#fff;
+    border:1px solid #dce5ee;
+    border-radius:10px;
+    padding:17px 10px;
+    text-align:center;
+    box-shadow:0 3px 15px rgba(0,0,0,.07);
+    border-top:4px solid #123f73;
+}
+
+.expert-stat strong{
+    display:block;
+    font-size:27px;
+    color:#092f5b;
+}
+
+.expert-stat span{
+    font-size:11px;
+    color:#777;
+    font-weight:700;
+}
+
+.expert-search{
+    width:100%;
+    padding:13px 15px;
+    border:1px solid #ccd4dd;
+    border-radius:6px;
+    background:#fff;
+    outline:none;
+    margin-bottom:24px;
+    font-size:14px;
+}
+
+.expert-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.expert-card{
+    background:#fff;
+    border:1px solid #dce5ee;
+    border-radius:12px;
+    box-shadow:0 3px 15px rgba(0,0,0,.07);
+    overflow:hidden;
+}
+
+.expert-card-top{
+    display:flex;
+    gap:17px;
+    align-items:center;
+    padding:22px;
+    border-bottom:1px solid #dce5ee;
+    background:linear-gradient(180deg,#fafdff,#fff);
+}
+
+.expert-photo{
+    width:82px!important;
+    height:82px!important;
+    min-width:82px!important;
+    max-width:82px!important;
+    min-height:82px!important;
+    max-height:82px!important;
+    flex:0 0 82px!important;
+    border-radius:30%;
+    overflow:hidden;
+    background:#f5f5f5;
+}
+
+.expert-photo img{
+    width:100%!important;
+    height:100%!important;
+    max-width:100%!important;
+    max-height:100%!important;
+    object-fit:cover;
+    display:block;
+}
+
+.expert-card-top h3{
+    color:#092f5b;
+    font-size:19px;
+    line-height:1.3;
+}
+
+.expert-designation{
+    font-size:13px;
+    color:#65778a;
+}
+
+.expert-card-body{
+    padding:21px;
+}
+
+.expert-department{
+    font-size:13px;
+    color:#506476;
+    margin-bottom:15px;
+}
+
+.expert-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin-bottom:18px;
+}
+
+.expert-tag{
+    background:#eef5fb;
+    color:#1d6fa5;
+    padding:5px 9px;
+    border-radius:20px;
+    font-size:10px;
+    font-weight:700;
+}
+
+.expert-project-mini{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:7px;
+    margin-bottom:18px;
+}
+
+.expert-project-mini div{
+    background:#f6f9fc;
+    border-radius:8px;
+    text-align:center;
+    padding:9px 3px;
+}
+
+.expert-project-mini strong{
+    display:block;
+    color:#092f5b;
+    font-size:18px;
+}
+
+.expert-project-mini span{
+    font-size:9px;
+    color:#65778a;
+}
+
+.expert-publication-mini{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:6px;
+    margin-bottom:18px;
+}
+
+.expert-publication-mini span{
+    background:#f5f5f5;
+    border:1px solid #dce5ee;
+    padding:7px;
+    border-radius:7px;
+    text-align:center;
+    font-size:10px;
+    color:#65778a;
+}
+
+.expert-view-btn{
+    width:100%;
+    border:0;
+    background:#123f73;
+    color:#fff;
+    padding:11px;
+    border-radius:6px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.expert-view-btn:hover{
+    background:#e4a400;
+}
+
+.expert-no-results{
+    text-align:center;
+    color:#65778a;
+    padding:30px;
+    background:#fff;
+    border:1px solid #dce5ee;
+    border-radius:10px;
+    grid-column:1/-1;
+}
+
+/* Expert profile modal */
+.expert-modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:2000;
+    background:rgba(10,30,50,.68);
+    padding:18px;
+    overflow:auto;
+}
+
+.expert-modal.active{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.expert-modal-box{
+    position:relative;
+    width:min(980px,100%);
+    max-height:94vh;
+    overflow:auto;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 25px 70px rgba(0,0,0,.3);
+}
+
+.expert-modal-head{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:27px;
+    background:linear-gradient(135deg,#123f73,#0a6ca8);
+    color:#fff;
+}
+
+.expert-modal-photo{
+    width:96px!important;
+    height:96px!important;
+    min-width:96px!important;
+    max-width:96px!important;
+    min-height:96px!important;
+    max-height:96px!important;
+    flex:0 0 96px!important;
+    border-radius:50%;
+    overflow:hidden;
+    background:#f5f5f5;
+    border:4px solid rgba(255,255,255,.45);
+}
+
+.expert-modal-photo img{
+    width:100%!important;
+    height:100%!important;
+    max-width:100%!important;
+    max-height:100%!important;
+    object-fit:cover;
+    display:block;
+}
+
+.expert-modal-head h2{
+    font-size:25px;
+    line-height:1.25;
+}
+
+.expert-modal-head p{
+    font-size:13px;
+    color:#e7f1fa;
+}
+
+.expert-close{
+    position:absolute;
+    right:14px;
+    top:12px;
+    width:36px;
+    height:36px;
+    border:0;
+    border-radius:50%;
+    background:rgba(255,255,255,.17);
+    color:#fff;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.expert-modal-content{
+    padding:25px;
+}
+
+.expert-contact-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:20px;
+}
+
+.expert-contact-item{
+    background:#f5f8fc;
+    border:1px solid #dce5ee;
+    padding:8px 11px;
+    border-radius:6px;
+    font-size:12px;
+}
+
+.expert-detail-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+
+.expert-detail-section{
+    border:1px solid #dce5ee;
+    border-radius:8px;
+    padding:17px;
+}
+
+.expert-detail-section h3{
+    font-size:15px;
+    color:#092f5b;
+    padding-bottom:7px;
+    margin-bottom:10px;
+    border-bottom:2px solid #eef3f7;
+}
+
+.expert-detail-section ul{
+    padding-left:18px;
+}
+
+.expert-detail-section li{
+    font-size:12px;
+    margin:6px 0;
+}
+
+.expert-project-total{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:7px;
+}
+
+.expert-project-total div{
+    background:#f6f9fc;
+    border-radius:8px;
+    text-align:center;
+    padding:10px 3px;
+}
+
+.expert-project-total strong{
+    display:block;
+    color:#092f5b;
+    font-size:19px;
+}
+
+.expert-project-total span{
+    font-size:9px;
+    color:#65778a;
+}
+
+.expert-publication-list{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:7px;
+}
+
+.expert-publication-item{
+    background:#f5f5f5;
+    border:1px solid #dce5ee;
+    border-radius:7px;
+    padding:10px;
+    text-align:center;
+}
+
+.expert-publication-item strong{
+    display:block;
+    font-size:19px;
+    color:#092f5b;
+}
+
+.expert-publication-item span{
+    font-size:10px;
+    color:#65778a;
+}
+
+.expert-profile-link{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:50px;
+    height:50px;
+    padding:0;
+    background:#f5f5f5;
+    border:1px solid #dce5ee;
+    border-radius:7px;
+    color:#1d6fa5;
+    text-decoration:none;
+    font-size:25px;
+    font-weight:700;
+    margin-right:7px;
+}
+
+@media(max-width:1100px){
+    .expert-summary{grid-template-columns:repeat(3,1fr)}
+}
+
+@media(max-width:850px){
+    .expert-grid{grid-template-columns:1fr}
+}
+
+@media(max-width:600px){
+    .expert-summary{grid-template-columns:repeat(2,1fr)}
+    .expert-detail-grid{grid-template-columns:1fr}
+    .expert-modal-head{padding:22px 17px}
+    .expert-modal-head h2{font-size:20px}
+    .expert-modal-content{padding:17px}
+    .expert-project-mini{grid-template-columns:repeat(2,1fr)}
+}
+
+</style>
+
+<!-- Revenue Created: Net Fee / Charges (₹) is summed across the Project Database. -->
+<!-- Total Projects is sourced from Project Database; it is not summed from expert profile project statistics. -->
+<!-- Expert statistic: Departments = number of unique departments represented by experts; calculated dynamically. -->
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<style id="sric-collapsible-projects">
+.project-collapse-wrap{margin-top:10px}
+.project-collapse-btn{
+    width:100%; display:flex; align-items:center; justify-content:space-between;
+    gap:15px; border:1px solid #d7e0ea; background:#fff; color:#092f5b;
+    padding:15px 18px; border-radius:8px; cursor:pointer; font-weight:700;
+    font-size:15px; box-shadow:0 3px 12px rgba(0,0,0,.05); text-align:left;
+}
+.project-collapse-btn:hover{background:#f4f8fc}
+.project-collapse-icon{font-size:18px; transition:transform .2s}
+.project-collapse-btn[aria-expanded="true"] .project-collapse-icon{transform:rotate(180deg)}
+.project-collapse-panel{display:none; margin-top:16px}
+.project-collapse-panel.open{display:block}
+@media(max-width:600px){
+  .project-collapse-btn{font-size:14px;padding:13px 14px}
+}
+</style>
+
+
+<style id="latest-circular-highlight">
+.latest-circular-item{
+    position:relative;
+    border-left:4px solid #e0a000 !important;
+    background:linear-gradient(90deg,#fff8df,#fff) !important;
+    animation:latestCircularPulse 1.7s ease-in-out infinite;
+}
+.latest-circular-badge{
+    display:inline-block;
+    margin-left:8px;
+    padding:2px 7px;
+    border-radius:12px;
+    background:#d71920;
+    color:#fff;
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:.4px;
+    vertical-align:middle;
+    animation:latestCircularBlink 1s steps(2,start) infinite;
+}
+@keyframes latestCircularPulse{
+    0%,100%{box-shadow:0 0 0 rgba(224,160,0,0)}
+    50%{box-shadow:0 0 12px rgba(224,160,0,.28)}
+}
+@keyframes latestCircularBlink{
+    0%,49%{opacity:1}
+    50%,100%{opacity:.35}
+}
+@media (prefers-reduced-motion:reduce){
+    .latest-circular-item,.latest-circular-badge{animation:none}
+}
+</style>
+
+
+<style id="sric-expert-stats-center">
+.expert-stats{
+    display:flex !important;
+    justify-content:center !important;
+    align-items:stretch !important;
+    text-align:center !important;
+    flex-wrap:wrap !important;
+    gap:16px !important;
+}
+.expert-stat{
+    text-align:center !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+}
+.expert-stat strong,
+.expert-stat span{
+    text-align:center !important;
+}
+</style>
+
+
+<style id="sric-expert-section-center">
+/* Center the complete Subject Matter Experts block */
+#experts .container,
+#subjectMatterExperts .container,
+.expert-section .container{
+    margin-left:auto !important;
+    margin-right:auto !important;
+}
+
+#experts .expert-content,
+#subjectMatterExperts .expert-content,
+.expert-section .expert-content{
+    width:100% !important;
+    margin-left:auto !important;
+    margin-right:auto !important;
+}
+
+#experts .expert-stats,
+#subjectMatterExperts .expert-stats,
+.expert-section .expert-stats{
+    width:100% !important;
+    max-width:1120px !important;
+    margin-left:auto !important;
+    margin-right:auto !important;
+    justify-content:center !important;
+}
+
+#experts .expert-search,
+#subjectMatterExperts .expert-search,
+.expert-section .expert-search{
+    display:block !important;
+    width:100% !important;
+    max-width:1120px !important;
+    margin-left:auto !important;
+    margin-right:auto !important;
+}
+
+#experts .expert-grid,
+#subjectMatterExperts .expert-grid,
+.expert-section .expert-grid{
+    width:100% !important;
+    max-width:1120px !important;
+    margin-left:auto !important;
+    margin-right:auto !important;
+}
+
+#experts .expert-toggle,
+#subjectMatterExperts .expert-toggle,
+.expert-section .expert-toggle{
+    display:flex !important;
+    width:max-content !important;
+    margin-left:auto !important;
+    margin-right:auto !important;
+}
+</style>
+
+</head>
+
+<body>
+
+
+<!-- =========================================================
+     TOP BAR
+========================================================= -->
+
+<div class="topbar">
+
+    <div class="topbar-inner">
+
+        <div>
+            Chhattisgarh Swami Vivekanand Technical University, Bhilai (C.G.)
+        </div>
+
+        <div class="top-links">
+            <a href="https://csvtu.ac.in/" target="_blank">CSVTU Website</a>
+            
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="header">
+
+    <div class="header-inner">
+
+        <img
+            class="logo"
+            src="https://tse2.mm.bing.net/th/id/OIP.T-s3YP-nfV1uBmdPrayQiAHaHm?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+            onerror="this.style.display='none'"
+        >
+
+        <div class="brand">
+
+            <h1>
+               Sponsored Research & Industrial Consultancy Cell 
+            </h1>
+
+            <h2>
+               Chhattisgarh Swami Vivekanand Technical University 
+            </h2>
+
+
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     NAVIGATION
+========================================================= -->
+
+<nav class="navbar">
+
+    <div class="nav-inner">
+
+        <button
+            class="menu-btn"
+            onclick="toggleMenu()"
+            aria-label="Open Menu"
+        >
+            ☰
+        </button>
+
+        <div class="nav-links" id="navLinks">
+
+            <a href="#home" >
+                Home
+            </a>
+
+            <a href="#about">
+                About SRIC
+            </a>
+
+           <a href="#services">
+                Technical Services
+            </a>
+<a href="#sponsored">
+                Our Experts
+            </a>
+ <a href="#projects">
+                Research & Consultancy
+            </a>
+
+            
+
+            
+
+            <a href="#notices">
+                Notices
+            </a>
+
+            <a href="#downloads">
+                Downloads
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+SRIC CELL       •     CSVTU  
+        </span>
+
+        <h1>
+            Sponsored Research &
+            Industrial Consultancy
+        </h1>
+
+   <p style="text-align:justify; text-justify:inter-word;">
+            A dedicated institutional wing at Chhattisgarh Swami Vivekanand Technical University, Bhilai, fostering research, innovation, sponsored projects, technical consultancy, technical services, and industry–university collaboration through effective management of research initiatives and strategic partnerships.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn btn-primary">
+                View Projects
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Contact SRIC
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     ABOUT SRIC
+========================================================= -->
+
+<section id="about" class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="small-title">
+                About the Cell
+            </div>
+
+            <h2>
+                Sponsored Research & Industrial Consultancy Cell
+            </h2>
+
+
+        </div>
+
+
+        <div class="about-grid">
+
+            <div class="about-text">
+
+                <h3>
+                    About SRIC, CSVTU
+                </h3>
+
+                <p>
+                   In accordance with the provisions of CSVTU Act. No. 25 of 2004, Chapter 2, Clouse 4(e),
+and being the only state government technical university in the state of Chhattisgarh, CSVTU
+Bhilai has established “Sponsored Research and Industrial Consultancy (SRIC)” cell. The SRIC
+                    Cell of the University
+                    facilitates research and consultancy activities involving
+                    the University, government departments, public sector
+                    organizations, industries and other external agencies.
+                </p>
+
+                <p>
+                    The Cell supports faculty members, scientific,
+                    technical experts and project teams in preparation,
+                    coordination, execution and documentation of research
+                    and consultancy assignments.
+                </p>
+
+                <p>
+                    
+
+SRIC activities are intended to strengthen the University's contribution towards applied research, technology development, engineering design and analysis, technical assessment, advanced mapping and surveying, GIS and geospatial technologies, environmental and sustainability studies, water resources and hydrology, structural and infrastructure assessment, materials testing and characterization, renewable energy and energy systems, information technology, artificial intelligence and data analytics, electronics and communication, industrial automation and instrumentation, mechanical and manufacturing engineering, transportation and urban infrastructure, disaster management, and other specialized technical and interdisciplinary services.
+
+
+                </p>
+
+
+
+            </div>
+
+
+            <div class="about-side">
+
+                <div class="info-card">
+
+                    <h4>
+                        Research Support
+                    </h4>
+
+                    <p>
+                        Support for preparation, processing and execution
+                        of sponsored research and externally funded projects.
+                    </p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h4>
+                        Consultancy Support
+                    </h4>
+
+                    <p>
+                        Coordination of technical consultancy assignments
+                        received from government departments, PSUs,
+                        industries and institutions.
+                    </p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h4>
+                        Technical Expertise
+                    </h4>
+
+                    <p>
+                        Engineering & Infrastructure, Computer Science & IT, Environmental Studies,
+                        Testing & Quality Assurance, and
+                        Research & Innovation.
+                    </p>
+
+                </div>
+
+                <div class="info-card">
+
+                    <h4>
+                        Institutional Collaboration
+                    </h4>
+
+                    <p>
+                        Promoting university–industry and university–government
+                        collaboration through technical and research projects.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     TECHNICAL SERVICES
+========================================================= -->
+
+<section id="services" class="section section-light">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="small-title">
+                Technical Expertise
+            </div>
+
+            <h2>
+                Consultancy Services
+            </h2>
+
+            <p>
+                Domains of Research, Consultancy & Technical Expertise
+            </p>
+
+        </div>
+
+
+        <div class="service-grid">
+
+            <div class="service-card">
+
+                <div class="service-icon">🗺️</div>
+
+                <h3>
+                    Spatial Data & Infrastructure Planning
+                </h3>
+
+                <p>
+                    GIS • Spatial Analysis • Asset Mapping • Urban Planning • Infrastructure Development • Decision Support
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🚁</div>
+
+                <h3>
+                    Precision Aerial Mapping
+                </h3>
+
+                <p>
+                    Aerial mapping • Photogrammetry • 3D Surveying •
+                    DSM/DTM based terrain modelling • Geospatial analysis
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">📐</div>
+
+                <h3>
+                    Advanced Surveying
+                </h3>
+
+                <p>
+                    DGPS/RTK GNSS • Total Station • Topographic survey •
+                    Boundary survey • Engineering survey services
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🌊</div>
+
+                <h3>
+                    Water Resources
+                </h3>
+
+                <p>
+                    Hydrological studies • Irrigation planning •
+                    Watershed assessment • Flood studies • Water supply schemes
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🌱</div>
+
+                <h3>
+                    Environmental Studies & Sustainable Systems
+                </h3>
+
+                <p>
+                    Environmental audit • Power Management •
+                    Sustainable Energy Systems • Renewable Integration • Resource Planning
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🏗️</div>
+
+                <h3>
+                    Structural & Infrastructure
+                </h3>
+
+                <p>
+                    Structural vetting • Structural audit • Slope
+                    stability analysis • Infrastructure inspection 
+                    • Technical assessment
+                </p>
+
+            </div>
+            <div class="service-card">
+
+               <div class="service-icon">🌐</div>
+
+                <h3>
+                    IT Solution
+                </h3>
+
+                <p>
+                    Software Development • AI & Data Analytics • ERP & MIS • Cloud & IoT • Automation • Cybersecurity • Digital Transformation
+                </p>
+
+            </div>
+ <div class="service-card">
+
+
+<div class="service-icon">🧬</div>
+ <h3>
+                    Healthcare Systems Engineering
+                </h3>
+
+                <p>
+                    Medical Devices • Biomedical Instrumentation • Medical Imaging • Health Informatics • AI in Healthcare
+
+            </div>
+<div class="service-card">
+
+
+<div class="service-icon">🔬</div>
+ <h3>
+                    Microelectronics & Digital System
+                </h3>
+
+                <p>
+                    Embedded Systems • Microcontrollers • Device Modelling • System-on-Chip • Hardware Architecture
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- =========================================================
+     OUR EXPERTS / SUBJECT MATTER EXPERT DIRECTORY
+========================================================= -->
+
+<section id="sponsored" class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+            <div class="small-title">Research Support</div>
+            <h2>Subject Matter Experts & Technical Specialists</h2>
+            <p>
+                A network of experts driving innovation, applied research, and industry-oriented technical solutions..
+            </p>
+        </div>
+
+        <div class="expert-section-toggle">
+            <button
+                type="button"
+                class="expert-toggle-btn"
+                id="expertToggleBtn"
+                aria-expanded="false"
+                aria-controls="expertDirectory"
+                onclick="toggleExpertDirectory()"
+            >
+                <span id="expertToggleText">View Subject Matter Experts</span>
+                <span class="expert-toggle-icon" aria-hidden="true">▼</span>
+            </button>
+        </div>
+
+        <div class="expert-directory-wrap" id="expertDirectory">
+
+            <div class="expert-summary">
+                <div class="expert-stat">
+                    <strong id="expertTotal">0</strong>
+                    <span>Total Experts</span>
+                </div>
+                <div class="expert-stat">
+                    <strong id="expertExpertise">0</strong>
+                    <span>Expertise</span>
+                </div>
+                <div class="expert-stat">
+                    <strong id="expertIndustry">0</strong>
+                    <span>Departments</span>
+                </div>
+                <div class="expert-stat">
+                    <strong id="expertProjects">0</strong>
+                    <span>Total Projects</span>
+                </div>
+                <div class="expert-stat">
+                    <strong id="expertRevenue">₹0</strong>
+                    <span>Revenue Created</span>
+                </div>
+            </div>
+
+            <input
+                class="expert-search"
+                id="expertSearchBox"
+                type="search"
+                placeholder="Search by name, department, expertise or designation..."
+                aria-label="Search Subject Matter Experts"
+            >
+
+            <div class="expert-grid" id="expertGrid"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     EXPERT PROFILE MODAL
+========================================================= -->
+
+<div class="expert-modal" id="expertProfileModal" aria-hidden="true">
+    <div class="expert-modal-box">
+        <button class="expert-close" onclick="closeExpertModal()" aria-label="Close profile">&times;</button>
+
+        <div class="expert-modal-head">
+            <div class="expert-modal-photo">
+                <img id="expertModalPhoto" src="" alt="">
+            </div>
+            <div>
+                <h2 id="expertModalName"></h2>
+                <p id="expertModalDesignation"></p>
+                <p id="expertModalDepartment"></p>
+            </div>
+        </div>
+
+        <div class="expert-modal-content">
+
+            <div class="expert-contact-row" id="expertModalContact"></div>
+
+            <div class="expert-detail-grid">
+
+                <section class="expert-detail-section">
+                    <h3>Areas of Expertise</h3>
+                    <ul id="expertModalExpertise"></ul>
+                </section>
+
+                <section class="expert-detail-section">
+                    <h3>Academic Qualifications</h3>
+                    <ul id="expertModalQualifications"></ul>
+                </section>
+
+                <section class="expert-detail-section">
+                    <h3>Professional Experience</h3>
+                    <ul id="expertModalExperience"></ul>
+                </section>
+
+                <section class="expert-detail-section">
+                    <h3>Research & Consultancy Statistics</h3>
+                    <div class="expert-project-total" id="expertModalProjects"></div>
+                </section>
+
+                <section class="expert-detail-section">
+                    <h3>Publications</h3>
+                    <div class="expert-publication-list" id="expertModalPublications"></div>
+                </section>
+
+                <section class="expert-detail-section">
+                    <h3>Profile Links</h3>
+                    <div id="expertModalProfileLinks"></div>
+                </section>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<!-- =========================================================
+     QUICK STATISTICS
+========================================================= -->
+
+<section class="section section-light">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="small-title">
+                SRIC at a Glance
+            </div>
+
+            <h2>
+                Research & Consultancy Performance
+            </h2>
+
+        </div>
+
+
+        <div class="stats">
+
+<div class="stat-card">
+
+    <div class="stat-icon">📁</div>
+
+    <div class="stat-number" id="totalProjects">
+        0
+    </div>
+
+    <div class="stat-label">
+        Projects Listed
+    </div>
+
+    <div class="stat-note">
+        Research & Consultancy
+    </div>
+
+</div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">₹</div>
+
+                <div class="stat-number" id="totalRevenue">
+    ₹0
+</div>
+
+                <div class="stat-label">
+                    Gross Revenue Generated
+                </div>
+
+        
+
+            </div>
+
+
+
+<div class="stat-card">
+
+    <div class="stat-icon">📅</div>
+
+    <div class="stat-number" id="totalYears">
+        0
+    </div>
+
+    <div class="stat-label">
+        Financial Years
+    </div>
+
+    <div class="stat-note" id="yearRange">
+        -
+    </div>
+
+</div>
+            <div class="stat-card">
+
+                <div class="stat-icon">🏢</div>
+
+                <div class="stat-number">
+                    15+
+                </div>
+
+                <div class="stat-label">
+                    Sponsoring Agencies
+                </div>
+
+                <div class="stat-note">
+                    Government, PSU & Industry
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     RESEARCH & CONSULTANCY PROJECTS
+========================================================= -->
+
+<section id="projects" class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="small-title">
+                Project Database
+            </div>
+
+            <h3>
+                Project Repository
+            </h3>
+
+            <p>
+                Year-wise financial performance and detailed database
+                of consultancy and technical projects.
+            </p>
+
+       
+
+        <!-- YEAR SUMMARY -->
+
+        <div class="panel">
+
+           
+
+            <div class="table-responsive">
+
+                <table class="project-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                S.No.
+                            </th>
+
+                            <th>
+                                Financial Year
+                            </th>
+
+                            <th class="center">
+                                No. of Projects
+                            </th>
+
+                            <th class="amount">
+                                Net Fee / Charges (₹)
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="summaryBody"></tbody>
+
+                    
+
+                </table>
+
+            </div>
+
+          
+
+
+        </div>
+
+
+        <!-- COMPLETE PROJECT DATABASE -->
+
+        <div class="panel">
+
+            <div class="project-collapse-wrap"><button type="button" class="project-collapse-btn" id="projectCollapseBtn" aria-expanded="false" aria-controls="projectDatabasePanel"><span>Search &amp; Browse Research &amp; Consultancy Projects</span><span class="project-collapse-icon">▼</span></button><div id="projectDatabasePanel" class="project-collapse-panel"><div class="database-header">
+
+                <div>
+
+                    <h3 class="panel-title">
+                        Search by project name, sponsoring agency or
+                        financial year
+                    </h3>
+
+                   
+
+                </div>
+
+
+                <div class="filters">
+
+                    <input
+                        type="search"
+                        class="search-box"
+                        id="search"
+                        placeholder="Search project / agency / year..."
+                        oninput="renderProjects()"
+                    >
+
+                    <select
+                        class="year-select"
+                        id="yearFilter"
+                        onchange="renderProjects()"
+                    >
+
+                        <option value="">
+                            All Years
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="project-count" id="projectCount"></div>
+
+
+            <div class="table-responsive">
+
+                <table class="project-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                S.No.
+                            </th>
+
+                            <th>
+                                Name of Project
+                            </th>
+
+                            <th>
+                                Year of Completion
+                            </th>
+
+                            <th>
+                                Name of Sponsoring / Funding Agency
+                            </th>
+
+                            <th class="amount">
+                                Net Fee / Charges (₹)
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="projectBody"></tbody>
+
+                    <tfoot>
+
+                        <tr>
+
+                       
+
+                        </tr>
+
+                    </tfoot>
+
+                </table>
+
+            </div>
+
+        </div></div></div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     NOTICES
+========================================================= -->
+
+<section id="notices" class="section section-light">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="small-title">
+              <h2>  Latest Information</h2>
+            </div>
+
+   
+
+        </div>
+
+
+       
+
+                        
+
+
+            <div class="panel" style="margin:0">
+
+                <h3 class="panel-title">
+                    Important Information
+                </h3>
+
+                <p class="panel-description">
+                    Faculty members, scientific and technical
+                    experts undertaking consultancy or sponsored research
+                    projects should follow the applicable University
+                    regulations and financial procedures.
+                </p>
+
+               
+ <a href="https://docs.google.com/document/d/1kHeS1wlL_w4l0dM9Gs2XYA791BoRDmReo6LJcpW_fP4/edit?usp=sharing" target="_blank" class="btn btn-primary">
+                    Latest Circulars
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     DOWNLOADS
+========================================================= -->
+
+<section id="downloads" class="section">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="small-title">
+                Documents
+            </div>
+
+            <h2>
+                Forms & Downloads
+            </h2>
+
+            <p>
+                Important SRIC documents, forms and guidelines.
+            </p>
+
+        </div>
+
+
+        
+
+
+
+<div class="download-grid">
+
+            <div class="download-item">
+
+                <div>
+
+                    <h4>
+                        Rules for Testing & Consultancy
+</a>
+                    </h4>
+
+                    <p>
+                        University rules and guidelines for consultancy.
+                    </p>
+
+                </div>
+
+                <a href="https://drive.google.com/file/d/1a6mUWHBaDuV9AgVs8JZT_-u6KLYyzOAm/view?usp=sharing" target="_blank" class="download-btn">
+  
+                    PDF
+                </a>
+
+            </div>
+
+<div class="download-item">
+
+                <div>
+
+                    <h4>
+                        Standard Operation Procedure 
+                    </h4>
+
+                    <p>
+                        standardized procedures for efficient, transparent, and compliant execution.
+                    </p>
+
+                </div>
+
+                 <a href="https://docs.google.com/document/d/1fNG7xI7fQrDdMHN9C5HAfAUmrxT8mOKXGlU9wNVID2Q/edit?usp=sharing" target="_blank" class="download-btn">
+
+                    PDF
+                </a>
+
+            </div>
+
+            <div class="download-item">
+
+                <div>
+
+                    <h4>
+                        Proposal Format
+                    </h4>
+
+                    <p>
+                        Format for submitting sponsored research proposals.
+                    </p>
+
+                </div>
+
+                 <a href="https://docs.google.com/document/d/17G-gDSEMR1VVraYODCf9ocJ6ztuNRmTZ/edit?usp=sharing&ouid=110883981909639407039&rtpof=true&sd=true" target="_blank" class="download-btn">
+
+
+                    DOC
+                </a>
+
+            </div>
+
+ <div class="download-item">
+
+                <div>
+
+                    <h4>
+                       Invoice Format
+                    </h4>
+
+                    <p>
+                        Proforma/Tax invoice format for consultancy projects.
+                    </p>
+
+                </div>
+
+                 <a href="https://drive.google.com/file/d/17IeD-DwWYiVnqDl4fZPZ3z8dTf55i5DG/view?usp=sharing" target="_blank" class="download-btn">
+
+
+                    PDF
+                </a>
+
+            </div>
+
+ <div class="download-item">
+
+                <div>
+
+                    <h4>
+                        Project Completion Certificate
+                    </h4>
+
+                    <p>
+                        Format for technical project completion report.
+                    </p>
+
+                </div>
+
+                 <a href="https://docs.google.com/document/d/1JmL2iEUKN4lzo8-32I8XQcrFxgT3m8a2oTjpNOTHrJE/edit?usp=sharing" target="_blank" class="download-btn">
+
+                    DOC
+                </a>
+
+            </div>
+            <div class="download-item">
+
+                <div>
+
+                    <h4>
+                        Submission & Project Closure
+                    </h4>
+
+                    <p>
+                        Project Governance Legal Framework.
+                    </p>
+
+                </div>
+
+                 <a href="https://drive.google.com/file/d/1F7vEI3zkBXdP-6T7zHqh48ef4nPerRHe/view?usp=sharing" target="_blank" class="download-btn">
+
+                    PDF
+                </a>
+
+            </div>
+
+                   
+
+
+            
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+========================================================= -->
+
+<section id="contact" class="section section-light">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="small-title">
+                Get in Touch
+            </div>
+
+            <h3>
+                Contact SRIC Cell
+            </h3>
+
+            <p>
+                For research, consultancy, sponsored project and
+                technical service related communication.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+
+                <h3>
+                    SRIC Cell, CSVTU
+                </h3>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">
+                        📍
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Address
+                        </h4>
+
+                        <p>         Registrar </p>    <p>       Sponsored Research & Industrial Consultancy Cell </p>
+
+ <p>    Chhattisgarh Swami Vivekanand Technical University, Bhilai, Chhattisgarh, India.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">
+                        ✉
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Email
+                        </h4>
+
+                        <p>
+                            sric@csvtu.ac.in
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">
+                        ☎
+                    </div>
+
+                    <div>
+
+                        <h4>
+                            Telephone
+                        </h4>
+
+                        <p>
+                            XXX-XXXXXXX
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <h3>
+                    Map Location
+                </h3>
+
+                <div class="contact-row">
+
+                   <div class="map-container">
+
+    <iframe
+        src="https://www.google.com/maps?q=Chhattisgarh+Swami+Vivekanand+Technical+University,+Newai,+Bhilai,+Chhattisgarh+491107&output=embed"
+        width="200%"
+        height="300"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+</div> 
+                    
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <div class="container">
+
+    
+
+   
+        <div class="footer-bottom">
+
+            © 2026 Chhattisgarh Swami Vivekanand Technical University, Bhilai. Sponsored Research & Industrial Consultancy Cell.
+
+
+
+
+</footer>
+
+
+<!-- BACK TO TOP -->
+
+<button
+    id="topButton"
+    onclick="window.scrollTo({top:0,behavior:'smooth'})"
+    aria-label="Back to top"
+>
+    ↑
+</button>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+/* =========================================================
+   PROJECT DATA
+========================================================= */
+
+const projects = [
+
+[
+1,
+"Design Calculation and Network Planning of Under Ground Pipe Line Irrigation System with Aerial Mapping using UAV in Masturi block, Chhattisgarh.",
+"2019-20",
+"M B Construction, Ahmedabad",
+1947000
+],
+
+[
+2,
+"Assessment of Proposed Ahiran to Gajrinalah Link Project (project cost ~750Cr.) for drinking water supply to Bilaspur Smart City, Chhattisgarh.",
+"2019-20",
+"Water Resources Department Bilaspur, Chhattisgarh Govt.",
+1416000
+],
+
+[
+3,
+"A Study on the Recent Floods in the Territories of Chhattisgarh Upstream of Hirakud Dam.",
+"2019-20",
+"Water Resources Department Raipur",
+944000
+],
+
+[
+4,
+"3D UAV Mapping and Designing-Estimation of Watershed Restoration Plan in Patan Block, Durg.",
+"2020-21",
+"MGNREGA, Zila Panchayat, Durg",
+1185900
+],
+
+[
+5,
+"Preparation of Detailed Master Plan of Pt. Ravi Shankar University Raipur using Aerial mapping.",
+"2020-21",
+"Pt. Ravi Shankar University, Raipur, Chhattisgarh",
+354000
+],
+
+[
+6,
+"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Saloni Block of Dhamtari district.",
+"2020-21",
+"Dhamtari, JJM, PHED, Chhattisgarh Govt.",
+517121
+],
+
+[
+7,
+"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Deopur Block of Dhamtari district.",
+"2020-21",
+"Dhamtari, JJM, PHED, Chhattisgarh Govt.",
+366299
+],
+
+[
+8,
+"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Jungera Block of Balod district.",
+"2020-21",
+"Balod, JJM, PHED, Chhattisgarh Govt.",
+3960472
+],
+
+[
+9,
+"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Hirapur Block of Balod district.",
+"2020-21",
+"Balod, JJM, PHED, Chhattisgarh Govt.",
+5084068
+],
+
+[
+10,
+"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Lohara Block of Balod district.",
+"2020-21",
+"Balod, JJM, PHED, Chhattisgarh Govt.",
+4114816
+],
+
+[
+11,
+"Preparation of Detailed Project Report of Green Field Project (Jhiriya West O/C) including UAV Survey and Mapping in Madhya Pradesh.",
+"2021-22",
+"SECL, Hasdeo Area",
+1118275
+],
+
+[
+12,
+"Integrated Hydrological study on the impact of coal mining on the base flows in the downstream of the Jhiria West OCP (1.50 MTY) as per ToR accorded by MoEF&CC",
+"2022-23",
+"SECL, Hasdeo Area",
+1761740
+],
+
+[
+13,
+"Study the slope stability analysis with advanced surveying of Lotlota Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
+"2022-23",
+"CSPGCL Korba",
+1255048
+],
+
+[
+14,
+"Study the slope stability analysis with advanced surveying of Podimar Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
+"2022-23",
+"CSPGCL Korba",
+2192324
+],
+
+[
+15,
+"Study the slope stability analysis with advanced surveying of Daganiyakhar Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
+"2022-23",
+"CSPGCL Korba",
+1459897
+],
+
+[
+16,
+"Annual certification and slope stability analysis of Dindolbhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
+"2023-24",
+"CSPGCL Korba",
+1918090
+],
+
+[
+17,
+"Annual certification and slope stability analysis of Jhabu Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
+"2023-24",
+"CSPGCL Korba",
+1915174
+],
+
+[
+18,
+"Annual certification and slope stability analysis of Gorhi/Pandripani Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
+"2023-24",
+"CSPGCL Korba",
+1958516
+],
+
+[
+19,
+"Annual certification and slope stability analysis of ABVTPS, Marwa-Tendubhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
+"2023-24",
+"CSPGCL Korba",
+2485274
+],
+
+[
+20,
+"Regarding Inspection of Lotlota ash dyke for Strengthening/buttressing at HTPS,CSPGCL, Korba West",
+"2023-24",
+"CSPGCL Korba",
+300459
+],
+
+[
+21,
+"Vetting of Structural Drawing-Design for the library building at mahasamund",
+"2022-23",
+"Chhattisgarh Housing board, Division - Mahasamund",
+243489
+],
+
+[
+22,
+"Environmental Audit",
+"2023-24",
+"Vandna Global Pvt. Ltd., Siltara Raipur",
+393352
+],
+
+[
+23,
+"Preliminary Inspection for structural Audit of Airport Building and associated infrastructure",
+"2023-24",
+"Airport Authority of India, Raipur",
+177000
+],
+
+[
+24,
+"Detailed structural Audit of Airport Building and associated infrastucture of Swami Vivekanand airport",
+"2023-24",
+"Airport Authority of India, Raipur",
+295000
+],
+
+[
+25,
+"Proof of concept of UAV survey for Dholera City, Gujrat",
+"2023-24",
+"Mr. Abhshek, Director Raghunath Construction",
+100000
+],
+
+[
+26,
+"Inspection of Lotlota Ash dyke.",
+"2023-24",
+"CSPGCL Korba",
+40000
+],
+
+[
+27,
+"Advance survey and mapping with supersession to all the instructions issued by NCSM and GoCG for Astro Science Centre in 1 hectare Campus",
+"2024-25",
+"CRSC Raipur",
+300459
+],
+
+[
+28,
+"GIS study and preparation of report and catchment area treatment plan for Rowghat Iron Ore Mine of Bhilai Steel Plant.",
+"2024-25",
+"Bhilai Steel Plant, C.G.",
+1052112
+],
+
+[
+29,
+"Structural Vetting of Structural design and drawing of recidential building different primery health center in district Korba C.G.",
+"2024-25",
+"M/S Rupesh Kumar Agrawal, Sakti, Janjgir-Champa, C.G.",
+266955
+],
+
+[
+30,
+"Structural drawing and design for proposed construction of SoS Methematics building at Pt.RSU campus.",
+"2025-26",
+"Pt. Ravi Shankar University, Raipur, Chhattisgarh",
+166190
+],
+
+[
+31,
+"Structural drawing and design for proposed construction of SoS Law building at Pt.RSU campus.",
+"2025-26",
+"Pt. Ravi Shankar University, Raipur, Chhattisgarh",
+162557
+],
+[
+  32,
+  "Proof of Concept of UAV Survey, Solapur, Maharashtra",
+  "2026-27",
+  "Mr. Abhishek, Director, Raghunath Construction",
+  306800
+],
+[
+  33,
+  "Civil/Structural Drawings of MIG, LIG, EWS and Shops",
+  "2026-27",
+  "Kalapurnam Associates, Engineers & Contractors, Gaushala Para, Rajnandgaon, C.G.",
+  107086
+],
+
+[
+  34,
+  "Proof Checking of the Structural Drawings of the Proposed D.I.C. Buildings",
+  "2026-27",
+  "GT Design Studio, Kavita Nagar, Avanti Vihar, Raipur",
+  48364
+],
+[
+   35,
+  "Boundary Demarcation and 3D Geospatial Mapping...",
+"2026-27",
+"Town Service Department, Bhilai Steel Plant",
+141600
+],
+[
+    36,
+    "Advanced Surveying & Slope Stability Analysis of Lotlota Ash Dyke, Hasdeo Thermal Power Station, CSPGCL, Korba, Chhattisgarh, India",
+    "2026-27",
+    "CSPGCL Korba",
+    1050024
+],
+];
+
+
+/* =========================================================
+   YEARS
+========================================================= */
+
+const years = [
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26",
+    "2026-27",
+];
+
+
+/* =========================================================
+   MONEY FORMAT
+========================================================= */
+
+function money(value){
+
+    if(value === null || value === undefined){
+        return "Not Available";
+    }
+
+    return "₹" +
+        Number(value).toLocaleString(
+            "en-IN",
+            {
+                minimumFractionDigits:2,
+                maximumFractionDigits:2
+            }
+        );
+
+}
+
+document.getElementById("totalYears").textContent = years.length;
+
+document.getElementById("yearRange").textContent =
+    years[0] + " to " + years[years.length - 1];
+/* =========================================================
+   YEAR DATA
+========================================================= */
+
+function yearTotals(){
+
+    return years.map(function(year){
+
+        return projects
+            .filter(function(project){
+                return project[2] === year;
+            })
+            .reduce(function(total,project){
+
+                return total + (project[4] || 0);
+
+            },0);
+
+        grandProjects += yearProjectCount(year);
+        grandAmount += totals[index];
+
+    });
+
+    document.getElementById("totalProjects").textContent = grandProjects;
+    document.getElementById("totalAmount").textContent = money(grandAmount);
+
+}
+
+
+function yearProjectCount(year){
+
+    return projects.filter(function(project){
+
+        return project[2] === year;
+
+    }).length;
+
+}
+
+
+/* =========================================================
+   SUMMARY TABLE
+========================================================= */
+
+function renderSummary(){
+
+    const body =
+        document.getElementById("summaryBody");
+
+    const totals = yearTotals();
+
+    body.innerHTML = "";
+
+    let grandProjects=0;
+    let grandAmount=0;
+
+    years.forEach(function(year,index){
+
+        body.innerHTML += `
+
+            <tr>
+
+                <td>
+                    ${index + 1}
+                </td>
+
+                <td>
+                    ${year}
+                </td>
+
+                <td class="center">
+                    ${yearProjectCount(year)}
+                </td>
+
+                <td class="amount">
+                    ${money(totals[index])}
+                </td>
+
+            </tr>
+
+        `;
+
+    });
+
+}
+
+
+/* =========================================================
+   YEAR FILTER
+========================================================= */
+
+function populateYears(){
+
+    const select =
+        document.getElementById("yearFilter");
+
+    years.forEach(function(year){
+
+        const option =
+            document.createElement("option");
+
+        option.value = year;
+        option.textContent = year;
+
+        select.appendChild(option);
+
+    });
+
+}
+
+
+/* =========================================================
+   PROJECT DATABASE
+========================================================= */
+
+function renderProjects(){
+
+    const search =
+        document
+        .getElementById("search")
+        .value
+        .toLowerCase()
+        .trim();
+
+    const year =
+        document
+        .getElementById("yearFilter")
+        .value;
+
+    const filtered =
+        projects.filter(function(project){
+
+            const searchable =
+                project
+                .slice(1,4)
+                .join(" ")
+                .toLowerCase();
+
+            const matchSearch =
+                !search ||
+                searchable.includes(search);
+
+            const matchYear =
+                !year ||
+                project[2] === year;
+
+            return matchSearch && matchYear;
+
+        });
+
+
+    const body =
+        document.getElementById("projectBody");
+
+    body.innerHTML = "";
+
+
+    filtered.forEach(function(project){
+
+        body.innerHTML += `
+
+            <tr>
+
+                <td>
+                    ${project[0]}
+                </td>
+
+                <td>
+                    ${project[1]}
+                </td>
+
+                <td>
+                    ${project[2]}
+                </td>
+
+                <td>
+                    ${project[3]}
+                </td>
+
+                <td class="amount">
+                    ${money(project[4])}
+                </td>
+
+            </tr>
+
+        `;
+
+    });
+
+
+    document.getElementById("projectCount").textContent =
+        "Showing " +
+        filtered.length +
+        " of " +
+        projects.length +
+        " projects";
+
+}
+
+
+/* =========================================================
+   CHART
+========================================================= */
+
+let feeChart = null;
+
+
+function drawChart(){
+
+    const type =
+        document
+        .getElementById("chartType")
+        .value;
+
+    const ctx =
+        document
+        .getElementById("feeChart")
+        .getContext("2d");
+
+
+    if(feeChart){
+        feeChart.destroy();
+    }
+
+
+    feeChart = new Chart(ctx,{
+
+        type:type,
+
+        data:{
+
+            labels:years,
+
+            datasets:[{
+
+                label:"Net Fee / Charges (₹)",
+
+                data:yearTotals(),
+
+                borderWidth:2,
+
+                borderRadius:6,
+
+                tension:.35,
+
+                fill:false
+
+            }]
+
+        },
+
+
+        options:{
+
+            responsive:true,
+
+            maintainAspectRatio:false,
+
+            plugins:{
+
+                legend:{
+                    display:true
+                },
+
+                tooltip:{
+
+                    callbacks:{
+
+                        label:function(context){
+
+                            return " " +
+                                money(context.raw);
+
+                        }
+
+                    }
+
+                }
+
+            },
+
+
+            scales:{
+
+                y:{
+
+                    beginAtZero:true,
+
+                    ticks:{
+
+                        callback:function(value){
+
+                            return "₹" +
+                                (value / 100000).toFixed(0) +
+                                " L";
+
+                        }
+
+                    }
+
+                }
+
+            }
+
+        }
+
+    });
+
+}
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+function toggleMenu(){
+
+    document
+        .getElementById("navLinks")
+        .classList.toggle("show");
+
+}
+
+
+/* Close mobile menu after click */
+
+document
+    .querySelectorAll(".nav-links a")
+    .forEach(function(link){
+
+        link.addEventListener(
+            "click",
+            function(){
+
+                document
+                    .getElementById("navLinks")
+                    .classList.remove("show");
+
+            }
+        );
+
+    });
+
+
+/* =========================================================
+   BACK TO TOP
+========================================================= */
+
+window.addEventListener(
+    "scroll",
+    function(){
+
+        const button =
+            document.getElementById("topButton");
+
+        if(window.scrollY > 400){
+
+            button.style.display = "block";
+
+        }else{
+
+            button.style.display = "none";
+
+        }
+
+    }
+);
+
+
+
+/* =========================================================
+   INTEGRATED SUBJECT MATTER EXPERT DIRECTORY
+========================================================= */
+
+const experts = [
+
+{ id: 1, name: "Dr.-Ing. Manish Kumar Sinha", initials: "MKS", photo: "https://www.csvtu.ac.in/ew/wp-content/uploads/2019/05/Manish%20Sinha.jpg", designation: "Assistant Professor", department: "Environmental & Water Resources Engineering", university: "University Teaching Department, CSVTU Bhilai", email: "mksinha@csvtu.ac.in", phone: "+91 9584216188", expertise: [ "Urban Hydrology", "Water Management", "Hydrological Modelling", "Surface & Groundwater Hydrology", "Extreme Weather", "Remote Sensing & GIS" ], qualifications: [ "Ph.D., Faculty of Georesources and Materials Engineering, RWTH Aachen University, Germany", "M.Tech. (Gold Medal), Water Resources Development & Irrigation Engineering, NIT Raipur", "B.E. Civil Engineering, Bhilai Institute of Technology, Durg" ], experience: ["HoD In-Charge, EWRE, UTD, CSVTU Bhilai",  "Assistant Professor, CSVTU Bhilai", "Research Assistant, RWTH Aachen University, Germany", "Visiting Research Fellow, CSIR-NEERI, Nagpur" ], projects: { sponsoredResearch: 2, industryResearch: 5, consultancy: 16 }, publications: { journals: 0, conferences: 0, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar:"https://scholar.google.de/citations?user=JAOXuYoAAAAJ&hl", scopus:"https://www.scopus.com/authid/detail.uri?authorId=59411044200" } },
+{
+  id: 2,
+  name: "Ms. Sandhya Ganwer",
+  initials: "SG",
+photo:"https://www.csvtu.ac.in/ew/wp-content/uploads/2019/05/.Sandhya%20Ganwer%20CSVTU.jpg",
+ 
+ designation: "Assistant Professor",
+  department: "Environmental & Water Resources Engineering",
+  university: "University Teaching Department, CSVTU Bhilai",
+  email: "sganwer@csvtu.ac.in",
+  phone: "+91 7089073408",
+
+  expertise: [
+    "Hydroinformatics",
+    "Groundwater & Surface Water",
+    "Remote Sensing & GIS"
+  ],
+
+  qualifications: [
+    "Ph.D. (Pursuing), National Institute of Technology (NIT), Raipur",
+    "M.Tech. in Environmental & Water Resources Engineering, UTD, CSVTU Bhilai",
+    "B.E. in Civil Engineering, Government Engineering College, Jagdalpur, CSVTU"
+  ],
+
+  experience: [
+    "Assistant Professor, University Teaching Department, CSVTU Bhilai"
+  ],
+projects:{sponsoredResearch:0,industryResearch:1,consultancy:1},
+
+  
+
+  publications: {
+    journals: 1,
+    conferences: 0,
+    bookChapters: 0,
+    blogs: 0
+  },
+profileLinks:{googleScholar:"https://scholar.google.com/citations?hl=en&user=6Fs2JiwAAAAJ"}
+},
+ 
+{
+id:4,
+name:"Mr. Shubham",
+initials:"S",
+photo:"https://lh3.googleusercontent.com/d/15cXqrurYbUQEn9J3GBcKLsZQu4Wdl8Hd=s220?authuser=2",
+designation:"Assistant Professor",
+department:"Environmental & Water Resources Engineering",
+university:"University Teaching Department, CSVTU Bhilai",
+email:"shubhamchandrakar386@gmail.com",
+phone:"91 7987219972",
+expertise:["Water Resources","Climate Change","Extreme Weather","Remote Sensing & GIS"],
+qualifications:[
+"Ph.D.(Pursuing), Civil Engineering Department, University Teaching Department, CSVTU Bhilai",
+"M.Tech., Environmental and Water Resources Engineering, University Teaching Department, CSVTU Bhilai",
+"B.E. Civil Engineering, Chhattisgarh Institute of Technology, Rajnandgaon"
+],
+experience:[
+"Assistant Professor, CSVTU Bhilai",
+"Project Associate, CSVTU Bhilai"
+],
+projects:{sponsoredResearch:2,industryResearch:4,consultancy:16},
+publications:{journals:0,conferences:2,bookChapters:2,blogs:0},
+profileLinks:{googleScholar:"https://scholar.google.com/citations?user=J8YQT3cAAAAJ&hl=en"}
+},
+{
+id:99,
+name:"Mr. Amit Prakash Multaniya",
+initials:"APM",
+ photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=ewo96doAAAAJ&citpid=1",
+designation:"Scientific Officer",
+department:"Environmental & Water Resources Engineering",
+university:"University Teaching Department, CSVTU Bhilai",
+email:"scientificofficer@csvtu.ac.in",
+phone:"917777879919",
+expertise:["Hydrogeology","Engineering Geology","Geophysics","Geospatial Technology","Geomatics/UAV/DGPS","Marine and Atmospheric Sciences"],
+qualifications:[
+"Post Graduate Diploma in RS & GIS Application for Natural Resources Management, IIRS, ISRO",
+"Master of Science in Geology, Department of Geology, Ranchi University",
+"Bachelor of Science in Geology, St. Xavier College, Ranchi University"
+],
+experience:[
+"Scientific Officer, CSVTU Bhilai",
+"Project Scientist, Chhattisgarh Council of Science and Technology, Chhattisgarh",
+"Geophysicist (Operations and processing), Tojo Vikas International Pvt. Ltd., Delhi",
+"Senior Executive (Operations and processing), Paras Equipment’s and Engineering Pvt. Ltd., Delhi"
+],
+projects:{sponsoredResearch:6,industryResearch:10,consultancy:96},
+publications:{journals:6,conferences:4,bookChapters:2,blogs:0},
+profileLinks:{googleScholar:"https://scholar.google.com/citations?user=ewo96doAAAAJ&hl=en&authuser=2"}
+},
+{ id: 3, name: "Dr. R G Brajesh", initials: "RGB", photo: "https://www.csvtu.ac.in/ew/wp-content/uploads/2019/05/Dr.%20R.G.%20Brajesh.jpeg", designation: "Assistant Professor", department: "Biotechnology", university: "University Teaching Department, CSVTU Bhilai", email: "brajeshrg@csvtu.ac.in", phone: "7880273521", expertise: [ "Computational Biology", "Evolutionary Biology", "Bioinformatics", "System Biology" ], qualifications: [ "Post doctoral studies from Department of Biological Sciences, Virginia Tech, Virginia, US", "Doctoral studies from Department of Chemical Engineering, IIT Bombay", "M. Tech from Department of Biotechnology, Anna University, Chennai, TN", "B. Tech from Department of Biotechnology, NIT Raipur" ], experience: [ "Assistant Professor, UTD, CSVTU Bhilai", "Post-doctoral scholar", "SRF scholar", "DBT scholar" ], projects: { sponsoredResearch: 4, industryResearch: 0, consultancy: 0 }, publications: { journals: 14, conferences: 9, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar: "https://scholar.google.com/citations?hl=en&user=rkIRO5IAAAAJ&view_op=list_works" } },
+{
+    id: 6,
+    name: "Dr. Tushar Khankhoje",
+    initials: "TK",
+ photo: "https://media.licdn.com/dms/image/v2/C5603AQFNnYwx64ucZg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1651906051906?e=1787184000&v=beta&t=J5-96QPGjKaLA4JkiWCWEnVmQafGjuYnVFTLaXYF6-k",    
+designation: "Assistant Professor",
+    department: "Environmental & Water Resources Engineering",
+    university: "University Teaching Department, CSVTU Bhilai",
+
+    email: "tkhankhoje39@gmail.com",
+    phone: "919691520304",
+
+    expertise: [
+        "Sediment/River Flow Modeling",
+        "Engineering Hydrology",
+        "Artificial Neural Networks",
+        "Fluid Mechanics/Hydraulics",
+        "Data-driven modeling"
+    ],
+
+    qualifications: [
+        "Doctor of Philosophy in Civil Engineering, NIT Silchar",
+        "Master of Technology in Water Resources Engineering, Department of Civil Engineering, NIT Silchar",
+        "Bachelor of Engineering in Civil Engineering, BIT Durg (CG)"
+    ],
+
+    experience: [
+        "Assistant Professor, UTD, CSVTU Bhilai"
+    ],
+
+    projects: {
+        sponsoredResearch: 0,
+        industryResearch: 0,
+        consultancy: 2
+    },
+
+    publications: {
+        journals: 4,
+        conferences: 0,
+        bookChapters: 2,
+        blogs: 0
+    },
+
+    profileLinks:     { googleScholar: "https://scholar.google.com/citations?user=B77iC8sAAAAJ&hl=en" } },
+
+{
+    id: 7,
+    name: "Mrs. Ankita Srivastava",
+    initials: "AS",
+ photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=kcSBVaYAAAAJ&citpid=1",
+   
+designation: "Assistant Professor",
+    department: "Civil Engineering",
+    university: "University Teaching Department, CSVTU Bhilai",
+
+    email: "corrpy@gmail.com",
+    phone: "917895838777",
+
+    expertise: [
+        "Environmental Engineering",
+        "Solid Waste Management",
+        "Air Pollution and Control",
+        "Industrial Wastewater",
+        "Life Cycle Analysis",
+        "Environmental Management System",
+        "Circular Economy",
+        "Sustainable Development",
+        "Environmental Social Governance (ESG)"
+    ],
+
+    qualifications: [
+        "M.Tech Environmental Engineering, National Institute of Technology Warangal, Telangana",
+        "B.Tech Civil Engineering, Dehradun Institute of Technology, Dehradun, Uttarakhand"
+    ],
+
+    experience: [
+        "Assistant Professor, University Teaching Department, CSVTU Bhilai",
+        "Assistant Professor, Bhilai Institute of Technology, Durg, Bhilai, Chhattisgarh",
+        "Sustainability Consultant, Windhives Sustainability Solutions, Kochi, Kerala",
+        "Civil Supervisor, Maddhav Constructions, Haldwani, Uttarakhand"
+    ],
+
+    projects: {
+        sponsoredResearch: 0,
+        industryResearch: 0,
+        consultancy: 0
+    },
+
+    publications: {
+        journals: 1,
+        conferences: 2,
+        bookChapters: 0,
+        blogs: 0
+    },
+
+    profileLinks: {
+        googleScholar: "https://scholar.google.com/citations?user=kcSBVaYAAAAJ&hl=en&authuser=5"
+    }
+},
+
+];
+function expertEscapeHTML(v){
+    return String(v)
+        .replace(/&/g,"&amp;")
+        .replace(/</g,"&lt;")
+        .replace(/>/g,"&gt;")
+        .replace(/"/g,"&quot;")
+        .replace(/'/g,"&#039;");
+}
+
+function updateExpertSummary(){
+    const uniqueExpertise = new Set();
+    const uniqueDepartments = new Set();
+
+    experts.forEach(e=>{
+        (e.expertise || []).forEach(x => {
+            const key = String(x).trim().toLowerCase();
+            if(key) uniqueExpertise.add(key);
+        });
+
+        const dept = String(e.department || "").trim().toLowerCase();
+        if(dept) uniqueDepartments.add(dept);    });
+
+    document.getElementById("expertTotal").textContent = experts.length;
+    document.getElementById("expertExpertise").textContent = uniqueExpertise.size;
+    document.getElementById("expertIndustry").textContent = uniqueDepartments.size;
+    document.getElementById("expertProjects").textContent = projects.length;
+// Update "SRIC at a Glance" Projects Card
+const expertProjects = document.getElementById("expertProjects");
+const totalProjectsCard = document.getElementById("totalProjects");
+
+if (expertProjects && totalProjectsCard) {
+    totalProjectsCard.textContent = expertProjects.textContent;
+}
+    // Revenue Created = sum of Net Fee / Charges (₹)
+    // Project row format: [S.No., Project Name, Financial Year, Agency, Net Fee / Charges]
+    const revenueCreated = projects.reduce((sum, project) => {
+        const amount = Number(project[4]) || 0;
+        return sum + amount;
+    }, 0);
+
+    const revenueElement = document.getElementById("expertRevenue");
+    if (revenueElement) {
+        revenueElement.textContent =
+            "₹" + revenueCreated.toLocaleString("en-IN", {
+                maximumFractionDigits: 0
+            });
+    }
+// Update "SRIC at a Glance" Revenue Card
+const totalRevenueCard = document.getElementById("totalRevenue");
+
+if (totalRevenueCard && revenueElement) {
+    totalRevenueCard.textContent = revenueElement.textContent;
+}
+}
+
+function toggleExpertDirectory(){
+    const directory = document.getElementById("expertDirectory");
+    const button = document.getElementById("expertToggleBtn");
+    const text = document.getElementById("expertToggleText");
+
+    const isOpen = directory.classList.toggle("is-open");
+    button.setAttribute("aria-expanded", String(isOpen));
+    text.textContent = isOpen
+        ? "Hide Subject Matter Experts"
+        : `View ${experts.length} Subject Matter Experts`;
+}
+
+function renderExperts(){
+    const grid = document.getElementById("expertGrid");
+    const q = document.getElementById("expertSearchBox").value.toLowerCase().trim();
+
+const filtered = experts
+    .filter(e => [
+        e.name,
+        e.designation,
+        e.department,
+        e.university,
+        ...(e.expertise || [])
+    ].join(" ").toLowerCase().includes(q))
+    .sort((a, b) => a.id - b.id);
+
+    grid.innerHTML = "";
+
+    if(!filtered.length){
+        grid.innerHTML = '<div class="expert-no-results">No expert found.</div>';
+        return;
+    }
+
+    filtered.forEach(e=>{
+        const p = e.projects || {};
+        const total =
+            Number(p.sponsoredResearch || 0) +
+            Number(p.industryResearch || 0) +
+            Number(p.consultancy || 0);
+
+        const card = document.createElement("article");
+        card.className = "expert-card";
+
+        card.innerHTML = `
+            <div class="expert-card-top">
+                <div class="expert-photo">
+                    <img src="${expertEscapeHTML(e.photo)}"
+                         alt="${expertEscapeHTML(e.name)}"
+                         onerror="this.style.display='none'">
+                </div>
+                <div>
+                    <h3>${expertEscapeHTML(e.name)}</h3>
+                    <div class="expert-designation">${expertEscapeHTML(e.designation)}</div>
+                </div>
+            </div>
+
+            <div class="expert-card-body">
+                <div class="expert-department">
+                    <strong>Department:</strong> ${expertEscapeHTML(e.department)}
+                </div>
+
+                <div class="expert-tags">
+                    ${(e.expertise || []).map(x =>
+                        `<span class="expert-tag">${expertEscapeHTML(x)}</span>`
+                    ).join("")}
+                </div>
+
+                <div class="expert-project-mini">
+                    <div><strong>${p.sponsoredResearch || 0}</strong><span>Sponsored Research</span></div>
+                    <div><strong>${p.industryResearch || 0}</strong><span>Industry Research</span></div>
+                    <div><strong>${p.consultancy || 0}</strong><span>Consultancy</span></div>
+                    <div><strong>${total}</strong><span>Total Projects</span></div>
+                </div>
+
+                <div class="expert-publication-mini">
+                    <span>Journals: ${e.publications?.journals || 0}</span>
+                    <span>Conferences: ${e.publications?.conferences || 0}</span>
+                    <span>Book Chapters: ${e.publications?.bookChapters || 0}</span>
+                    <span>Blogs: ${e.publications?.blogs || 0}</span>
+                </div>
+
+                <button class="expert-view-btn" onclick="openExpertModal(${e.id})">
+                    View Complete Profile →
+                </button>
+            </div>
+        `;
+
+        grid.appendChild(card);
+    });
+}
+
+function openExpertModal(id){
+    const e = experts.find(x => x.id === id);
+    if(!e) return;
+
+    document.getElementById("expertModalName").textContent = e.name;
+    document.getElementById("expertModalDesignation").textContent = e.designation;
+    document.getElementById("expertModalDepartment").textContent =
+        e.department + " • " + e.university;
+
+    document.getElementById("expertModalPhoto").src = e.photo;
+    document.getElementById("expertModalPhoto").alt = e.name;
+
+    document.getElementById("expertModalContact").innerHTML = `
+        <div class="expert-contact-item">✉ ${expertEscapeHTML(e.email)}</div>
+        <div class="expert-contact-item">☎ ${expertEscapeHTML(e.phone)}</div>
+    `;
+
+    document.getElementById("expertModalExpertise").innerHTML =
+        (e.expertise || []).map(x =>
+            `<li>${expertEscapeHTML(x)}</li>`
+        ).join("");
+
+    document.getElementById("expertModalQualifications").innerHTML =
+        (e.qualifications || []).map(x =>
+            `<li>${expertEscapeHTML(x)}</li>`
+        ).join("");
+
+    document.getElementById("expertModalExperience").innerHTML =
+        (e.experience || []).filter(Boolean).map(x =>
+            `<li>${expertEscapeHTML(x)}</li>`
+        ).join("");
+
+    const p = e.projects || {};
+    const s = Number(p.sponsoredResearch || 0);
+    const i = Number(p.industryResearch || 0);
+    const c = Number(p.consultancy || 0);
+
+    document.getElementById("expertModalProjects").innerHTML = `
+        <div><strong>${s}</strong><span>Sponsored Research</span></div>
+        <div><strong>${i}</strong><span>Industry Research</span></div>
+        <div><strong>${c}</strong><span>Consultancy</span></div>
+        <div><strong>${s+i+c}</strong><span>Total Projects</span></div>
+    `;
+
+    const pub = e.publications || {};
+
+    document.getElementById("expertModalPublications").innerHTML = `
+        <div class="expert-publication-item">
+            <strong>${pub.journals || 0}</strong><span>Journals</span>
+        </div>
+        <div class="expert-publication-item">
+            <strong>${pub.conferences || 0}</strong><span>Conferences</span>
+        </div>
+        <div class="expert-publication-item">
+            <strong>${pub.bookChapters || 0}</strong><span>Book Chapters</span>
+        </div>
+        <div class="expert-publication-item">
+            <strong>${pub.blogs || 0}</strong><span>Blogs</span>
+        </div>
+    `;
+
+    let links = "";
+
+    if(e.profileLinks?.googleScholar){
+        links += `
+            <a class="expert-profile-link"
+               href="${expertEscapeHTML(e.profileLinks.googleScholar)}"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="Google Scholar">🎓</a>
+        `;
+    }
+
+    if(e.profileLinks?.scopus){
+        links += `
+            <a class="expert-profile-link"
+               href="${expertEscapeHTML(e.profileLinks.scopus)}"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="Scopus">🟧</a>
+        `;
+    }
+
+    document.getElementById("expertModalProfileLinks").innerHTML =
+        links || "No profile links available.";
+
+    const modal = document.getElementById("expertProfileModal");
+    modal.classList.add("active");
+    modal.setAttribute("aria-hidden","false");
+    document.body.style.overflow = "hidden";
+}
+
+function closeExpertModal(){
+    const modal = document.getElementById("expertProfileModal");
+    modal.classList.remove("active");
+    modal.setAttribute("aria-hidden","true");
+    document.body.style.overflow = "";
+}
+
+document.getElementById("expertSearchBox").addEventListener("input", renderExperts);
+
+document.getElementById("expertProfileModal").addEventListener("click", function(e){
+    if(e.target === e.currentTarget) closeExpertModal();
+});
+
+document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") closeExpertModal();
+});
+
+updateExpertSummary();
+document.getElementById("expertToggleText").textContent = `View ${experts.length} Subject Matter Experts`;
+renderExperts();
+
+
+
+/* =========================================================
+   INITIALIZE
+========================================================= */
+
+renderSummary();
+
+populateYears();
+
+renderProjects();
+
+drawChart();
+
+</script>
+
+
+<script id="sric-collapsible-projects-js">
+(function(){
+  const btn = document.getElementById('projectCollapseBtn');
+  const panel = document.getElementById('projectDatabasePanel');
+  if(!btn || !panel) return;
+  btn.addEventListener('click', function(){
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    panel.classList.toggle('open', !open);
+  });
+})();
+</script>
+
+</body>
+</html>
