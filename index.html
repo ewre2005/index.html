@@ -5217,11 +5217,16 @@ function toggleGovProfile(panelId, btn){
   function ll(lat,lon){var a=lat*D,o=lon*D;return [Math.cos(a)*Math.sin(o),Math.sin(a),Math.cos(a)*Math.cos(o)];}
 
   /* Visitor location (approximate, from IP lookup; never stored) */
+  /* ===== SHARED VISITOR MAP =====
+     Paste your deployed Google Apps Script web-app URL here (see SRIC_Visitor_Map_Backend.gs).
+     Leave empty to show only the current visitor's own location. */
+  var VISITOR_API="";
+  var ALL=[];
   var VIS=null;
   function setVis(lat,lon,city,country){
     lat=parseFloat(lat);lon=parseFloat(lon);
     if(isNaN(lat)||isNaN(lon))return false;
-    VIS={p:ll(lat,lon),label:[city,country].filter(Boolean).join(", ")||"You"};return true;
+    VIS={p:ll(lat,lon),label:[city,country].filter(Boolean).join(", ")||"You",raw:{lat:lat,lon:lon,city:city||"",country:country||""}};return true;
   }
   fetch("https://ipwho.is/").then(function(r){return r.json();}).then(function(d){
     if(!d||d.success===false||!setVis(d.latitude,d.longitude,d.city,d.country))throw 0;
@@ -5229,8 +5234,25 @@ function toggleGovProfile(panelId, btn){
     return fetch("https://ipapi.co/json/").then(function(r){return r.json();}).then(function(d){
       setVis(d.latitude,d.longitude,d.city,d.country_name);
     });
-  }).catch(function(){});
+  }).catch(function(){}).then(syncAll);
   window.__sricSetVisitor=setVis;
+  window.__sricSetAll=function(a){ALL=a.map(function(v){return {p:ll(v.lat,v.lon),n:v.count||1};});};
+  function syncAll(){
+    if(!VISITOR_API)return;
+    try{
+      if(VIS&&!sessionStorage.getItem("sricMapPosted")){
+        fetch(VISITOR_API,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify(VIS.raw)});
+        sessionStorage.setItem("sricMapPosted","1");
+      }
+    }catch(e){}
+    var go=function(){
+      fetch(VISITOR_API).then(function(r){return r.json();}).then(function(list){
+        if(Array.isArray(list))ALL=list.slice(0,800).map(function(v){return {p:ll(+v.lat,+v.lon),n:+v.count||1};});
+      }).catch(function(){});
+    };
+    setTimeout(go,VIS?1200:0);
+    setInterval(go,120000);
+  }
 
   function makeGlobe(cv,o){
     if(!cv)return;
@@ -5279,6 +5301,15 @@ function toggleGovProfile(panelId, btn){
         var ph=(ts/1300)%1, s=W/520;
         ctx.beginPath();ctx.arc(m[0],m[1],(4+ph*22)*s,0,7);ctx.strokeStyle="rgba(242,185,59,"+(1-ph)+")";ctx.lineWidth=2*s;ctx.stroke();
         ctx.beginPath();ctx.arc(m[0],m[1],5*s,0,7);ctx.fillStyle="#f2b93b";ctx.fill();ctx.strokeStyle="#fff";ctx.lineWidth=1.5*s;ctx.stroke();
+      }
+      // all visitors (shared map)
+      for(var vi=0;vi<ALL.length;vi++){
+        var av=proj(ALL[vi].p,ry); if(av[2]<=0)continue;
+        var rr=(2.2+Math.min(5,Math.log(ALL[vi].n+1)*1.2))*(W/520);
+        var gg=ctx.createRadialGradient(av[0],av[1],0,av[0],av[1],rr*3);
+        gg.addColorStop(0,"rgba(46,196,214,.55)");gg.addColorStop(1,"rgba(46,196,214,0)");
+        ctx.beginPath();ctx.arc(av[0],av[1],rr*3,0,7);ctx.fillStyle=gg;ctx.fill();
+        ctx.beginPath();ctx.arc(av[0],av[1],rr,0,7);ctx.fillStyle="#7ff0ff";ctx.fill();
       }
       // visitor location + arc to SRIC
       if(VIS){
