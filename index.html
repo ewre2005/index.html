@@ -484,7 +484,7 @@ section{
     background:#123f73;
     color:#fff;
     padding:12px 10px;
-    text-align:left;
+    text-align:center;
     font-size:13px;
     position:sticky;
     top:0;
@@ -507,7 +507,7 @@ section{
 }
 
 .amount{
-    text-align:right;
+    text-align:center;
     white-space:nowrap;
 }
 
@@ -1066,6 +1066,329 @@ footer{
     to{opacity:1;transform:translateY(0)}
 }
 
+
+/* =========================================================
+   GOVERNANCE STRUCTURE (ABOUT SECTION)
+========================================================= */
+.governance-block{
+    margin-top:34px;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 3px 16px rgba(0,0,0,.07);
+    border-top:4px solid #123f73;
+}
+
+.governance-header{
+    margin-bottom:20px;
+}
+
+.governance-header h3{
+    color:#092f5b;
+    font-size:23px;
+    margin-bottom:6px;
+}
+
+.governance-header p{
+    color:#666;
+    font-size:14px;
+    text-align:justify;
+}
+
+.governance-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.gov-tier-card{
+    background:#f8fbfe;
+    border:1px solid #dce5ee;
+    border-left:4px solid #123f73;
+    border-radius:8px;
+    padding:18px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.gov-tier-badge{
+    display:inline-block;
+    width:fit-content;
+    background:#edf3f8;
+    color:#123f73;
+    font-size:11px;
+    font-weight:700;
+    padding:3px 9px;
+    border-radius:12px;
+    text-transform:uppercase;
+    letter-spacing:.4px;
+}
+
+.gov-card-top{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.gov-photo{
+    width:58px;
+    height:58px;
+    min-width:58px;
+    max-width:58px;
+    min-height:58px;
+    max-height:58px;
+    flex:0 0 58px;
+    border-radius:24%;
+    overflow:hidden;
+    background:#edf3f8;
+    border:1px solid #cbd9e6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+    color:#123f73;
+    font-size:15px;
+    position:relative;
+}
+
+.gov-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    position:relative;
+    z-index:2;
+}
+
+.gov-photo span{
+    position:absolute;
+    z-index:1;
+}
+
+.gov-card-headings{
+    min-width:0;
+    flex:1;
+}
+
+.gov-tier-card h4{
+    color:#092f5b;
+    font-size:16px;
+    margin-top:0;
+}
+
+.gov-tier-role{
+    font-size:12px;
+    font-weight:600;
+    color:#b88200;
+}
+
+.gov-tier-card p{
+    color:#555;
+    font-size:13px;
+    text-align:justify;
+    margin:0;
+}
+
+.gov-expand-btn{
+    margin-top:auto;
+    align-self:flex-start;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:7px 12px;
+    border-radius:5px;
+    border:1px solid #123f73;
+    background:#fff;
+    color:#123f73;
+    font-size:12px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.2s ease;
+}
+
+.gov-expand-btn:hover,
+.gov-expand-btn[aria-expanded="true"]{
+    background:#123f73;
+    color:#fff;
+}
+
+.gov-expand-chevron{
+    display:inline-block;
+    font-size:11px;
+    transition:transform .2s ease;
+}
+
+.gov-expand-btn[aria-expanded="true"] .gov-expand-chevron{
+    transform:rotate(180deg);
+}
+
+.gov-profile-panel{
+    display:none;
+    margin-top:6px;
+    padding-top:12px;
+    border-top:1px dashed #c8d6e5;
+    animation:govPanelReveal .2s ease;
+}
+
+.gov-profile-panel.open{
+    display:block;
+}
+
+@keyframes govPanelReveal{
+    from{opacity:0;transform:translateY(-4px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+.gov-profile-meta{
+    font-size:12px;
+    color:#425669;
+    margin-bottom:8px;
+}
+
+.gov-profile-meta div{
+    margin-bottom:4px;
+}
+
+.gov-profile-list{
+    padding-left:16px;
+    margin:6px 0 0;
+}
+
+.gov-profile-list li{
+    font-size:12px;
+    color:#4c5d6d;
+    margin-bottom:4px;
+    text-align:left;
+}
+
+.governance-note{
+    margin-top:18px;
+    padding:12px 15px;
+    background:#fff9e6;
+    border-left:3px solid #e0a000;
+    border-radius:6px;
+    font-size:12.5px;
+    color:#5a4a12;
+}
+
+@media(max-width:950px){
+    .governance-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+
+.gov-roster-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    margin-top:22px;
+}
+
+.gov-roster-panel{
+    background:#f8fbfe;
+    border:1px solid #dce5ee;
+    border-top:3px solid #123f73;
+    border-radius:8px;
+    padding:18px 20px;
+}
+
+.gov-roster-panel h4{
+    color:#092f5b;
+    font-size:16px;
+    margin-bottom:12px;
+}
+
+.gov-member-list{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:grid;
+    gap:10px;
+}
+
+.gov-member-item{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:10px 12px;
+    background:#fff;
+    border:1px solid #e4ebf2;
+    border-radius:6px;
+}
+
+.gov-member-left{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    min-width:0;
+}
+
+.gov-member-photo{
+    width:60px;
+    height:60px;
+    min-width:60px;
+    max-width:60px;
+    min-height:60px;
+    max-height:60px;
+    flex:0 0 60px;
+    border-radius:24%;
+    overflow:hidden;
+    background:#edf3f8;
+    border:1px solid #cbd9e6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+    color:#123f73;
+    font-size:12px;
+    position:relative;
+}
+
+.gov-member-photo img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    position:relative;
+    z-index:2;
+}
+
+.gov-member-photo span{
+    position:absolute;
+    z-index:1;
+}
+
+.gov-member-name{
+    font-size:13.5px;
+    font-weight:700;
+    color:#092f5b;
+    line-height:1.3;
+}
+
+.gov-member-role{
+    font-size:12px;
+    font-weight:600;
+    color:#b88200;
+    white-space:nowrap;
+}
+
+@media(max-width:950px){
+    .gov-roster-grid{
+        grid-template-columns:1fr;
+    }
+    .gov-member-item{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+    .gov-member-role{
+        white-space:normal;
+        padding-left:55px;
+    }
+}
+
 /* =========================================================
    INTEGRATED SUBJECT MATTER EXPERT DIRECTORY
 ========================================================= */
@@ -1477,6 +1800,151 @@ footer{
     .expert-project-mini{grid-template-columns:repeat(2,1fr)}
 }
 
+
+/* Year-wise summary table: refined look */
+#summaryBody{font-variant-numeric:tabular-nums}
+.summary-table{
+    min-width:0;
+    border-collapse:separate;
+    border-spacing:0;
+    border:1px solid #d5e0ec;
+    border-top:4px solid #e4a400;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 24px rgba(18,63,115,.10);
+}
+.summary-table th,
+.summary-table td,
+.summary-table td.amount{text-align:center;vertical-align:middle}
+.summary-table th{
+    background:linear-gradient(135deg,#0b2f5c,#1a5a9a);
+    color:#fff;
+    font-size:12px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    padding:16px 10px;
+    position:static;
+}
+.summary-table td{
+    padding:14px 10px;
+    font-size:14px;
+    color:#1f3550;
+    border-bottom:1px solid #e6edf4;
+}
+.summary-table tbody tr{transition:background .2s, transform .2s}
+.summary-table tbody tr:nth-child(even){background:#f6f9fd}
+.summary-table tbody tr:hover{background:#e8f1fb}
+.sno{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:28px;height:28px;border-radius:50%;
+    background:#edf3f8;color:#123f73;font-weight:700;font-size:12px;
+}
+.fy-pill{
+    display:inline-block;
+    background:linear-gradient(135deg,#eef5fc,#dfeaf6);
+    color:#0b2f5c;
+    border:1px solid #c3d5e8;
+    border-radius:20px;
+    padding:4px 16px;
+    font-weight:700;
+    font-size:13px;
+}
+.count-badge{
+    display:inline-block;min-width:36px;
+    background:linear-gradient(135deg,#123f73,#1a5a9a);
+    color:#fff;border-radius:8px;
+    padding:4px 10px;font-weight:700;font-size:13px;
+}
+.fee-cell{min-width:240px}
+.fee-top{
+    display:flex;justify-content:center;align-items:baseline;gap:10px;
+}
+.fee-value{font-weight:800;color:#092f5b;font-size:15px}
+.fee-share{font-size:12px;color:#6d7f92;font-weight:600}
+.fee-bar{
+    width:75%;max-width:280px;height:9px;
+    background:#e3ebf3;border-radius:6px;
+    margin:7px auto 0;overflow:hidden;
+}
+.fee-bar span{
+    display:block;height:100%;width:var(--w);
+    background:linear-gradient(90deg,#123f73,#2c8ac4 60%,#e4a400);
+    border-radius:6px;
+    animation:feeGrow .9s ease-out both;
+}
+@keyframes feeGrow{from{width:0}to{width:var(--w)}}
+.summary-table .summary-total td{
+    background:linear-gradient(135deg,#0b2f5c,#1a5a9a);
+    color:#fff;
+    font-weight:800;
+    border-bottom:0;
+    text-transform:uppercase;
+    letter-spacing:.7px;
+    padding:16px 10px;
+}
+.summary-table .summary-total .fee-value{color:#ffd15c;font-size:16px}
+.summary-table .summary-total .count-badge{background:#e4a400;color:#fff}
+@media (prefers-reduced-motion:reduce){.fee-bar span{animation:none}}
+
+/* Detailed project table: refined look */
+.detail-table{
+    border-collapse:separate;
+    border-spacing:0;
+    border:1px solid #d5e0ec;
+    border-top:4px solid #e4a400;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 8px 24px rgba(18,63,115,.10);
+    font-variant-numeric:tabular-nums;
+}
+.detail-table th{
+    background:linear-gradient(135deg,#0b2f5c,#1a5a9a);
+    color:#fff;
+    font-size:12px;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    padding:16px 12px;
+    text-align:center;
+}
+.detail-table td{
+    padding:14px 12px;
+    font-size:13.5px;
+    color:#1f3550;
+    border-bottom:1px solid #e6edf4;
+    vertical-align:middle;
+    text-align:center;
+}
+.detail-table th:nth-child(2),
+.detail-table th:nth-child(4),
+.detail-table td.proj-name,
+.detail-table td.proj-agency{text-align:left}
+.detail-table tbody tr{transition:background .2s}
+.detail-table tbody tr:nth-child(even){background:#f6f9fd}
+.detail-table tbody tr:hover{background:#e8f1fb}
+.detail-table td.proj-name{font-weight:600;color:#092f5b;line-height:1.5;min-width:340px}
+.detail-table td.proj-agency{color:#4d6176;min-width:200px}
+.fee-chip{
+    display:inline-block;
+    background:#fff4d6;
+    color:#8a5d00;
+    border:1px solid #f0cf7a;
+    border-radius:8px;
+    padding:4px 11px;
+    font-weight:800;
+    font-size:13px;
+    white-space:nowrap;
+}
+.detail-table tfoot td{
+    background:linear-gradient(135deg,#0b2f5c,#1a5a9a);
+    color:#fff;
+    font-weight:800;
+    border-bottom:0;
+    padding:16px 12px;
+    text-transform:uppercase;
+    letter-spacing:.7px;
+}
+.detail-table tfoot .detail-total-label{text-align:right}
+.detail-table tfoot .detail-total-value{color:#ffd15c;font-size:15px;text-align:center}
 </style>
 
 <!-- Revenue Created: Net Fee / Charges (₹) is summed across the Project Database. -->
@@ -1618,6 +2086,276 @@ footer{
 }
 </style>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style id="sric-visual-refresh">
+/* ===== SRIC visual refresh: overrides only, no content changes ===== */
+:root{
+  --navy:#0a2a52; --navy-deep:#061b38; --navy-mid:#14477f;
+  --gold:#c8962b; --gold-soft:#f6ecd3;
+  --paper:#f3f5f9; --ink:#1d2733; --muted:#5d6876; --line:#e3e8ef;
+  --shadow:0 1px 2px rgba(10,42,82,.06),0 8px 24px rgba(10,42,82,.08);
+  --shadow-lg:0 2px 4px rgba(10,42,82,.08),0 16px 36px rgba(10,42,82,.14);
+}
+body{font-family:"Public Sans","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);}
+h1,h2,h3,.panel-title,.section-title h2{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;letter-spacing:-.005em;}
+
+/* top bar + header */
+.topbar{background:var(--navy-deep);font-size:12.5px;letter-spacing:.01em;}
+.header{background:#fff;border-bottom:0;padding:18px 4%;position:relative;}
+.header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;
+  background:linear-gradient(90deg,var(--gold) 0,var(--gold) 120px,var(--navy) 120px,var(--navy-mid) 100%);}
+.logo{width:76px;height:76px;border-radius:14px;box-shadow:0 0 0 1px var(--line),0 4px 14px rgba(10,42,82,.12);background:#fff;padding:4px;}
+.brand h1{font-size:26px;font-weight:700;color:var(--navy);line-height:1.2;}
+.brand h2{font-family:"Public Sans",sans-serif;font-size:15.5px;font-weight:500;color:var(--muted);margin-top:3px;}
+
+/* navigation */
+.navbar{background:var(--navy);box-shadow:0 6px 18px rgba(6,27,56,.18);}
+.nav-links a{font-size:14px;font-weight:500;padding:16px 18px;position:relative;transition:background .2s,color .2s;}
+.nav-links a:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;background:var(--gold);
+  transform:scaleX(0);transform-origin:left;transition:transform .25s;}
+.nav-links a:hover,.nav-links a.active{background:rgba(255,255,255,.07);color:#fff;}
+.nav-links a:hover:after,.nav-links a.active:after{transform:scaleX(1);}
+
+/* hero */
+.hero{position:relative;min-height:470px;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(200,150,43,.28),transparent 60%),
+    radial-gradient(700px 500px at 0% 110%,rgba(20,71,127,.9),transparent 65%),
+    linear-gradient(135deg,var(--navy-deep),var(--navy) 55%,var(--navy-mid));}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:44px 44px;
+  -webkit-mask-image:linear-gradient(100deg,transparent 20%,#000 90%);mask-image:linear-gradient(100deg,transparent 20%,#000 90%);}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,var(--gold),transparent 70%);}
+.hero-content{position:relative;z-index:1;}
+.hero-tag{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(4px);
+  padding:7px 16px;font-weight:500;letter-spacing:.02em;}
+.hero h1{font-size:clamp(32px,5vw,54px);font-weight:700;line-height:1.12;max-width:860px;text-wrap:balance;}
+.hero p{font-size:17.5px;line-height:1.7;color:#dbe8f6;}
+.btn{border-radius:8px;padding:12px 24px;font-size:14.5px;transition:transform .18s,box-shadow .18s,background .18s,color .18s;}
+.btn-primary{background:var(--gold);color:#1b1405;box-shadow:0 6px 18px rgba(200,150,43,.35);}
+.btn-primary:hover{background:#d9a738;transform:translateY(-2px);}
+.btn-outline{border-color:rgba(255,255,255,.7);}
+.btn-outline:hover{background:#fff;color:var(--navy);transform:translateY(-2px);}
+
+/* sections */
+.section{padding:84px 0;}
+.section-light{background:#fff;}
+.section-title{margin-bottom:48px;}
+.section-title .small-title{display:inline-block;color:#8a6410;background:var(--gold-soft);
+  padding:5px 14px;border-radius:999px;text-transform:none;letter-spacing:.02em;font-size:13px;font-weight:600;}
+.section-title h2{font-size:clamp(26px,3.4vw,36px);font-weight:700;color:var(--navy);margin:12px 0 14px;}
+.section-title h2:after{content:"";display:block;width:56px;height:3px;border-radius:2px;background:var(--gold);margin:14px auto 0;}
+.section-title p{font-size:16px;color:var(--muted);}
+
+/* cards and panels */
+.about-text,.info-card,.service-card,.process-card,.stat-card,.panel,.notice-list,.download-item,.contact-card{
+  border-radius:14px;box-shadow:var(--shadow);border:1px solid var(--line);}
+.about-text{padding:36px;}
+.about-text h3{font-size:25px;color:var(--navy);}
+.about-text p{color:#46515e;line-height:1.75;}
+.info-card{border-left:4px solid var(--gold);transition:box-shadow .2s;}
+.info-card:hover{box-shadow:var(--shadow-lg);}
+.info-card h4{color:var(--navy);}
+.about-list li{border-bottom:1px dashed var(--line);}
+.about-list li:before{color:var(--gold);}
+
+.stat-card{border-top:0;position:relative;overflow:hidden;padding:28px 22px;}
+.stat-card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--navy),var(--navy-mid));}
+.stat-number{font-family:"Source Serif 4",Georgia,serif;font-size:34px;font-weight:700;color:var(--navy);}
+.stat-label{color:var(--muted);font-weight:500;}
+
+.service-card{padding:30px;transition:transform .25s,box-shadow .25s;}
+.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.service-icon{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:14px;
+  background:linear-gradient(135deg,#eaf1fa,var(--gold-soft));font-size:28px;margin-bottom:16px;}
+.service-card h3{color:var(--navy);font-size:20px;}
+.process-number{background:linear-gradient(135deg,var(--navy),var(--navy-mid));box-shadow:0 6px 14px rgba(10,42,82,.25);}
+.process-card h3{color:var(--navy);}
+
+.panel{padding:32px;}
+.panel-title{font-size:24px;color:var(--navy);}
+
+/* governance + experts */
+.governance-block,.gov-tier-card,.gov-roster-panel,.expert-card{border-radius:14px !important;}
+.gov-tier-card,.gov-roster-panel,.expert-card{box-shadow:var(--shadow) !important;border:1px solid var(--line) !important;transition:box-shadow .2s,transform .2s;}
+.gov-tier-card:hover,.expert-card:hover{box-shadow:var(--shadow-lg) !important;transform:translateY(-3px);}
+.gov-tier-card h4,.governance-header h3,.gov-roster-panel h4,.expert-card-top h3{font-family:"Source Serif 4",Georgia,serif;color:var(--navy);}
+.gov-expand-btn,.expert-view-btn{border-radius:8px !important;transition:background .2s,color .2s,box-shadow .2s;}
+
+/* tables */
+.table-responsive{border-radius:12px;border:1px solid var(--line);background:#fff;}
+.project-table th{background:var(--navy);font-weight:600;padding:14px 12px;font-size:13px;}
+.project-table td{padding:13px 12px;border-bottom:1px solid #edf0f5;font-size:13.5px;}
+.project-table tbody tr:nth-child(even){background:#f8fafc;}
+.project-table tbody tr:hover{background:#eef4fb;}
+.project-table tfoot th{background:var(--gold-soft);color:#5f4608;}
+
+/* inputs */
+.search-box,.year-select,.chart-select{border:1px solid #cfd8e3;border-radius:8px;padding:11px 14px;font-family:inherit;transition:border-color .2s,box-shadow .2s;}
+.search-box:focus,.year-select:focus,.chart-select:focus{outline:0;border-color:var(--navy-mid);box-shadow:0 0 0 3px rgba(20,71,127,.18);}
+
+/* notices, downloads, contact */
+.notice-item{padding:18px 22px;transition:background .2s;}
+.notice-item:hover{background:#f7f9fc;}
+.notice-date{background:var(--navy);color:#fff;border-radius:8px;}
+.notice-content h4,.download-item h4,.contact-card h3{color:var(--navy);}
+.download-item{transition:box-shadow .2s,transform .2s;}
+.download-item:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);}
+.download-btn{border-radius:8px;}
+.contact-icon{border-radius:12px;}
+
+/* footer + back to top */
+footer{background:linear-gradient(180deg,var(--navy),var(--navy-deep));border-top:4px solid var(--gold);}
+#topButton{border-radius:12px;box-shadow:0 8px 20px rgba(6,27,56,.3);}
+
+/* accessibility */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+@media (max-width:760px){
+  .section{padding:56px 0;}
+  .hero{min-height:400px;}
+  .brand h1{font-size:19px;}
+  .about-text{padding:24px;}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important;}}
+</style>
+<style id="sric-science-theme">
+:root{--cyan:#2ec4d6;--cyan-soft:#e3f8fb;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;}
+
+/* hero: lab / instrument feel */
+.hero{background:
+  radial-gradient(700px 480px at 78% 40%,rgba(46,196,214,.20),transparent 62%),
+  radial-gradient(900px 420px at 90% -10%,rgba(200,150,43,.18),transparent 60%),
+  linear-gradient(135deg,#041428,#07254a 55%,#0d3a6b) !important;}
+.hero:before{background-image:
+  linear-gradient(rgba(46,196,214,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(46,196,214,.07) 1px,transparent 1px),
+  linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) !important;
+  background-size:176px 176px,176px 176px,44px 44px,44px 44px !important;
+  -webkit-mask-image:none !important;mask-image:none !important;}
+.hero:after{background:linear-gradient(90deg,var(--cyan),var(--gold) 40%,transparent 85%) !important;}
+.hero-orbits{position:absolute;right:max(2%,calc((100% - 1400px)/2));top:50%;width:min(560px,46vw);transform:translateY(-50%);
+  color:rgba(150,220,235,.9);pointer-events:none;z-index:0;}
+.hero-orbits .orb{transform-origin:300px 300px;}
+.hero-orbits .o1{animation:orbspin 26s linear infinite;}
+.hero-orbits .o2{animation:orbspin 38s linear infinite reverse;transform:rotate(60deg);}
+.hero-orbits .o3{animation:orbspin 52s linear infinite;transform:rotate(120deg);}
+@keyframes orbspin{to{transform:rotate(360deg);}}
+.hero-orbits .o2{animation-name:orbspin2}.hero-orbits .o3{animation-name:orbspin3}
+@keyframes orbspin2{from{transform:rotate(60deg)}to{transform:rotate(-300deg)}}
+@keyframes orbspin3{from{transform:rotate(120deg)}to{transform:rotate(480deg)}}
+.hero-tag{font-family:var(--mono);font-size:12.5px;border-color:rgba(46,196,214,.55);color:#bff0f6;}
+.hero h1{max-width:760px;}
+@media(max-width:900px){.hero-orbits{opacity:.35;width:90vw;right:-20%;}}
+
+/* scientific accents elsewhere */
+.stat-number,.project-count,.notice-date,.amount,.process-number,.expert-project-mini strong{font-family:var(--mono);}
+.stat-card:before{background:linear-gradient(90deg,var(--cyan),var(--navy-mid)) !important;}
+.section-title .small-title{background:var(--cyan-soft);color:#0a6b78;font-family:var(--mono);font-weight:500;font-size:12.5px;}
+.section-title h2:after{background:linear-gradient(90deg,var(--cyan),var(--gold));width:72px;}
+.section.section-light,.section{background-image:radial-gradient(rgba(10,42,82,.07) 1px,transparent 1.2px);background-size:22px 22px;}
+.section.section-light{background-color:#fff;}
+.service-icon{background:linear-gradient(135deg,var(--cyan-soft),#eef3fb) !important;border:1px solid #cfeaf0;}
+.info-card{border-left-color:var(--cyan) !important;}
+.project-table th{background:linear-gradient(180deg,#0d3260,#0a2a52) !important;font-family:var(--mono);font-weight:500;font-size:12px;}
+.nav-links a:after{background:var(--cyan) !important;}
+.notice-date{background:linear-gradient(135deg,var(--navy),var(--navy-mid)) !important;}
+footer{background:linear-gradient(180deg,#0a2a52,#041428) !important;border-top-color:var(--cyan) !important;}
+
+/* visitor band */
+.visitor-band{position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(600px 420px at 25% 50%,rgba(46,196,214,.18),transparent 65%),linear-gradient(180deg,#041428,#071f3f);
+  padding:56px 0;border-bottom:4px solid var(--gold);}
+.visitor-band:before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(46,196,214,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(46,196,214,.06) 1px,transparent 1px);background-size:44px 44px;}
+.visitor-inner{position:relative;display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:56px;align-items:center;}
+.globe-wrap{position:relative;aspect-ratio:1;max-width:420px;width:100%;margin:auto;}
+.globe-wrap canvas{width:100%;height:100%;display:block;}
+.globe-tag{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);white-space:nowrap;font:500 12px var(--mono);
+  background:rgba(4,20,40,.85);border:1px solid rgba(46,196,214,.5);color:#bff0f6;padding:6px 12px;border-radius:999px;}
+.globe-tag i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:8px;box-shadow:0 0 0 0 rgba(200,150,43,.7);animation:ping 2s infinite;}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(200,150,43,0);}100%{box-shadow:0 0 0 0 rgba(200,150,43,0);}}
+.visitor-kicker{font:500 13px var(--mono);color:var(--cyan);margin-bottom:6px;}
+.visitor-copy h2{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(26px,3.4vw,38px);margin-bottom:22px;}
+.odometer{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px;}
+.odometer .digit{width:clamp(38px,6vw,56px);height:clamp(56px,8.5vw,78px);display:flex;align-items:center;justify-content:center;
+  font:600 clamp(28px,4.6vw,44px) var(--mono);color:#fff;border-radius:8px;position:relative;
+  background:linear-gradient(180deg,#0f3868 0,#0f3868 49%,#0a2a52 50%,#0a2a52 100%);
+  border:1px solid rgba(46,196,214,.4);box-shadow:inset 0 -6px 12px rgba(0,0,0,.25),0 6px 16px rgba(0,0,0,.3);}
+.odometer .digit:after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.45);}
+.odometer .sep{align-self:flex-end;font:600 34px var(--mono);color:var(--cyan);padding:0 1px 6px;}
+.visitor-note{color:#a9c2dc;font-size:14px;max-width:520px;}
+.visitor-meta{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap;}
+.visitor-meta div{border-left:2px solid var(--cyan);padding-left:12px;}
+.visitor-meta b{display:block;font:600 20px var(--mono);}
+.visitor-meta span{font-size:12px;color:#9db8d4;}
+@media(max-width:820px){.visitor-inner{grid-template-columns:1fr;gap:34px;text-align:center}.odometer,.visitor-meta{justify-content:center}.visitor-note{margin:auto}}
+</style>
+<style id="sric-real-globe-css">
+.hero-orbits{display:none !important;}
+.hero-globe{position:absolute;z-index:0;pointer-events:none;
+  width:min(560px,70vw);height:min(560px,70vw);right:max(3%,calc((100% - 1400px)/2));top:50%;transform:translateY(-50%);opacity:.92;}
+.hero-content{text-shadow:0 2px 14px rgba(4,20,40,.55);}
+.hero h1,.hero p{position:relative;}
+@media(max-width:900px){.hero-globe{right:50%;transform:translate(50%,-50%);opacity:.45;width:110vw;height:110vw;}}
+</style>
+<style id="sric-footer-visitors">
+.footer-visitors{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;padding:30px 0 22px;
+  border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:6px;}
+.fv-label{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600;color:#fff;}
+.footer-visitors .odometer{margin:0;gap:5px;flex-wrap:nowrap;}
+.footer-visitors .odometer .digit{width:32px;height:44px;font-size:23px;border-radius:6px;}
+.footer-visitors .odometer .sep{font-size:22px;padding:0 0 4px;}
+</style>
+<style id="sric-footer-compact">
+footer{padding:14px 0 !important;border-top-width:3px !important;}
+footer .container{display:flex;align-items:center;justify-content:space-between;gap:10px 28px;flex-wrap:wrap;}
+.footer-visitors{padding:0 !important;margin:0 !important;border:0 !important;gap:12px !important;justify-content:flex-start !important;}
+.fv-label{font-size:15px !important;}
+.footer-visitors .odometer .digit{width:24px !important;height:32px !important;font-size:17px !important;border-radius:5px !important;}
+.footer-visitors .odometer .sep{font-size:16px !important;padding:0 !important;}
+.footer-bottom{border:0 !important;margin:0 !important;padding:0 !important;text-align:right !important;font-size:12px !important;flex:1 1 360px;}
+footer .footer-bottom{padding-right:60px !important;}
+@media(max-width:760px){footer .footer-bottom{padding-right:0 !important;}footer .container{justify-content:center;}.footer-bottom{text-align:center !important;}}
+</style>
+<style id="sric-contact-refresh">
+#contact{position:relative;background:linear-gradient(180deg,#fff,#eef3f9);}
+#contact .section-title h3{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(26px,3.4vw,36px);font-weight:700;color:var(--navy);margin:12px 0 14px;}
+#contact .section-title h3:after{content:"";display:block;width:72px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--cyan),var(--gold));margin:14px auto 0;}
+#contact .section-title p{font-size:16px;color:var(--muted);}
+#contact .contact-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px;align-items:stretch;}
+#contact .contact-card{border-radius:18px;padding:34px;}
+#contact .contact-card:first-child{position:relative;overflow:hidden;color:#fff;border:0;
+  background:radial-gradient(420px 300px at 100% 0,rgba(46,196,214,.25),transparent 65%),linear-gradient(150deg,#0a2a52,#041428);
+  box-shadow:0 18px 40px rgba(6,27,56,.28);}
+#contact .contact-card:first-child:before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(46,196,214,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(46,196,214,.07) 1px,transparent 1px);background-size:36px 36px;}
+#contact .contact-card:first-child>*{position:relative;}
+#contact .contact-card:first-child h3{font-family:"Source Serif 4",Georgia,serif;color:#fff;font-size:24px;margin-bottom:24px;
+  padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.16);}
+#contact .contact-card:first-child .contact-row{gap:16px;margin-bottom:22px;align-items:flex-start;}
+#contact .contact-card:first-child .contact-icon{width:46px;height:46px;border-radius:12px;color:var(--cyan);
+  background:rgba(46,196,214,.12);border:1px solid rgba(46,196,214,.4);}
+#contact .contact-card:first-child .contact-row h4{color:var(--cyan);font:500 12.5px var(--mono);margin-bottom:3px;}
+#contact .contact-card:first-child .contact-row p{color:#e4eef8;font-size:14.5px;line-height:1.55;text-align:left;margin:0;}
+.c-link{color:#fff;border-bottom:1px dashed rgba(255,255,255,.45);transition:color .2s,border-color .2s;}
+.c-link:hover{color:var(--gold);border-color:var(--gold);}
+.c-sep{color:var(--cyan);margin:0 8px;}
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;}
+.btn-outline-dark{border:1px solid rgba(255,255,255,.6);color:#fff;}
+.btn-outline-dark:hover{background:#fff;color:var(--navy);}
+#contact .contact-map-card{padding:0;overflow:hidden;display:flex;flex-direction:column;}
+#contact .contact-map-card h3{font-family:"Source Serif 4",Georgia,serif;color:var(--navy);font-size:20px;margin:0;padding:20px 26px;
+  border-bottom:3px solid var(--gold);background:#fff;}
+#contact .contact-map-card .contact-row{margin:0;flex:1;display:block;}
+#contact .map-container{height:100%;min-height:340px;}
+#contact .map-container iframe{width:100% !important;height:100% !important;min-height:340px;display:block;}
+@media(max-width:860px){#contact .contact-grid{grid-template-columns:1fr;}#contact .contact-card{padding:26px;}#contact .contact-map-card{padding:0;}}
+</style>
+<style id="sric-title-fix">
+.section-title .small-title:has(h2){background:none;padding:0;border-radius:0;display:block;}
+</style>
 </head>
 
 <body>
@@ -1743,7 +2481,8 @@ footer{
 
 <section id="home" class="hero">
 
-    <div class="hero-content">
+    <canvas id="heroGlobe" class="hero-globe" width="1000" height="1000" aria-hidden="true"></canvas>
+<div class="hero-content">
 
         <span class="hero-tag">
 SRIC CELL       •     CSVTU  
@@ -1773,6 +2512,9 @@ SRIC CELL       •     CSVTU
     </div>
 
 </section>
+
+
+
 
 
 <!-- =========================================================
@@ -1894,6 +2636,209 @@ SRIC activities are intended to strengthen the University's contribution towards
             </div>
 
         </div>
+
+<div class="governance-block" id="governance">
+    <div class="governance-header">
+        <h3>Governance Structure</h3>
+        <p>
+            The Sponsored Research and Industrial Consultancy (SRIC) Cell operates under the statutory framework of the Chhattisgarh Swami Vivekanand Technical University (CSVTU) Act, No. 25 of 2004, and applicable University rules (Regulation-26), financial procedures, and Standard Operating Procedures (SOPs) to ensure transparent approval, quality assurance, and timely project execution. 
+        </p>
+    </div>
+
+    <div class="governance-grid">
+        <div class="gov-tier-card">
+            <span class="gov-tier-badge">Apex Oversight</span>
+            <div class="gov-card-top">
+                <div class="gov-photo" aria-hidden="true">
+                    <img src="" alt="Executive & Academic Authorities profile photo" onerror="this.style.display='none'">
+                    <span>VC</span>
+                </div>
+                <div class="gov-card-headings">
+                    <h4>Executive &amp; Academic Authorities</h4>
+                    <div class="gov-tier-role">Vice-Chancellor &amp; University Statutory Bodies</div>
+                </div>
+            </div>
+
+            <button
+                type="button"
+                class="gov-expand-btn"
+                aria-expanded="false"
+                aria-controls="govProfileApex"
+                onclick="toggleGovProfile('govProfileApex', this)"
+            >
+                <span>Role</span>
+                <span class="gov-expand-chevron" aria-hidden="true">▼</span>
+            </button>
+            <div class="gov-profile-panel" id="govProfileApex">
+                <div class="gov-profile-meta">
+                    <div><strong>Designated Wing:</strong> Office of the Vice-Chancellor / Executive &amp; Academic Councils</div>
+                    <div><strong>Statutory Basis:</strong> CSVTU Act, No. 25 of 2004</div>
+                </div>
+                <ul class="gov-profile-list">
+                    <li>Provides overarching institutional policy direction, statutory approvals, and alignment with University research and academic mandates.</li>
+                  
+                </ul>
+            </div>
+        </div>
+
+        <div class="gov-tier-card">
+            <span class="gov-tier-badge">Administrative &amp; Financial Control</span>
+            <div class="gov-card-top">
+                <div class="gov-photo" aria-hidden="true">
+                    <img src="" alt="Registrar & Finance Wing profile photo" onerror="this.style.display='none'">
+                    <span>R</span>
+                </div>
+                <div class="gov-card-headings">
+                    <h4>Administrative Coordination &amp; Finance</h4>
+                    <div class="gov-tier-role">Registrar</div>
+                </div>
+            </div>
+
+            <button
+                type="button"
+                class="gov-expand-btn"
+                aria-expanded="false"
+                aria-controls="govProfileAdmin"
+                onclick="toggleGovProfile('govProfileAdmin', this)"
+            >
+                <span>Role</span>
+                <span class="gov-expand-chevron" aria-hidden="true">▼</span>
+            </button>
+            <div class="gov-profile-panel" id="govProfileAdmin">
+                <div class="gov-profile-meta">
+                    <div><strong>Designated Wing:</strong> Office of the Registrar &amp; University Accounts / Finance</div>
+                    <div><strong>Contact Email:</strong> sric@csvtu.ac.in</div>
+                </div>
+                <ul class="gov-profile-list">
+                    <li>Oversees official correspondence, agreements, invoicing, fund accounting, audit compliance, and adherence to testing and consultancy rules.</li>
+              
+                </ul>
+            </div>
+        </div>
+
+        <div class="gov-tier-card">
+            <span class="gov-tier-badge">Execution &amp; Technical Delivery</span>
+            <div class="gov-card-top">
+                <div class="gov-photo" aria-hidden="true">
+                    <img src="" alt="SRIC Cell, Principal Investigators & Experts profile photo" onerror="this.style.display='none'">
+                    <span>SRIC</span>
+                </div>
+                <div class="gov-card-headings">
+                    <h4>Research and Consultancy Activities</h4>
+                    <div class="gov-tier-role">SRIC Cell </div>
+                </div>
+            </div>
+
+            <button
+                type="button"
+                class="gov-expand-btn"
+                aria-expanded="false"
+                aria-controls="govProfileExecution"
+                onclick="toggleGovProfile('govProfileExecution', this)"
+            >
+                <span>Role</span>
+                <span class="gov-expand-chevron" aria-hidden="true">▼</span>
+            </button>
+            <div class="gov-profile-panel" id="govProfileExecution">
+                <div class="gov-profile-meta">
+                    <div><strong>Designated Wing:</strong> SRIC Cell, UTD Departments &amp; Empaneled Experts</div>
+                    <div><strong>Workflow:</strong> Proposal &rarr; Execution &rarr; Completion &amp; Closure</div>
+                </div>
+                <ul class="gov-profile-list">
+                    <li> Cross-departmental Coordination, Facilitates proposal vetting, multidisciplinary team formation, field/laboratory execution, technical reporting, and project closure.</li>
+                  
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="gov-roster-grid">
+        <div class="gov-roster-panel">
+            <h4>SRIC Committee</h4>
+            <ul class="gov-member-list">
+                <li class="gov-member-item">
+                    <div class="gov-member-left">
+                        <div class="gov-member-photo" aria-hidden="true">
+                            <img src="https://bitdurg.ac.in/assets/images/about/director.jpg" alt="Hon’ble Vice Chancellor, CSVTU photo" onerror="this.style.display='none'">
+                            <span>VC</span>
+                        </div>
+                        <div class="gov-member-name">Dr. Arun Arora, Vice Chancellor, CSVTU</div>
+                    </div>
+                    <div class="gov-member-role">Chairman</div>
+                </li>
+                <li class="gov-member-item">
+                    <div class="gov-member-left">
+                        <div class="gov-member-photo" aria-hidden="true">
+                            <img src="https://i1.rgstatic.net/ii/profile.image/906187310632966-1593063299197_Q512/Rajesh-Lalwani-2.jpg" alt="Registrar, CSVTU photo" onerror="this.style.display='none'">
+                            <span>RG</span>
+                        </div>
+                        <div class="gov-member-name"> Dr. Rajesh Lalwani, Registrar, CSVTU</div>
+                    </div>
+                    <div class="gov-member-role">University Member</div>
+                </li>
+                <li class="gov-member-item">
+                    <div class="gov-member-left">
+                        <div class="gov-member-photo" aria-hidden="true">
+                            <img src="" alt="Shri. A. K Sahu, CE, PHED, Jagdalpur, CG photo" onerror="this.style.display='none'">
+                            <span>AKS</span>
+                        </div>
+                        <div class="gov-member-name"> Shri. A. K Sahu, CE, PHED, Jagdalpur, CG</div>
+                    </div>
+                    <div class="gov-member-role">Nominated Member</div>
+                </li>
+                <li class="gov-member-item">
+                    <div class="gov-member-left">
+                        <div class="gov-member-photo" aria-hidden="true">
+                            <img src="" alt="Shri. B. K Dey, Retd. CGM, BSP photo" onerror="this.style.display='none'">
+                            <span>BKD</span>
+                        </div>
+                        <div class="gov-member-name">Shri. B. K Dey, Retd. CGM, BSP</div>
+                    </div>
+                    <div class="gov-member-role">Nominated Member</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="gov-roster-panel">
+            <h4>Administrative Staff</h4>
+            <ul class="gov-member-list">
+                <li class="gov-member-item">
+                    <div class="gov-member-left">
+                        <div class="gov-member-photo" aria-hidden="true">
+                            <img src="https://media.licdn.com/dms/image/v2/D4D03AQFzdarWsw36ew/profile-displayphoto-crop_800_800/B4DaElZICiIYAI-/0/1791628709922?e=1798070400&v=beta&t=Aa_ooh_OH0KJWUonRa55KAytYTd8M6jK5nyR7hM3mc0" onerror="this.style.display='none'">
+                            <span>MKS</span>
+                        </div>
+                        <div class="gov-member-name"> Dr.-ing. Manish Kumar Sinha</div>
+                    </div>
+<a href="https://sites.google.com/view/dr-manish-kumar-sinha/bio?authuser=0" target="_blank" class="download-btn">
+                    SRIC Prof. In-Charge  </a>
+                </li>
+                <li class="gov-member-item">
+                    <div class="gov-member-left">
+                        <div class="gov-member-photo" aria-hidden="true">
+                            <img src="https://scholar.googleusercontent.com/citations?view_op=view_photo&user=ewo96doAAAAJ&citpid=1" alt="Mr. Amit Prakash Multaniya photo" onerror="this.style.display='none'">
+                            <span>APM</span>
+                        </div>
+                        <div class="gov-member-name"> Mr. Amit Prakash Multaniya</div>
+                    </div>
+                    
+                         <a href="https://ewre2005.github.io/apm/" target="_blank" class="download-btn">
+  
+                    Scientific/Technical Officer
+                </a>
+
+                    
+           
+
+                </li>
+            </ul>
+        </div>
+    </div>
+
+   
+</div>
+
 
     </div>
 
@@ -2336,7 +3281,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             <div class="table-responsive">
 
-                <table class="project-table">
+                <table class="project-table summary-table">
 
                     <thead>
 
@@ -2426,7 +3371,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             <div class="table-responsive">
 
-                <table class="project-table">
+                <table class="project-table detail-table">
 
                     <thead>
 
@@ -2459,13 +3404,10 @@ SRIC activities are intended to strengthen the University's contribution towards
                     <tbody id="projectBody"></tbody>
 
                     <tfoot>
-
                         <tr>
-
-                       
-
+                            <td colspan="4" class="detail-total-label">Total of listed projects</td>
+                            <td class="detail-total-value" id="projectTotalFee">₹0.00 Lakh</td>
                         </tr>
-
                     </tfoot>
 
                 </table>
@@ -2739,7 +3681,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <div class="contact-row">
 
                     <div class="contact-icon">
-                        📍
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
                     </div>
 
                     <div>
@@ -2761,7 +3703,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <div class="contact-row">
 
                     <div class="contact-icon">
-                        ✉
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
                     </div>
 
                     <div>
@@ -2770,9 +3712,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                             Email
                         </h4>
 
-                        <p>
-                            sric@csvtu.ac.in
-                        </p>
+                        <p><a class="c-link" href="mailto:sric@csvtu.ac.in">sric@csvtu.ac.in</a></p>
 
                     </div>
 
@@ -2782,7 +3722,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <div class="contact-row">
 
                     <div class="contact-icon">
-                        ☎
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
                     </div>
 
                     <div>
@@ -2792,20 +3732,25 @@ SRIC activities are intended to strengthen the University's contribution towards
                         </h4>
 
                         <p>
-                            XXX-XXXXXXX
+                            <a class="c-link" href="tel:+917882445009">(+91) 788 2445009</a><span class="c-sep">/</span><a class="c-link" href="tel:+919584216188">(+91) 95842 16188</a>
                         </p>
 
                     </div>
 
                 </div>
 
+                <div class="contact-actions">
+                    <a class="btn btn-primary" href="mailto:sric@csvtu.ac.in">Send an email</a>
+                    <a class="btn btn-outline-dark" href="tel:+917882445009">Call the office</a>
+                </div>
+
             </div>
 
 
-            <div class="contact-card">
+            <div class="contact-card contact-map-card">
 
                 <h3>
-                    Map Location
+                    Find us on the map
                 </h3>
 
                 <div class="contact-row">
@@ -2847,6 +3792,11 @@ SRIC activities are intended to strengthen the University's contribution towards
     
 
    
+        <div class="footer-visitors">
+            <span class="fv-label">Visitors to this portal</span>
+            <div class="odometer" id="visitorOdometer" aria-live="polite" aria-label="Total visitors"></div>
+        </div>
+
         <div class="footer-bottom">
 
             © 2026 Chhattisgarh Swami Vivekanand Technical University, Bhilai. Sponsored Research & Industrial Consultancy Cell.
@@ -3251,45 +4201,57 @@ function yearProjectCount(year){
    SUMMARY TABLE
 ========================================================= */
 
+function lakh(value){
+    return "₹" + Math.round((value || 0) / 100000) + " Lakh";
+}
+
 function renderSummary(){
 
     const body =
         document.getElementById("summaryBody");
 
     const totals = yearTotals();
+    const maxTotal = Math.max.apply(null, totals) || 1;
+    const grandAmount = totals.reduce(function(a,b){ return a + b; }, 0);
 
     body.innerHTML = "";
 
-    let grandProjects=0;
-    let grandAmount=0;
+    let grandProjects = 0;
 
     years.forEach(function(year,index){
 
+        const count = yearProjectCount(year);
+        const pct = Math.round((totals[index] / maxTotal) * 100);
+        const share = grandAmount ? ((totals[index] / grandAmount) * 100).toFixed(1) : "0.0";
+
+        grandProjects += count;
+
         body.innerHTML += `
-
             <tr>
-
+                <td><span class="sno">${index + 1}</span></td>
                 <td>
-                    ${index + 1}
+                    <span class="fy-pill">${year}</span>
                 </td>
-
-                <td>
-                    ${year}
+                <td><span class="count-badge">${count}</span></td>
+                <td class="fee-cell">
+                    <div class="fee-top">
+                        <span class="fee-value">${lakh(totals[index])}</span>
+                        <span class="fee-share">${share}%</span>
+                    </div>
+                    <div class="fee-bar"><span style="--w:${pct}%"></span></div>
                 </td>
-
-                <td class="center">
-                    ${yearProjectCount(year)}
-                </td>
-
-                <td class="amount">
-                    ${money(totals[index])}
-                </td>
-
             </tr>
-
         `;
 
     });
+
+    body.innerHTML += `
+        <tr class="summary-total">
+            <td colspan="2">Total (${years.length} Financial Years)</td>
+            <td><span class="count-badge">${grandProjects}</span></td>
+            <td class="fee-cell"><span class="fee-value">${lakh(grandAmount)}</span></td>
+        </tr>
+    `;
 
 }
 
@@ -3323,7 +4285,9 @@ function populateYears(){
 ========================================================= */
 
 function renderProjects(){
-
+function lakh2(value){
+    return "₹" + ((value || 0) / 100000).toFixed(2) + " Lakh";
+}
     const search =
         document
         .getElementById("search")
@@ -3364,37 +4328,28 @@ function renderProjects(){
     body.innerHTML = "";
 
 
+    let filteredTotal = 0;
+
     filtered.forEach(function(project){
 
+        filteredTotal += project[4] || 0;
+
         body.innerHTML += `
-
             <tr>
-
-                <td>
-                    ${project[0]}
-                </td>
-
-                <td>
-                    ${project[1]}
-                </td>
-
-                <td>
-                    ${project[2]}
-                </td>
-
-                <td>
-                    ${project[3]}
-                </td>
-
-                <td class="amount">
-                    ${money(project[4])}
-                </td>
-
+                <td><span class="sno">${project[0]}</span></td>
+                <td class="proj-name">${project[1]}</td>
+                <td><span class="fy-pill">${project[2]}</span></td>
+                <td class="proj-agency">${project[3]}</td>
+                <td class="amount"><span class="fee-chip">${lakh2(project[4])}</span></td>
             </tr>
-
         `;
 
     });
+
+    const totalCell = document.getElementById("projectTotalFee");
+    if(totalCell){
+        totalCell.textContent = lakh2(filteredTotal);
+    }
 
 
     document.getElementById("projectCount").textContent =
@@ -3583,12 +4538,12 @@ window.addEventListener(
 
 const experts = [
 
-{ id: 1, name: "Dr.-Ing. Manish Kumar Sinha", initials: "MKS", photo: "https://www.csvtu.ac.in/ew/wp-content/uploads/2019/05/Manish%20Sinha.jpg", designation: "Assistant Professor", department: "Environmental & Water Resources Engineering", university: "University Teaching Department, CSVTU Bhilai", email: "mksinha@csvtu.ac.in", phone: "+91 9584216188", expertise: [ "Urban Hydrology", "Water Management", "Hydrological Modelling", "Surface & Groundwater Hydrology", "Extreme Weather", "Remote Sensing & GIS" ], qualifications: [ "Ph.D., Faculty of Georesources and Materials Engineering, RWTH Aachen University, Germany", "M.Tech. (Gold Medal), Water Resources Development & Irrigation Engineering, NIT Raipur", "B.E. Civil Engineering, Bhilai Institute of Technology, Durg" ], experience: ["HoD In-Charge, EWRE, UTD, CSVTU Bhilai",  "Assistant Professor, CSVTU Bhilai", "Research Assistant, RWTH Aachen University, Germany", "Visiting Research Fellow, CSIR-NEERI, Nagpur" ], projects: { sponsoredResearch: 2, industryResearch: 5, consultancy: 16 }, publications: { journals: 0, conferences: 0, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar:"https://scholar.google.de/citations?user=JAOXuYoAAAAJ&hl", scopus:"https://www.scopus.com/authid/detail.uri?authorId=59411044200" } },
+{ id: 1, name: "Dr.-Ing. Manish Kumar Sinha", initials: "MKS", photo: "https://media.licdn.com/dms/image/v2/D4D03AQFzdarWsw36ew/profile-displayphoto-crop_800_800/B4DaElZICiIYAI-/0/1791628709922?e=1798070400&v=beta&t=Aa_ooh_OH0KJWUonRa55KAytYTd8M6jK5nyR7hM3mc0", designation: "Assistant Professor", department: "Environmental & Water Resources Engineering", university: "University Teaching Department, CSVTU Bhilai", email: "mksinha@csvtu.ac.in", phone: "+91 9584216188", expertise: [ "Urban Hydrology", "Water Management", "Hydrological Modelling", "Surface & Groundwater Hydrology", "Extreme Weather", "Remote Sensing & GIS" ], qualifications: [ "Ph.D., Faculty of Georesources and Materials Engineering, RWTH Aachen University, Germany", "M.Tech. (Gold Medal), Water Resources Development & Irrigation Engineering, NIT Raipur", "B.E. Civil Engineering, Bhilai Institute of Technology, Durg" ], experience: ["HoD In-Charge, EWRE, UTD, CSVTU Bhilai",  "Assistant Professor, CSVTU Bhilai", "Research Assistant, RWTH Aachen University, Germany", "Visiting Research Fellow, CSIR-NEERI, Nagpur" ], projects: { sponsoredResearch: 2, industryResearch: 5, consultancy: 16 }, publications: { journals: 47, conferences: 0, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar:"https://scholar.google.de/citations?user=JAOXuYoAAAAJ&hl", scopus:"https://www.scopus.com/authid/detail.uri?authorId=59411044200" } },
 {
   id: 2,
   name: "Ms. Sandhya Ganwer",
   initials: "SG",
-photo:"https://www.csvtu.ac.in/ew/wp-content/uploads/2019/05/.Sandhya%20Ganwer%20CSVTU.jpg",
+photo:"https://csvtu.ac.in/images/utd/civil/sandhya.jpg",
  
  designation: "Assistant Professor",
   department: "Environmental & Water Resources Engineering",
@@ -3625,7 +4580,7 @@ profileLinks:{googleScholar:"https://scholar.google.com/citations?hl=en&user=6Fs
 },
  
 {
-id:4,
+id:8,
 name:"Mr. Shubham",
 initials:"S",
 photo:"https://lh3.googleusercontent.com/d/15cXqrurYbUQEn9J3GBcKLsZQu4Wdl8Hd=s220?authuser=2",
@@ -3660,6 +4615,7 @@ email:"scientificofficer@csvtu.ac.in",
 phone:"917777879919",
 expertise:["Hydrogeology","Engineering Geology","Geophysics","Geospatial Technology","Geomatics/UAV/DGPS","Marine and Atmospheric Sciences"],
 qualifications:[
+"DGCA Certification Course for Remote Pilot (Category-Rotorcraft VLOS, Class-Small), Chhattisgarh Swami Vivekanand Technical University (CSVTU), Bhilai, C.G.",
 "Post Graduate Diploma in RS & GIS Application for Natural Resources Management, IIRS, ISRO",
 "Master of Science in Geology, Department of Geology, Ranchi University",
 "Bachelor of Science in Geology, St. Xavier College, Ranchi University"
@@ -3670,13 +4626,100 @@ experience:[
 "Geophysicist (Operations and processing), Tojo Vikas International Pvt. Ltd., Delhi",
 "Senior Executive (Operations and processing), Paras Equipment’s and Engineering Pvt. Ltd., Delhi"
 ],
-projects:{sponsoredResearch:6,industryResearch:10,consultancy:96},
-publications:{journals:6,conferences:4,bookChapters:2,blogs:0},
+projects:{sponsoredResearch:6,industryResearch:10,consultancy:94},
+publications:{journals:7,conferences:4,bookChapters:2,blogs:0},
 profileLinks:{googleScholar:"https://scholar.google.com/citations?user=ewo96doAAAAJ&hl=en&authuser=2"}
 },
-{ id: 3, name: "Dr. R G Brajesh", initials: "RGB", photo: "https://www.csvtu.ac.in/ew/wp-content/uploads/2019/05/Dr.%20R.G.%20Brajesh.jpeg", designation: "Assistant Professor", department: "Biotechnology", university: "University Teaching Department, CSVTU Bhilai", email: "brajeshrg@csvtu.ac.in", phone: "7880273521", expertise: [ "Computational Biology", "Evolutionary Biology", "Bioinformatics", "System Biology" ], qualifications: [ "Post doctoral studies from Department of Biological Sciences, Virginia Tech, Virginia, US", "Doctoral studies from Department of Chemical Engineering, IIT Bombay", "M. Tech from Department of Biotechnology, Anna University, Chennai, TN", "B. Tech from Department of Biotechnology, NIT Raipur" ], experience: [ "Assistant Professor, UTD, CSVTU Bhilai", "Post-doctoral scholar", "SRF scholar", "DBT scholar" ], projects: { sponsoredResearch: 4, industryResearch: 0, consultancy: 0 }, publications: { journals: 14, conferences: 9, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar: "https://scholar.google.com/citations?hl=en&user=rkIRO5IAAAAJ&view_op=list_works" } },
+{ id: 3, name: "Dr. R G Brajesh", initials: "RGB", photo: "https://csvtu.ac.in/images/utd/biomedical/brajesh.jpeg", designation: "Assistant Professor", department: "Biotechnology", university: "University Teaching Department, CSVTU Bhilai", email: "brajeshrg@csvtu.ac.in", phone: "7880273521", expertise: [ "Computational Biology", "Evolutionary Biology", "Bioinformatics", "System Biology" ], qualifications: [ "Post doctoral studies from Department of Biological Sciences, Virginia Tech, Virginia, US", "Doctoral studies from Department of Chemical Engineering, IIT Bombay", "M. Tech from Department of Biotechnology, Anna University, Chennai, TN", "B. Tech from Department of Biotechnology, NIT Raipur" ], experience: [ "Assistant Professor, UTD, CSVTU Bhilai", "Post-doctoral scholar", "SRF scholar", "DBT scholar" ], projects: { sponsoredResearch: 4, industryResearch: 0, consultancy: 0 }, publications: { journals: 14, conferences: 9, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar: "https://scholar.google.com/citations?hl=en&user=rkIRO5IAAAAJ&view_op=list_works" } },
+
 {
-    id: 6,
+  id: 04,
+  name: "Dr. Nachiket Tapas",
+  initials: "NT",
+  photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=A3cJNS8AAAAJ&citpid=3",
+  designation: "Assistant Professor",
+  department: "Computer Science and Engineering",
+  university: "University Teaching Department, CSVTU Bhilai",
+  email: "nachikettapas.cse@csvtu.ac.in",
+  phone: "6261597493",
+  expertise: [
+    "Blockchain",
+    "Internet of Things",
+    "Cybersecurity",
+    "Distributed Computing",
+    "Artificial Intelligence",
+    "Machine Learning"
+  ],
+  qualifications: [
+    "Ph.D. from Department of Computer Science and Engineering, University of Messina, Italy",
+    "M. Tech. from Department of Computer Science and Engineering, National Institute of Technology Goa",
+    "B.E. from Department of Computer Science and Engineering, Bhilai Institute of Technology Durg"
+  ],
+  experience: [
+    "Assistant Professor, University Teaching Department, Chhattisgarh Swami Vivekanand Technical University Bhilai",
+    "Project Associate - III, Department of Computer Science and Engineering, Indian Institute of Information Technology Allahabad",
+    "Assistant Professor (Part-Time), University Teaching Department, Chhattisgarh Swami Vivekanand Technical University Bhilai"
+  ],
+  projects: {
+    sponsoredResearch: 0,
+    industryResearch: 0,
+    consultancy: 5
+  },
+  publications: {
+    journals: 7,
+    conferences: 8,
+    bookChapters: 0,
+    blogs: 3
+  },
+  profileLinks: {
+    googleScholar: "https://scholar.google.com/citations?hl=en&user=A3cJNS8AAAAJ&view_op=list_works"
+  }
+},
+
+{
+  id: 5,
+  name: "Mr. Vivek Kumar Mishra",
+  initials: "VKM",
+  photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=4riIrWMAAAAJ&citpid=1",
+  designation: "Assistant Professor",
+  department: "Structural Engineering",
+  university: "University Teaching Department, CSVTU Bhilai",
+  email: "vivekkmishra@csvtu.ac.in",
+  phone: "7000249178",
+  expertise: [
+    "Earthquake Engineering",
+    "Concrete Technology",
+    "Composite Materials",
+    "Structural Engineering"
+  ],
+  qualifications: [
+    "Ph.D. in Civil Engineering (Pursuing), CSVTU Bhilai",
+    "M.Tech. in Structural Engineering, CSVTU Bhilai",
+    "B.Tech. in Civil Engineering, CSVTU Bhilai"
+  ],
+  experience: [
+    "Assistant Professor, Structural Engineering, UTD CSVTU Bhilai"
+  ],
+  projects: {
+    sponsoredResearch: 0,
+    industryResearch: 0,
+    consultancy: 10
+  },
+  publications: {
+    journals: 5,
+    conferences: 1,
+    bookChapters: 1,
+    blogs: 0
+  },
+  profileLinks: {
+    googleScholar: "https://scholar.google.com/citations?user=4riIrWMAAAAJ&hl=en&oi=ao"
+  }
+},
+{
+  
+
+
+  id: 9,
     name: "Dr. Tushar Khankhoje",
     initials: "TK",
  photo: "https://media.licdn.com/dms/image/v2/C5603AQFNnYwx64ucZg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1651906051906?e=1787184000&v=beta&t=J5-96QPGjKaLA4JkiWCWEnVmQafGjuYnVFTLaXYF6-k",    
@@ -3721,7 +4764,7 @@ designation: "Assistant Professor",
     profileLinks:     { googleScholar: "https://scholar.google.com/citations?user=B77iC8sAAAAJ&hl=en" } },
 
 {
-    id: 7,
+    id: 10,
     name: "Mrs. Ankita Srivastava",
     initials: "AS",
  photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=kcSBVaYAAAAJ&citpid=1",
@@ -3823,13 +4866,13 @@ if (expertProjects && totalProjectsCard) {
                 maximumFractionDigits: 0
             });
     }
-// Update "SRIC at a Glance" Revenue Card
+// Update "SRIC at a Glance" Revenue Card (rounded to nearest lakh)
 const totalRevenueCard = document.getElementById("totalRevenue");
 
-if (totalRevenueCard && revenueElement) {
-    totalRevenueCard.textContent = revenueElement.textContent;
-}
-}
+if (totalRevenueCard) {
+    totalRevenueCard.textContent =
+        "₹" + Math.round(revenueCreated / 100000) + " Lakh";
+}}
 
 function toggleExpertDirectory(){
     const directory = document.getElementById("expertDirectory");
@@ -4065,5 +5108,176 @@ drawChart();
 })();
 </script>
 
+
+<script id="sric-governance-profile-js">
+function toggleGovProfile(panelId, btn){
+    const panel = document.getElementById(panelId);
+    if(!panel || !btn) return;
+    const isExpanded = btn.getAttribute("aria-expanded") === "true";
+    const nextState = !isExpanded;
+    btn.setAttribute("aria-expanded", String(nextState));
+    panel.classList.toggle("open", nextState);
+    const labelEl = btn.querySelector("span:first-child");
+    if(labelEl){
+        labelEl.textContent = nextState ? "Role" : "Role";
+    }
+}
+</script>
+
+<script id="sric-visitor-globe">
+(function(){
+  /* ---------- Visitor counter ---------- */
+  var NS="sric-csvtu-bhilai", KEY="portal-visits";
+  var box=document.getElementById("visitorOdometer");
+  function render(n){
+    var s=Number(n).toLocaleString("en-IN"); box.innerHTML="";
+    s.split("").forEach(function(c){
+      var e=document.createElement("span");
+      e.className=c===","?"sep":"digit"; e.textContent=c; box.appendChild(e);
+    });
+    box.setAttribute("aria-label","Total visitors: "+s);
+  }
+  function localCount(){
+    var n=1;
+    try{n=(parseInt(localStorage.getItem("sricLocalVisits")||"0",10)||0)+1;localStorage.setItem("sricLocalVisits",n);}catch(e){}
+    return n;
+  }
+  var first="–";
+  try{
+    first=localStorage.getItem("sricFirstVisit");
+    if(!first){first=new Date().toLocaleDateString("en-IN",{day:"2-digit",month:"short",year:"numeric"});localStorage.setItem("sricFirstVisit",first);}
+  }catch(e){}
+    var mine=localCount();
+  
+  var counted=false; try{counted=sessionStorage.getItem("sricCounted")==="1";}catch(e){}
+  var url="https://api.counterapi.dev/v1/"+NS+"/"+KEY+"/"+(counted?"":"up");
+  render(0);
+  fetch(url).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+    try{sessionStorage.setItem("sricCounted","1");}catch(e){}
+    render(d.count);
+  }).catch(function(){
+    render(mine);
+  });
+
+  })();
+</script>
+<script id="sric-real-globe">
+(function(){
+  var D=Math.PI/180;
+  /* Simplified continent outlines [lon,lat] */
+  var LAND=[
+  [[-168,66],[-162,70],[-156,71],[-141,70],[-128,70],[-115,68],[-95,72],[-85,69],[-82,63],[-93,58],[-94,53],[-85,55],[-79,52],[-78,62],[-70,60],[-62,57],[-56,52],[-60,47],[-66,44],[-70,42],[-74,40],[-76,35],[-81,31],[-80,26],[-83,29],[-90,30],[-97,28],[-97,22],[-92,18],[-87,21],[-88,16],[-83,15],[-83,10],[-78,8],[-80,7],[-86,12],[-92,15],[-98,16],[-105,20],[-110,27],[-114,31],[-117,32],[-122,37],[-124,42],[-124,48],[-130,54],[-138,59],[-148,60],[-155,58],[-165,55],[-158,58],[-165,62]],
+  [[-73,78],[-60,82],[-30,83],[-20,80],[-20,70],[-40,62],[-48,61],[-55,68],[-68,76]],
+  [[-80,73],[-65,67],[-62,66],[-72,63],[-78,65],[-90,70]],
+  [[-118,73],[-100,73],[-105,69],[-118,70]],
+  [[-85,22],[-74,20],[-80,23]],
+  [[-80,8],[-72,12],[-62,10],[-52,5],[-50,0],[-44,-2],[-35,-6],[-39,-14],[-41,-22],[-48,-26],[-53,-34],[-58,-38],[-65,-41],[-66,-47],[-69,-52],[-72,-54],[-75,-48],[-73,-38],[-71,-30],[-70,-18],[-76,-14],[-81,-6],[-80,-1],[-78,3]],
+  [[-9,37],[-9,43],[-1,46],[-4,48],[2,51],[8,54],[10,57],[5,59],[5,62],[14,67],[20,70],[28,71],[40,67],[44,68],[60,69],[70,73],[80,73],[100,77],[113,74],[130,72],[142,72],[160,70],[170,70],[180,68],[180,65],[170,60],[160,60],[156,51],[142,53],[140,48],[135,43],[130,42],[129,35],[126,35],[125,40],[121,40],[119,37],[122,31],[120,26],[114,22],[108,21],[106,17],[109,12],[105,9],[100,13],[100,7],[103,1.5],[98,8],[98,16],[94,17],[92,22],[88,22],[86,20],[80,15],[80,10],[77,8],[73,17],[72,21],[67,24],[62,25],[57,26],[56,27],[50,30],[48,29],[51,25],[56,25],[58,22],[52,17],[43,13],[39,21],[35,28],[34,31],[36,36],[30,36],[27,37],[26,40],[29,41],[40,41],[41,43],[38,45],[34,45],[33,46],[30,46],[28,44],[24,41],[23,38],[20,40],[19,42],[14,45],[12,44],[16,41],[18,40],[16,38],[12,42],[9,44],[3,43],[0,39],[-5,36]],
+  [[-17,21],[-16,28],[-9,32],[-6,36],[10,37],[11,33],[20,31],[32,31],[34,28],[38,20],[43,12],[51,12],[48,5],[40,-3],[40,-15],[35,-24],[32,-29],[27,-34],[19,-35],[15,-27],[12,-17],[13,-8],[9,-1],[9,4],[4,6],[-8,4],[-13,8],[-17,14]],
+  [[44,-25],[47,-25],[50,-15],[49,-12],[44,-17]],
+  [[114,-22],[122,-18],[130,-12],[137,-12],[136,-16],[141,-12],[146,-19],[153,-26],[150,-37],[141,-38],[135,-35],[130,-32],[116,-35],[114,-26]],
+  [[-5,50],[1,51],[2,53],[-2,57],[-5,58.5],[-6,56],[-3,54],[-5,52]],
+  [[-10,52],[-6,52],[-6,55],[-10,54]],
+  [[-24,65],[-14,65],[-18,63.5]],
+  [[130,31],[135,34],[140,36],[142,40],[142,44],[145,44],[141,45.5],[140,41],[136,37],[131,34]],
+  [[95,5],[106,-6],[102,-4],[98,2]],
+  [[109,1],[117,7],[119,1],[116,-4],[110,-3]],
+  [[105,-6],[114,-8],[107,-7]],
+  [[131,-1],[141,-3],[150,-10],[141,-9],[135,-4]],
+  [[172,-34],[178,-38],[174,-41],[172,-41]],
+  [[172,-41],[174,-42],[170,-46],[167,-46]],
+  [[80,6],[82,8],[80,9.5]]
+  ];
+  var BOX=LAND.map(function(poly){var a=180,b=-180,c=90,d=-90;poly.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1]);});return [a,b,c,d];});
+  function isLand(lon,lat){
+    if(lat<-68)return true;
+    for(var k=0;k<LAND.length;k++){
+      var bx=BOX[k]; if(lon<bx[0]||lon>bx[1]||lat<bx[2]||lat>bx[3])continue;
+      var poly=LAND[k],ins=false;
+      for(var i=0,j=poly.length-1;i<poly.length;j=i++){
+        var xi=poly[i][0],yi=poly[i][1],xj=poly[j][0],yj=poly[j][1];
+        if(((yi>lat)!==(yj>lat))&&(lon<(xj-xi)*(lat-yi)/(yj-yi)+xi))ins=!ins;
+      }
+      if(ins)return true;
+    }
+    return false;
+  }
+  var cache={};
+  function sphere(N){
+    if(cache[N])return cache[N];
+    var pts=[],ga=Math.PI*(1+Math.sqrt(5));
+    for(var i=0;i<N;i++){
+      var y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),t=ga*i;
+      var x=Math.cos(t)*r,z=Math.sin(t)*r;
+      var lat=Math.asin(y)/D, lon=Math.atan2(x,z)/D;
+      pts.push([x,y,z,isLand(lon,lat)?1:0]);
+    }
+    return cache[N]=pts;
+  }
+  function ll(lat,lon){var a=lat*D,o=lon*D;return [Math.cos(a)*Math.sin(o),Math.sin(a),Math.cos(a)*Math.cos(o)];}
+
+  function makeGlobe(cv,o){
+    if(!cv)return;
+    var ctx=cv.getContext("2d"),W=cv.width,H=cv.height,R=W*o.radius,cx=W/2,cy=H/2;
+    var tilt=o.tilt*D, pts=sphere(o.N), bhilai=ll(21.21,81.38);
+    var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var running=true, start=null, base=-(78*D);
+    function proj(p,ry){
+      var x=p[0]*Math.cos(ry)+p[2]*Math.sin(ry), z=-p[0]*Math.sin(ry)+p[2]*Math.cos(ry), y=p[1];
+      return [cx+x*R, cy-(y*Math.cos(tilt)-z*Math.sin(tilt))*R, y*Math.sin(tilt)+z*Math.cos(tilt)];
+    }
+    function line(fn,n,ry,col,lw){
+      ctx.beginPath();var pen=false;
+      for(var k=0;k<=n;k++){var q=proj(fn(k/n),ry);
+        if(q[2]>0){pen?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]);pen=true;}else pen=false;}
+      ctx.strokeStyle=col;ctx.lineWidth=lw||1;ctx.stroke();
+    }
+    function frame(ts){
+      if(start===null)start=ts;
+      var ry=base+(reduce?0:(ts-start)*o.spin);
+      ctx.clearRect(0,0,W,H);
+      // atmosphere
+      var halo=ctx.createRadialGradient(cx,cy,R*.97,cx,cy,R*1.2);
+      halo.addColorStop(0,"rgba(46,196,214,"+o.halo+")");halo.addColorStop(1,"rgba(46,196,214,0)");
+      ctx.beginPath();ctx.arc(cx,cy,R*1.2,0,7);ctx.fillStyle=halo;ctx.fill();
+      // ocean
+      var g=ctx.createRadialGradient(cx-R*.35,cy-R*.4,R*.1,cx,cy,R*1.05);
+      g.addColorStop(0,"rgba(20,92,140,"+o.ocean+")");g.addColorStop(1,"rgba(3,16,36,"+o.ocean+")");
+      ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fillStyle=g;ctx.fill();
+      // graticule
+      var gc="rgba(120,215,235,"+o.grid+")";
+      for(var la=-60;la<=60;la+=30)(function(la){line(function(u){return ll(la,u*360-180);},120,ry,gc);})(la);
+      for(var lo=-180;lo<180;lo+=30)(function(lo){line(function(u){return ll(u*180-90,lo);},60,ry,gc);})(lo);
+      // land + ocean dots
+      for(var i=0;i<pts.length;i++){
+        var p=pts[i],q=proj(p,ry); if(q[2]<=0)continue;
+        var d=q[2];
+        if(p[3]){ctx.fillStyle="rgba(120,230,225,"+(o.landA*(0.35+0.65*d))+")";ctx.fillRect(q[0]-o.dot/2,q[1]-o.dot/2,o.dot,o.dot);}
+        else if(o.seaA){ctx.fillStyle="rgba(90,170,210,"+(o.seaA*d)+")";ctx.fillRect(q[0],q[1],1,1);}
+      }
+      // rim
+      ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.strokeStyle="rgba(46,196,214,.7)";ctx.lineWidth=1.5;ctx.stroke();
+      // marker
+      var m=proj(bhilai,ry);
+      if(m[2]>0){
+        var ph=(ts/1300)%1, s=W/520;
+        ctx.beginPath();ctx.arc(m[0],m[1],(4+ph*22)*s,0,7);ctx.strokeStyle="rgba(242,185,59,"+(1-ph)+")";ctx.lineWidth=2*s;ctx.stroke();
+        ctx.beginPath();ctx.arc(m[0],m[1],5*s,0,7);ctx.fillStyle="#f2b93b";ctx.fill();ctx.strokeStyle="#fff";ctx.lineWidth=1.5*s;ctx.stroke();
+      }
+      if(running&&!reduce)requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+    if("IntersectionObserver" in window){
+      new IntersectionObserver(function(es){
+        var v=es[0].isIntersecting;
+        if(v&&!running){running=true;start=null;requestAnimationFrame(frame);} else if(!v)running=false;
+      }).observe(cv);
+    }
+  }
+
+  makeGlobe(document.getElementById("heroGlobe"),
+    {N:20000,radius:.44,tilt:20,spin:0.000045,dot:2.8,landA:.85,seaA:.10,ocean:.55,grid:.16,halo:.30});
+  })();
+</script>
 </body>
 </html>
