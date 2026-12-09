@@ -5223,16 +5223,19 @@ function toggleGovProfile(panelId, btn){
   var VISITOR_API="https://script.google.com/macros/s/AKfycbwUPZ7Xf6z_IpgTKCF9OZvTBGdswwQ4V10M2I8KdOtbut9YS-WESA8QaG5z0ZF0P7Td/exec";
   var ALL=[];
   var VIS=null;
-  function setVis(lat,lon,city,country){
+  function setVis(lat,lon,city,country,cc){
     lat=parseFloat(lat);lon=parseFloat(lon);
     if(isNaN(lat)||isNaN(lon))return false;
-    VIS={p:ll(lat,lon),label:[city,country].filter(Boolean).join(", ")||"You",raw:{lat:lat,lon:lon,city:city||"",country:country||""}};return true;
+    VIS={p:ll(lat,lon),label:[city,country].filter(Boolean).join(", ")||"You",raw:{lat:lat,lon:lon,city:city||"",country:country||""}};
+    cc=String(cc||"").toLowerCase();
+    if(/^[a-z]{2}$/.test(cc)){VIS.cc=cc.toUpperCase();var im=new Image();im.onload=function(){VIS.flag=im;};im.src="https://flagcdn.com/w80/"+cc+".png";}
+    return true;
   }
   fetch("https://ipwho.is/").then(function(r){return r.json();}).then(function(d){
-    if(!d||d.success===false||!setVis(d.latitude,d.longitude,d.city,d.country))throw 0;
+    if(!d||d.success===false||!setVis(d.latitude,d.longitude,d.city,d.country,d.country_code))throw 0;
   }).catch(function(){
     return fetch("https://ipapi.co/json/").then(function(r){return r.json();}).then(function(d){
-      setVis(d.latitude,d.longitude,d.city,d.country_name);
+      setVis(d.latitude,d.longitude,d.city,d.country_name,d.country_code);
     });
   }).catch(function(){}).then(syncAll);
   window.__sricSetVisitor=setVis;
@@ -5330,12 +5333,16 @@ function toggleGovProfile(panelId, btn){
           var ph2=((ts+500)/1300)%1;
           ctx.beginPath();ctx.arc(v[0],v[1],(4+ph2*20)*s2,0,7);ctx.strokeStyle="rgba(46,196,214,"+(1-ph2)+")";ctx.lineWidth=2*s2;ctx.stroke();
           ctx.beginPath();ctx.arc(v[0],v[1],5*s2,0,7);ctx.fillStyle="#2ec4d6";ctx.fill();ctx.strokeStyle="#fff";ctx.lineWidth=1.5*s2;ctx.stroke();
-          var txt="You: "+VIS.label; ctx.font="600 "+(12.5*s2)+"px 'IBM Plex Mono',monospace";
-          var tw=ctx.measureText(txt).width, bx=v[0]+10*s2, by=v[1]-24*s2;
-          if(bx+tw+14*s2>W)bx=v[0]-tw-24*s2;
-          ctx.fillStyle="rgba(4,20,40,.88)";ctx.fillRect(bx,by,tw+14*s2,22*s2);
-          ctx.strokeStyle="rgba(46,196,214,.7)";ctx.lineWidth=1*s2;ctx.strokeRect(bx,by,tw+14*s2,22*s2);
-          ctx.fillStyle="#bff0f6";ctx.textBaseline="middle";ctx.fillText(txt,bx+7*s2,by+11*s2);
+          var fw=34*s2, fh=23*s2, fx=v[0]+10*s2, fy=v[1]-fh-12*s2;
+          if(fx+fw+6*s2>W)fx=v[0]-fw-16*s2;
+          // pole
+          ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=1.5*s2;
+          ctx.beginPath();ctx.moveTo(v[0],v[1]);ctx.lineTo(fx<v[0]?fx+fw:fx,fy+fh);ctx.stroke();
+          ctx.fillStyle="#fff";ctx.fillRect(fx-2*s2,fy-2*s2,fw+4*s2,fh+4*s2);
+          if(VIS.flag){ctx.drawImage(VIS.flag,fx,fy,fw,fh);}
+          else{ctx.fillStyle="#0a2a52";ctx.fillRect(fx,fy,fw,fh);ctx.fillStyle="#bff0f6";
+            ctx.font="600 "+(12*s2)+"px 'IBM Plex Mono',monospace";ctx.textBaseline="middle";ctx.textAlign="center";
+            ctx.fillText(VIS.cc||"•",fx+fw/2,fy+fh/2);ctx.textAlign="start";}
         }
       }
       if(running&&!reduce)requestAnimationFrame(frame);
