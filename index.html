@@ -3732,7 +3732,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                         </h4>
 
                         <p>
-                            <a class="c-link" href="tel:+917882445009">(+91) 788 2445009</a><span class="c-sep">/</span><a class="c-link" href="tel:+918989568770">(+91) 89895 68770</a>
+                            <a class="c-link" href="tel:+917882445009">(+91) 788 2445009</a><span class="c-sep">/</span><a class="c-link" href="tel:+919584216188">(+91) 95842 16188</a>
                         </p>
 
                     </div>
@@ -4175,13 +4175,7 @@ function yearTotals(){
 
             },0);
 
-        grandProjects += yearProjectCount(year);
-        grandAmount += totals[index];
-
     });
-
-    document.getElementById("totalProjects").textContent = grandProjects;
-    document.getElementById("totalAmount").textContent = money(grandAmount);
 
 }
 
@@ -5126,40 +5120,114 @@ function toggleGovProfile(panelId, btn){
 
 <script id="sric-visitor-globe">
 (function(){
-  /* ---------- Visitor counter ---------- */
-  var NS="sric-csvtu-bhilai", KEY="portal-visits";
-  var box=document.getElementById("visitorOdometer");
-  function render(n){
-    var s=Number(n).toLocaleString("en-IN"); box.innerHTML="";
-    s.split("").forEach(function(c){
-      var e=document.createElement("span");
-      e.className=c===","?"sep":"digit"; e.textContent=c; box.appendChild(e);
-    });
-    box.setAttribute("aria-label","Total visitors: "+s);
-  }
-  function localCount(){
-    var n=1;
-    try{n=(parseInt(localStorage.getItem("sricLocalVisits")||"0",10)||0)+1;localStorage.setItem("sricLocalVisits",n);}catch(e){}
-    return n;
-  }
-  var first="–";
-  try{
-    first=localStorage.getItem("sricFirstVisit");
-    if(!first){first=new Date().toLocaleDateString("en-IN",{day:"2-digit",month:"short",year:"numeric"});localStorage.setItem("sricFirstVisit",first);}
-  }catch(e){}
-    var mine=localCount();
-  
-  var counted=false; try{counted=sessionStorage.getItem("sricCounted")==="1";}catch(e){}
-  var url="https://api.counterapi.dev/v1/"+NS+"/"+KEY+"/"+(counted?"":"up");
-  render(0);
-  fetch(url).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
-    try{sessionStorage.setItem("sricCounted","1");}catch(e){}
-    render(d.count);
-  }).catch(function(){
-    render(mine);
-  });
+  /* ---------- Visitor counter (backed by existing Apps Script VISITOR_API + CountAPI fallback) ---------- */
+  var box = document.getElementById("visitorOdometer");
+  if (!box) return;
 
-  })();
+  var VISITOR_API = "https://script.google.com/macros/s/AKfycbwUPZ7Xf6z_IpgTKCF9OZvTBGdswwQ4V10M2I8KdOtbut9YS-WESA8QaG5z0ZF0P7Td/exec";
+
+  function render(val){
+    box.innerHTML = "";
+    if (typeof val !== "number" || !isFinite(val) || val < 0) {
+      var err = document.createElement("span");
+      err.className = "fv-label";
+      err.style.fontSize = "13px";
+      err.style.opacity = "0.85";
+      err.textContent = "Counter unavailable";
+      box.appendChild(err);
+      box.setAttribute("aria-label", "Visitor count unavailable");
+      return;
+    }
+    var s = Math.floor(val).toLocaleString("en-IN");
+    s.split("").forEach(function(c){
+      var e = document.createElement("span");
+      e.className = c === "," ? "sep" : "digit";
+      e.textContent = c;
+      box.appendChild(e);
+    });
+    box.setAttribute("aria-label", "Total visitors: " + s);
+  }
+
+  function extractTotalFromAppsScript(data){
+    if (typeof data === "number" && isFinite(data)) return data;
+    if (data && typeof data === "object" && !Array.isArray(data)) {
+      if (typeof data.total === "number") return data.total;
+      if (typeof data.count === "number") return data.count;
+      if (typeof data.visits === "number") return data.visits;
+    }
+    if (Array.isArray(data)) {
+      var sum = data.reduce(function(acc, item){
+        var n = Number(item && (item.count != null ? item.count : item.visits));
+        return acc + (isFinite(n) && n > 0 ? n : 1);
+      }, 0);
+      return sum > 0 ? sum : null;
+    }
+    return null;
+  }
+
+  function fetchWithTimeout(url, opts, ms){
+    var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var timer = controller ? setTimeout(function(){ controller.abort(); }, ms) : null;
+    var merged = Object.assign({}, opts || {}, controller ? { signal: controller.signal } : {});
+    return fetch(url, merged).finally(function(){
+      if (timer) clearTimeout(timer);
+    });
+  }
+
+  function fetchFromCountApi(counted){
+    var action = counted ? "get" : "hit";
+    return fetchWithTimeout("https://api.countapi.xyz/" + action + "/sric-csvtu-bhilai/portal-visits", { cache: "no-store" }, 5000)
+      .then(function(r){
+        if (!r.ok) throw new Error("CountAPI HTTP " + r.status);
+        return r.json();
+      })
+      .then(function(d){
+        if (d && typeof d.value === "number") return d.value;
+        throw new Error("Invalid CountAPI payload");
+      });
+  }
+
+  function fetchFromAppsScript(counted){
+    var postPromise = Promise.resolve();
+    if (!counted) {
+      postPromise = fetchWithTimeout(VISITOR_API, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({ event: "visit", source: "footer" })
+      }, 4000).catch(function(){});
+    }
+    return postPromise.then(function(){
+      return new Promise(function(resolve){ setTimeout(resolve, counted ? 0 : 700); });
+    }).then(function(){
+      return fetchWithTimeout(VISITOR_API, { cache: "no-store" }, 7000);
+    }).then(function(r){
+      if (!r.ok) throw new Error("Apps Script HTTP " + r.status);
+      return r.json();
+    }).then(function(data){
+      var total = extractTotalFromAppsScript(data);
+      if (total === null) throw new Error("No numeric count in Apps Script response");
+      return total;
+    });
+  }
+
+  var counted = false;
+  try { counted = sessionStorage.getItem("sricCounted") === "1"; } catch(e){}
+
+  render(0);
+
+  fetchFromAppsScript(counted)
+    .catch(function(){
+      return fetchFromCountApi(counted);
+    })
+    .then(function(total){
+      try { sessionStorage.setItem("sricCounted", "1"); } catch(e){}
+      render(total);
+    })
+    .catch(function(){
+      render(null);
+    });
+})();
 </script>
 <script id="sric-real-globe">
 (function(){
@@ -5220,7 +5288,7 @@ function toggleGovProfile(panelId, btn){
   /* ===== SHARED VISITOR MAP =====
      Paste your deployed Google Apps Script web-app URL here (see SRIC_Visitor_Map_Backend.gs).
      Leave empty to show only the current visitor's own location. */
-  var VISITOR_API="https://script.google.com/macros/s/AKfycbwMwMG48qnTfy-pO6C3wrd3BvXiSdM_-Jfos9Vv5KUGz9V2NzYSISqSuw-SgsUzlAEz/exec";
+  var VISITOR_API="https://script.google.com/macros/s/AKfycbwUPZ7Xf6z_IpgTKCF9OZvTBGdswwQ4V10M2I8KdOtbut9YS-WESA8QaG5z0ZF0P7Td/exec";
   var ALL=[];
   var VIS=null;
   function setVis(lat,lon,city,country,cc){
@@ -5357,7 +5425,7 @@ function toggleGovProfile(panelId, btn){
   }
 
   makeGlobe(document.getElementById("heroGlobe"),
-    {N:20000,radius:.44,tilt:20,spin:0.000100,dot:2.8,landA:.85,seaA:.10,ocean:.55,grid:.16,halo:.30});
+    {N:20000,radius:.44,tilt:20,spin:0.000045,dot:2.8,landA:.85,seaA:.10,ocean:.55,grid:.16,halo:.30});
   })();
 </script>
 </body>
