@@ -2435,6 +2435,76 @@ footer .footer-bottom{padding-right:60px !important;}
     display:block;
 }
 </style>
+<style id="sric-unified-sections">
+/* One consistent rhythm for every section */
+.section{padding:56px 0;}
+.section-title{margin-bottom:30px;text-align:center;}
+.section-title .small-title{margin:0;}
+.section-title h2,.section-title h3,#contact .section-title h3{
+  font-family:"Source Serif 4",Georgia,"Times New Roman",serif;
+  font-size:clamp(24px,3vw,32px);font-weight:700;color:var(--navy);
+  margin:10px 0 12px;letter-spacing:-.005em;}
+.section-title h2:after,.section-title h3:after,#contact .section-title h3:after{
+  content:"";display:block;width:72px;height:3px;border-radius:2px;
+  background:linear-gradient(90deg,var(--cyan),var(--gold));margin:12px auto 0;}
+.section-title p,#contact .section-title p{
+  font-size:15px;color:var(--muted);max-width:720px;margin:0 auto;text-align:center;line-height:1.6;}
+/* Compact download cards */
+#downloads .download-grid{gap:10px;}
+#downloads .download-item{padding:10px 16px;}
+#downloads .download-item h4{font-size:14px;margin:0 0 2px;}
+#downloads .download-item p{font-size:12px;margin:0;line-height:1.35;}
+#downloads .download-btn{padding:6px 12px;}
+@media (max-width:760px){.section{padding:40px 0;}.section-title{margin-bottom:22px;}}
+</style>
+<style id="sric-notices-tech">
+#notices .tech-notice{
+  position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;
+  padding:30px 34px 30px 40px;border-radius:14px;overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  background:
+    linear-gradient(90deg,#fff 0%,#fff 48%,rgba(255,255,255,.35) 100%),
+    linear-gradient(rgba(10,42,82,.06) 1px,transparent 1px) 0 0/24px 24px,
+    linear-gradient(90deg,rgba(10,42,82,.06) 1px,transparent 1px) 0 0/24px 24px,
+    #fff;
+  transition:box-shadow .2s,transform .2s;
+}
+#notices .tech-notice:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);}
+#notices .tech-notice:before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--cyan),var(--gold));
+}
+#notices .tn-corner{position:absolute;top:12px;right:12px;width:22px;height:22px;
+  border-top:2px solid var(--cyan);border-right:2px solid var(--cyan);border-top-right-radius:6px;opacity:.7;}
+#notices .tn-icon{
+  width:68px;height:68px;border-radius:14px;display:grid;place-items:center;color:#7fe3ee;
+  background:linear-gradient(145deg,var(--navy-mid),var(--navy-deep));
+  box-shadow:0 0 0 4px rgba(46,196,214,.12),0 8px 20px rgba(10,42,82,.25);
+}
+#notices .tn-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;}
+#notices .tn-tag,#notices .tn-chip{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  padding:4px 10px;border-radius:999px;line-height:1.2;}
+#notices .tn-tag{background:var(--gold-soft);color:#8a6410;border:1px solid rgba(200,150,43,.4);font-weight:600;}
+#notices .tn-tag:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+  background:var(--gold);margin-right:7px;vertical-align:1px;animation:tnPulse 2s ease-in-out infinite;}
+#notices .tn-tag{background:#fff1d6;color:#8a5200;border:1px solid #f0b445;}
+#notices .tn-tag:before{background:#e8920c;}
+#notices .tn-reg{background:#e4ecff;color:#1d4ed8;border:1px solid #9db8f5;}
+#notices .tn-fin{background:#dcf5e7;color:#15703f;border:1px solid #8fd6ac;}
+#notices .tn-title{font-family:"Source Serif 4",Georgia,serif;font-size:22px;font-weight:700;color:var(--navy);margin:0 0 8px;}
+#notices .tn-text{font-size:15px;line-height:1.65;color:#4a5563;margin:0;max-width:760px;}
+#notices .tn-btn{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;}
+#notices .tn-btn svg{transition:transform .2s;}
+#notices .tn-btn:hover svg{transform:translateX(4px);}
+@keyframes tnPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.75)}}
+@media (prefers-reduced-motion:reduce){#notices .tn-tag:before{animation:none}}
+@media (max-width:860px){
+  #notices .tech-notice{grid-template-columns:1fr;gap:18px;padding:26px 22px 26px 28px;}
+  #notices .tn-icon{width:56px;height:56px;}
+  #notices .tn-btn{justify-content:center;}
+}
+</style>
 </head>
 
 <body>
@@ -2531,9 +2601,7 @@ footer .footer-bottom{padding-right:60px !important;}
                 Research & Consultancy
             </a>
 
-                        <a href="#downloads">
-                Downloads
-            </a>
+            
 
             
 
@@ -2541,7 +2609,9 @@ footer .footer-bottom{padding-right:60px !important;}
                 Notices
             </a>
 
-
+            <a href="#downloads">
+                Downloads
+            </a>
 
             <a href="#contact">
                 Contact
@@ -3276,7 +3346,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             <div class="stat-card">
 
-                <div class="stat-icon">₹</div>
+                <div class="stat-icon">📈</div>
 
                 <div class="stat-number" id="totalRevenue">
     ₹0
@@ -3311,7 +3381,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 </div>
             <div class="stat-card">
 
-                <div class="stat-icon">🏢</div>
+                <div class="stat-icon">🧩</div>
 
                 <div class="stat-number" id="totalAgencies">
                     0
@@ -3525,7 +3595,7 @@ SRIC activities are intended to strengthen the University's contribution towards
      DOWNLOADS
 ========================================================= -->
 
-<section id="downloads" class="section">
+<section id="downloads" class="section section-light">
 
     <div class="container">
 
@@ -3694,15 +3764,18 @@ SRIC activities are intended to strengthen the University's contribution towards
      NOTICES
 ========================================================= -->
 
-<section id="notices" class="section section-light">
+<section id="notices" class="section">
 
     <div class="container">
 
         <div class="section-title">
 
             <div class="small-title">
-              <h2>  Latest Information</h2>
+                Notices
             </div>
+            <h2>
+                Latest Information
+            </h2>
 
    
 
@@ -3714,24 +3787,38 @@ SRIC activities are intended to strengthen the University's contribution towards
                         
 
 
-            <div class="panel" style="margin:0">
+            <div class="tech-notice">
+                <span class="tn-corner" aria-hidden="true"></span>
 
-                <h3 class="panel-title">
-                    Important Information
-                </h3>
+                <div class="tn-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/>
+                        <path d="M14 3v5h5"/>
+                        <path d="M9 13h6M9 17h4"/>
+                        <circle cx="9.5" cy="9.5" r="1" fill="currentColor" stroke="none"/>
+                    </svg>
+                </div>
 
-                <p class="panel-description">
-                    Faculty members, scientific and technical
-                    experts undertaking consultancy or sponsored research
-                    projects should follow the applicable University
-                    regulations and financial procedures.
-                </p>
+                <div class="tn-body">
+                    <div class="tn-meta">
+                        <span class="tn-tag">Advisory</span>
+                        <span class="tn-chip tn-reg">University Regulations</span>
+                        <span class="tn-chip tn-fin">Financial Procedures</span>
+                    </div>
 
-               
- <a href="https://docs.google.com/document/d/1kHeS1wlL_w4l0dM9Gs2XYA791BoRDmReo6LJcpW_fP4/edit?usp=sharing" target="_blank" class="btn btn-primary">
+                    <h3 class="tn-title">Important Information</h3>
+
+                    <p class="tn-text">
+                        Faculty members, scientific and technical experts undertaking
+                        consultancy or sponsored research projects should follow the
+                        applicable University regulations and financial procedures.
+                    </p>
+                </div>
+
+                <a href="https://docs.google.com/document/d/1fNG7xI7fQrDdMHN9C5HAfAUmrxT8mOKXGlU9wNVID2Q/edit?usp=sharing" target="_blank" rel="noopener" class="btn btn-primary tn-btn">
                     Latest Circulars
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </a>
-
             </div>
 
         </div>
@@ -3790,7 +3877,8 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                         <p>         Registrar </p>    <p>       Sponsored Research & Industrial Consultancy Cell </p>
 
- <p>    Chhattisgarh Swami Vivekanand Technical University, Bhilai, Chhattisgarh, India.
+ <p>    Chhattisgarh Swami Vivekanand Technical University, Newai, P.O.-Newai, District-Durg,
+Chhattisgarh, India PIN-491107. 
                         </p>
 
                     </div>
@@ -3830,7 +3918,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                         </h4>
 
                         <p>
-                            <a class="c-link" href="tel:+917882445009">(+91) 788 2445009</a><span class="c-sep">/</span><a class="c-link" href="tel:+919584216188">(+91) 95842 16188</a>
+                            <a class="c-link" href="tel:+917882445009">(+91) 788 2445009</a><span class="c-sep">/</span><a class="c-link" href="tel:+918989568770">(+91) 89895 68770</a>
                         </p>
 
                     </div>
