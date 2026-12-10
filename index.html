@@ -1916,12 +1916,15 @@ footer{
 }
 .detail-table th:nth-child(2),
 .detail-table th:nth-child(4),
+.detail-table th:nth-child(5),
 .detail-table td.proj-name,
+.detail-table td.proj-dept,
 .detail-table td.proj-agency{text-align:left}
 .detail-table tbody tr{transition:background .2s}
 .detail-table tbody tr:nth-child(even){background:#f6f9fd}
 .detail-table tbody tr:hover{background:#e8f1fb}
 .detail-table td.proj-name{font-weight:600;color:#092f5b;line-height:1.5;min-width:340px}
+.detail-table td.proj-dept{color:#4d6176;min-width:130px}
 .detail-table td.proj-agency{color:#4d6176;min-width:200px}
 .fee-chip{
     display:inline-block;
@@ -2355,6 +2358,82 @@ footer .footer-bottom{padding-right:60px !important;}
 </style>
 <style id="sric-title-fix">
 .section-title .small-title:has(h2){background:none;padding:0;border-radius:0;display:block;}
+</style>
+<style id="sric-download-buttons">
+.dl-bar{display:flex;justify-content:flex-end;gap:8px;margin:0 0 12px;flex-wrap:wrap}
+.dl-btn{display:inline-flex;align-items:center;gap:7px;border:1px solid #123f73;background:#fff;color:#123f73;
+  padding:8px 14px;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s}
+.dl-btn:hover{background:#123f73;color:#fff}
+.dl-btn.dl-xls{border-color:#1d7a46;color:#1d7a46}
+.dl-btn.dl-xls:hover{background:#1d7a46;color:#fff}
+</style>
+<style id="sric-experts-hero">
+#sponsored .expert-hero{
+  position:relative;overflow:hidden;isolation:isolate;
+  text-align:center;color:#fff;
+  padding:54px 24px 46px;margin-bottom:30px;border-radius:20px;
+  border:1px solid rgba(46,196,214,.35);
+  background:
+    linear-gradient(90deg,transparent,rgba(46,196,214,.9),rgba(242,185,59,.9),transparent) top/70% 3px no-repeat,
+    linear-gradient(rgba(46,196,214,.07) 1px,transparent 1px) 0 0/34px 34px,
+    linear-gradient(90deg,rgba(46,196,214,.07) 1px,transparent 1px) 0 0/34px 34px,
+    radial-gradient(520px 260px at 50% 0,rgba(46,196,214,.22),transparent 70%),
+    linear-gradient(160deg,#041428,#0a2a52 60%,#0d3a6b);
+  background-position:center top,0 0,0 0,0 0,0 0;
+  box-shadow:0 18px 44px rgba(6,27,56,.28);
+}
+#sponsored .expert-hero:before,#sponsored .expert-hero:after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%232ec4d6' stroke-width='1.1'%3E%3Cellipse cx='100' cy='100' rx='88' ry='30' stroke-opacity='.75'/%3E%3Cellipse cx='100' cy='100' rx='88' ry='30' transform='rotate(60 100 100)' stroke-opacity='.75'/%3E%3Cellipse cx='100' cy='100' rx='88' ry='30' transform='rotate(120 100 100)' stroke-opacity='.75'/%3E%3Ccircle cx='100' cy='100' r='96' stroke-opacity='.25' stroke-dasharray='2 5'/%3E%3Ccircle cx='100' cy='100' r='7' fill='%23f2b93b' stroke='none'/%3E%3Ccircle cx='188' cy='100' r='4' fill='%237ff0ff' stroke='none'/%3E%3Ccircle cx='56' cy='176' r='4' fill='%237ff0ff' stroke='none'/%3E%3Ccircle cx='56' cy='24' r='4' fill='%237ff0ff' stroke='none'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+#sponsored .expert-hero:before{width:300px;height:300px;right:-70px;top:-60px;opacity:.55;animation:expSpin 60s linear infinite}
+#sponsored .expert-hero:after{width:190px;height:190px;left:-50px;bottom:-60px;opacity:.4;animation:expSpin 45s linear infinite reverse}
+@keyframes expSpin{to{transform:rotate(360deg)}}
+
+#sponsored .expert-hero .section-title{margin-bottom:26px}
+#sponsored .expert-hero .small-title{
+  background:rgba(46,196,214,.12);border:1px solid rgba(46,196,214,.5);color:#bff0f6;
+  font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase;font-size:11.5px;padding:5px 14px;
+}
+#sponsored .expert-hero .small-title:before{content:"// ";color:#ffd15c}
+#sponsored .expert-hero h2{color:#fff;text-shadow:0 2px 16px rgba(46,196,214,.35)}
+#sponsored .expert-hero h2:after{background:linear-gradient(90deg,#2ec4d6,#ffd15c);width:96px;box-shadow:0 0 12px rgba(46,196,214,.7)}
+#sponsored .expert-hero .section-title p{color:#b9d3ea}
+
+#sponsored .expert-hero .expert-section-toggle{margin:0}
+#sponsored .expert-hero .expert-toggle-btn{
+  position:relative;gap:12px;padding:13px 26px;border-radius:999px;
+  background:linear-gradient(180deg,rgba(46,196,214,.2),rgba(46,196,214,.06));
+  border:1px solid rgba(46,196,214,.8);color:#fff;font-family:var(--mono);font-size:13.5px;font-weight:500;letter-spacing:.03em;
+  box-shadow:0 0 0 4px rgba(46,196,214,.1),0 0 22px rgba(46,196,214,.35);
+  transition:box-shadow .25s,background .25s,transform .2s;
+}
+#sponsored .expert-hero .expert-toggle-btn:before{
+  content:"";width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffd15c' stroke-width='1.6'%3E%3Cellipse cx='12' cy='12' rx='10' ry='4'/%3E%3Cellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(60 12 12)'/%3E%3Cellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(120 12 12)'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23ffd15c'/%3E%3C/svg%3E") center/contain no-repeat;
+  animation:expSpin 12s linear infinite;
+}
+#sponsored .expert-hero .expert-toggle-btn:hover{
+  background:linear-gradient(180deg,rgba(242,185,59,.3),rgba(242,185,59,.1));border-color:#ffd15c;
+  box-shadow:0 0 0 4px rgba(242,185,59,.15),0 0 26px rgba(242,185,59,.45);transform:translateY(-2px);
+}
+#sponsored .expert-hero .expert-toggle-icon{font-size:11px;color:#7ff0ff}
+
+@media(max-width:700px){
+  #sponsored .expert-hero{padding:40px 16px 36px}
+  #sponsored .expert-hero:after{display:none}
+  #sponsored .expert-hero:before{width:220px;height:220px;right:-80px;top:-70px}
+}
+@media(prefers-reduced-motion:reduce){
+  #sponsored .expert-hero:before,#sponsored .expert-hero:after,#sponsored .expert-hero .expert-toggle-btn:before{animation:none}
+}
+</style>
+<style id="sric-auto-collapse-fix">
+#expertDirectory{
+    display:none;
+}
+#expertDirectory.is-open{
+    display:block;
+}
 </style>
 </head>
 
@@ -3020,6 +3099,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
     <div class="container">
 
+        <div class="expert-hero">
         <div class="section-title">
             <div class="small-title">Research Support</div>
             <h2>Subject Matter Experts & Technical Specialists</h2>
@@ -3040,6 +3120,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <span id="expertToggleText">View Subject Matter Experts</span>
                 <span class="expert-toggle-icon" aria-hidden="true">▼</span>
             </button>
+        </div>
         </div>
 
         <div class="expert-directory-wrap" id="expertDirectory">
@@ -3065,6 +3146,11 @@ SRIC activities are intended to strengthen the University's contribution towards
                     <strong id="expertRevenue">₹0</strong>
                     <span>Revenue Created</span>
                 </div>
+            </div>
+
+            <div class="dl-bar">
+                <button type="button" class="dl-btn" onclick="downloadExperts('csv')">⬇ CSV (shown experts)</button>
+                <button type="button" class="dl-btn dl-xls" onclick="downloadExperts('xls')">⬇ Excel (shown experts)</button>
             </div>
 
             <input
@@ -3227,8 +3313,8 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                 <div class="stat-icon">🏢</div>
 
-                <div class="stat-number">
-                    15+
+                <div class="stat-number" id="totalAgencies">
+                    0
                 </div>
 
                 <div class="stat-label">
@@ -3279,6 +3365,11 @@ SRIC activities are intended to strengthen the University's contribution towards
 
            
 
+            <div class="dl-bar">
+                <button type="button" class="dl-btn" onclick="downloadSummary('csv')">⬇ CSV</button>
+                <button type="button" class="dl-btn dl-xls" onclick="downloadSummary('xls')">⬇ Excel</button>
+            </div>
+
             <div class="table-responsive">
 
                 <table class="project-table summary-table">
@@ -3292,7 +3383,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                             </th>
 
                             <th>
-                                Financial Year
+                                Year
                             </th>
 
                             <th class="center">
@@ -3366,6 +3457,11 @@ SRIC activities are intended to strengthen the University's contribution towards
             </div>
 
 
+            <div class="dl-bar">
+                <button type="button" class="dl-btn" onclick="downloadProjects('csv')">⬇ CSV (shown projects)</button>
+                <button type="button" class="dl-btn dl-xls" onclick="downloadProjects('xls')">⬇ Excel (shown projects)</button>
+            </div>
+
             <div class="project-count" id="projectCount"></div>
 
 
@@ -3388,7 +3484,10 @@ SRIC activities are intended to strengthen the University's contribution towards
                             <th>
                                 Year of Completion
                             </th>
-
+				<th>
+                                Department Involved
+                            </th>
+  
                             <th>
                                 Name of Sponsoring / Funding Agency
                             </th>
@@ -3405,7 +3504,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                     <tfoot>
                         <tr>
-                            <td colspan="4" class="detail-total-label">Total of listed projects</td>
+                            <td colspan="5" class="detail-total-label">Total of listed projects</td>
                             <td class="detail-total-value" id="projectTotalFee">₹0.00 Lakh</td>
                         </tr>
                     </tfoot>
@@ -3420,57 +3519,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
 </section>
 
-
-
-<!-- =========================================================
-     NOTICES
-========================================================= -->
-
-<section id="notices" class="section section-light">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <div class="small-title">
-              <h2>  Latest Information</h2>
-            </div>
-
-   
-
-        </div>
-
-
-       
-
-                        
-
-
-            <div class="panel" style="margin:0">
-
-                <h3 class="panel-title">
-                    Important Information
-                </h3>
-
-                <p class="panel-description">
-                    Faculty members, scientific and technical
-                    experts undertaking consultancy or sponsored research
-                    projects should follow the applicable University
-                    regulations and financial procedures.
-                </p>
-
-               
- <a href="https://docs.google.com/document/d/1kHeS1wlL_w4l0dM9Gs2XYA791BoRDmReo6LJcpW_fP4/edit?usp=sharing" target="_blank" class="btn btn-primary">
-                    Latest Circulars
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
 
 
 <!-- =========================================================
@@ -3510,7 +3558,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                     <h4>
                         Rules for Testing & Consultancy
-</a>
                     </h4>
 
                     <p>
@@ -3644,6 +3691,57 @@ SRIC activities are intended to strengthen the University's contribution towards
 
 
 <!-- =========================================================
+     NOTICES
+========================================================= -->
+
+<section id="notices" class="section section-light">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <div class="small-title">
+              <h2>  Latest Information</h2>
+            </div>
+
+   
+
+        </div>
+
+
+       
+
+                        
+
+
+            <div class="panel" style="margin:0">
+
+                <h3 class="panel-title">
+                    Important Information
+                </h3>
+
+                <p class="panel-description">
+                    Faculty members, scientific and technical
+                    experts undertaking consultancy or sponsored research
+                    projects should follow the applicable University
+                    regulations and financial procedures.
+                </p>
+
+               
+ <a href="https://docs.google.com/document/d/1kHeS1wlL_w4l0dM9Gs2XYA791BoRDmReo6LJcpW_fP4/edit?usp=sharing" target="_blank" class="btn btn-primary">
+                    Latest Circulars
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
      CONTACT
 ========================================================= -->
 
@@ -3732,7 +3830,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                         </h4>
 
                         <p>
-                            <a class="c-link" href="tel:+917882445009">(+91) 788 2445009</a><span class="c-sep">/</span><a class="c-link" href="tel:+919898568770">(+91) 98985 68770</a>
+                            <a class="c-link" href="tel:+917882445009">(+91) 788 2445009</a><span class="c-sep">/</span><a class="c-link" href="tel:+919584216188">(+91) 95842 16188</a>
                         </p>
 
                     </div>
@@ -3801,8 +3899,9 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             © 2026 Chhattisgarh Swami Vivekanand Technical University, Bhilai. Sponsored Research & Industrial Consultancy Cell.
 
+        </div>
 
-
+    </div>
 
 </footer>
 
@@ -3826,70 +3925,81 @@ SRIC activities are intended to strengthen the University's contribution towards
 
 /* =========================================================
    PROJECT DATA
+   Row format (6 fields):
+   [S.No., Project Name, Financial Year, Department Involved, Sponsoring Agency, Net Fee (₹)]
+   Older 5-field rows [S.No., Name, Year, Sponsoring Agency, Net Fee]
+   are still accepted and are normalised below (department shows "—").
 ========================================================= */
 
-const projects = [
-
+const rawProjects = [
 [
 1,
-"Design Calculation and Network Planning of Under Ground Pipe Line Irrigation System with Aerial Mapping using UAV in Masturi block, Chhattisgarh.",
-"2019-20",
-"M B Construction, Ahmedabad",
-1947000
+"A Study on the Recent Floods in the Territories of Chhattisgarh Upstream of Hirakud Dam.",
+"2020",
+"EWRE",
+"Water Resources Department Raipur",
+944000
 ],
 
 [
 2,
 "Assessment of Proposed Ahiran to Gajrinalah Link Project (project cost ~750Cr.) for drinking water supply to Bilaspur Smart City, Chhattisgarh.",
-"2019-20",
+"2020",
+"EWRE",
 "Water Resources Department Bilaspur, Chhattisgarh Govt.",
 1416000
 ],
 
 [
 3,
+"Design Calculation and Network Planning of Under Ground Pipe Line Irrigation System with Aerial Mapping using UAV in Masturi block, Chhattisgarh.",
+"2020",
+"EWRE",
+"M B Construction, Ahmedabad",
+1947000
+],
+
+[
+4,
 "A Study on the Recent Floods in the Territories of Chhattisgarh Upstream of Hirakud Dam.",
-"2019-20",
+"2020",
+"EWRE",
 "Water Resources Department Raipur",
 944000
 ],
 
 [
-4,
-"3D UAV Mapping and Designing-Estimation of Watershed Restoration Plan in Patan Block, Durg.",
-"2020-21",
-"MGNREGA, Zila Panchayat, Durg",
-1185900
-],
-
-[
 5,
-"Preparation of Detailed Master Plan of Pt. Ravi Shankar University Raipur using Aerial mapping.",
-"2020-21",
-"Pt. Ravi Shankar University, Raipur, Chhattisgarh",
-354000
-],
-
-[
-6,
 "Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Saloni Block of Dhamtari district.",
-"2020-21",
+"2021",
+"EWRE",
 "Dhamtari, JJM, PHED, Chhattisgarh Govt.",
 517121
 ],
 
 [
-7,
+6,
 "Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Deopur Block of Dhamtari district.",
-"2020-21",
+"2021",
+"EWRE",
 "Dhamtari, JJM, PHED, Chhattisgarh Govt.",
 366299
 ],
 
 [
+7,
+"3D UAV Mapping and Designing-Estimation of Watershed Restoration Plan in Patan Block, Durg.",
+"2021",
+"EWRE",
+"MGNREGA, Zila Panchayat, Durg",
+1185900
+],
+
+[
 8,
 "Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Jungera Block of Balod district.",
-"2020-21",
+"2022",
+"EWRE",
 "Balod, JJM, PHED, Chhattisgarh Govt.",
 3960472
 ],
@@ -3897,7 +4007,8 @@ const projects = [
 [
 9,
 "Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Hirapur Block of Balod district.",
-"2020-21",
+"2022",
+"EWRE",
 "Balod, JJM, PHED, Chhattisgarh Govt.",
 5084068
 ],
@@ -3905,231 +4016,361 @@ const projects = [
 [
 10,
 "Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Lohara Block of Balod district.",
-"2020-21",
+"2022",
+"EWRE",
 "Balod, JJM, PHED, Chhattisgarh Govt.",
 4114816
 ],
 
 [
 11,
+"Assessment of Critical Ground water Potential zones of Kharun River Basin using integrated approach of geospatial techniques",
+"2022",
+"EWRE",
+"TEQIP-III, CSVTU Bhilai (CSVTU/CRP/TEQIP-III/48)",
+230000
+],
+
+[
+12,
+"Testing of the Akashganga Rainwater Harvesting Filters",
+"2022",
+"EWRE",
+"Poorab Times (Chitlangia), Raipur Chhattisgarh",
+23600
+],
+
+[
+13,
 "Preparation of Detailed Project Report of Green Field Project (Jhiriya West O/C) including UAV Survey and Mapping in Madhya Pradesh.",
-"2021-22",
+"2022",
+"EWRE",
 "SECL, Hasdeo Area",
 1118275
 ],
 
 [
-12,
-"Integrated Hydrological study on the impact of coal mining on the base flows in the downstream of the Jhiria West OCP (1.50 MTY) as per ToR accorded by MoEF&CC",
-"2022-23",
-"SECL, Hasdeo Area",
-1761740
+14,
+"Preparation of Detailed Master Plan of Pt. Ravi Shankar University Raipur using Aerial mapping.",
+"2022",
+"EWRE",
+"Pt. Ravi Shankar University, Raipur, Chhattisgarh",
+354000
 ],
 
 [
-13,
+15,
 "Study the slope stability analysis with advanced surveying of Lotlota Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
-"2022-23",
+"2022",
+"EWRE",
 "CSPGCL Korba",
 1255048
 ],
 
 [
-14,
+16,
 "Study the slope stability analysis with advanced surveying of Podimar Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
-"2022-23",
+"2022",
+"EWRE",
 "CSPGCL Korba",
 2192324
 ],
 
 [
-15,
+17,
 "Study the slope stability analysis with advanced surveying of Daganiyakhar Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
-"2022-23",
+"2022",
+"EWRE",
 "CSPGCL Korba",
 1459897
 ],
 
 [
-16,
-"Annual certification and slope stability analysis of Dindolbhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
-"2023-24",
-"CSPGCL Korba",
-1918090
-],
-
-[
-17,
-"Annual certification and slope stability analysis of Jhabu Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
-"2023-24",
-"CSPGCL Korba",
-1915174
-],
-
-[
 18,
-"Annual certification and slope stability analysis of Gorhi/Pandripani Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
-"2023-24",
-"CSPGCL Korba",
-1958516
+"Improving Urban Flood Hazard Vulnerability Assessment with GDR using MCDM Approach",
+"2022",
+"EWRE",
+"TEQIP-III, CSVTU Bhilai (CSVTU/CRP/TEQIP-III/103)",
+250000
 ],
 
 [
 19,
-"Annual certification and slope stability analysis of ABVTPS, Marwa-Tendubhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
-"2023-24",
-"CSPGCL Korba",
-2485274
+"Integrated Hydrological study on the impact of coal mining on the base flows in the downstream of the Jhiria West OCP (1.50 MTY) as per ToR accorded by MoEF&CC",
+"2022",
+"EWRE",
+"SECL, Hasdeo Area",
+1761740
 ],
 
 [
 20,
-"Regarding Inspection of Lotlota ash dyke for Strengthening/buttressing at HTPS,CSPGCL, Korba West",
-"2023-24",
-"CSPGCL Korba",
-300459
-],
-
-[
-21,
-"Vetting of Structural Drawing-Design for the library building at mahasamund",
-"2022-23",
-"Chhattisgarh Housing board, Division - Mahasamund",
-243489
-],
-
-[
-22,
-"Environmental Audit",
-"2023-24",
+"Environmental Audit, Vandana Global Ltd. Raipur",
+"2023",
+"EWRE",
 "Vandna Global Pvt. Ltd., Siltara Raipur",
 393352
 ],
 
 [
+21,
+"Annual certification and slope stability analysis of Dindolbhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
+"2023",
+"EWRE",
+"CSPGCL Korba",
+1918090
+],
+
+[
+22,
+"Annual certification and slope stability analysis of Jhabu Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
+"2023",
+"EWRE",
+"CSPGCL Korba",
+1915174
+],
+
+[
 23,
-"Preliminary Inspection for structural Audit of Airport Building and associated infrastructure",
-"2023-24",
-"Airport Authority of India, Raipur",
-177000
+"Annual certification and slope stability analysis of Gorhi/Pandripani Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
+"2023",
+"EWRE",
+"CSPGCL Korba",
+1958516
 ],
 
 [
 24,
-"Detailed structural Audit of Airport Building and associated infrastucture of Swami Vivekanand airport",
-"2023-24",
-"Airport Authority of India, Raipur",
-295000
+"Annual certification and slope stability analysis of ABVTPS, Marwa-Tendubhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
+"2023",
+"EWRE",
+"CSPGCL Korba",
+2485274
 ],
 
 [
 25,
 "Proof of concept of UAV survey for Dholera City, Gujrat",
-"2023-24",
-"Mr. Abhshek, Director Raghunath Construction",
+"2024",
+"EWRE",
+"Raghunath Construction",
 100000
 ],
 
 [
 26,
-"Inspection of Lotlota Ash dyke.",
-"2023-24",
-"CSPGCL Korba",
-40000
-],
-
-[
-27,
 "Advance survey and mapping with supersession to all the instructions issued by NCSM and GoCG for Astro Science Centre in 1 hectare Campus",
-"2024-25",
+"2025",
+"EWRE",
 "CRSC Raipur",
 300459
 ],
 
 [
+27,
+"Inspection of Lotlota ash dyke for Strengthening/buttressing at HTPS,CSPGCL, Korba West",
+"2025",
+"EWRE",
+"CSPGCL Korba",
+40000
+],
+
+[
 28,
 "GIS study and preparation of report and catchment area treatment plan for Rowghat Iron Ore Mine of Bhilai Steel Plant.",
-"2024-25",
-"Bhilai Steel Plant, C.G.",
+"2025",
+"EWRE",
+"Rowghat, BSP",
 1052112
 ],
 
 [
 29,
-"Structural Vetting of Structural design and drawing of recidential building different primery health center in district Korba C.G.",
-"2024-25",
-"M/S Rupesh Kumar Agrawal, Sakti, Janjgir-Champa, C.G.",
-266955
+"Boundary Demarcation and 3d Geospatial mapping of Solid Waste Dump Site in Bhilai Township",
+"2026",
+"EWRE",
+"TSD-PHD BSP",
+141600
 ],
 
 [
 30,
-"Structural drawing and design for proposed construction of SoS Methematics building at Pt.RSU campus.",
-"2025-26",
-"Pt. Ravi Shankar University, Raipur, Chhattisgarh",
-166190
+"UAV Mapping of Solapur, Maharashtra",
+"2026",
+"EWRE",
+"Raghunath Construction",
+306800
 ],
 
 [
 31,
-"Structural drawing and design for proposed construction of SoS Law building at Pt.RSU campus.",
-"2025-26",
-"Pt. Ravi Shankar University, Raipur, Chhattisgarh",
-162557
-],
-[
-  32,
-  "Proof of Concept of UAV Survey, Solapur, Maharashtra",
-  "2026-27",
-  "Mr. Abhishek, Director, Raghunath Construction",
-  306800
-],
-[
-  33,
-  "Civil/Structural Drawings of MIG, LIG, EWS and Shops",
-  "2026-27",
-  "Kalapurnam Associates, Engineers & Contractors, Gaushala Para, Rajnandgaon, C.G.",
-  107086
+"Proof Checking of Structural design & Drawing for construction of Modern Registry Office for Sub-Registrar at Chhuikhadan Dist. K.C.G.",
+"2026",
+"STRE",
+"KALPATARU, Architects, Engineers & Contractors, Rajnandgaon (C.G.)",
+15046
 ],
 
 [
-  34,
-  "Proof Checking of the Structural Drawings of the Proposed D.I.C. Buildings",
-  "2026-27",
-  "GT Design Studio, Kavita Nagar, Avanti Vihar, Raipur",
-  48364
+32,
+"Proof Checking of Structural Design & Drawing of DIC Balod and DIC Mahasamund Building",
+"2026",
+"STRE",
+"M/s GT Design Studio, Raipur",
+48364
 ],
+
 [
-   35,
-  "Boundary Demarcation and 3D Geospatial Mapping...",
-"2026-27",
-"Town Service Department, Bhilai Steel Plant",
-141600
+33,
+"Proof Checking of Structural Design and Drawings of MIG House (1 No.), LIG Houses (29 Nos.), EWS House (1 No.), Shops (8 Nos.) & Gate (1 No.)",
+"2026",
+"STRE",
+"KALPATARU, Architects, Engineers & Contractors, Rajnandgaon (C.G.)",
+107086
 ],
+
 [
-    36,
-    "Advanced Surveying & Slope Stability Analysis of Lotlota Ash Dyke, Hasdeo Thermal Power Station, CSPGCL, Korba, Chhattisgarh, India",
-    "2026-27",
-    "CSPGCL Korba",
-    1050024
+34,
+"Proof Checking of Structural Design & Drawings for New Community Health Centre Building, Bhanupratappur, District-Kanker",
+"2026",
+"STRE",
+"Executive Engineer, Chhattisgarh Housing Board, Division- Kondagaon (C.G.)",
+86730
 ],
+
+[
+35,
+"Proof Checking of Structural design & Drawing for construction of Modern Registry Office for Sub-Registrar at kanker (C.G.)",
+"2026",
+"STRE",
+"S. D. Construction Bhilai (C.G.)",
+14750
+],
+
+[
+36,
+"Proof Checking of Architectural & Structural Drawing of Warehouse 1800 MT, 2500 MT and 3600 MT",
+"2026",
+"STRE",
+"Executive Engineer, CG State Warehousing Corporation, District-Raipur (C. G.)",
+365115
+],
+
+[
+37,
+"Proof Checking of Structural Design and Drawings of DIC Kondagaon and CFC Rajnandgaon Building.",
+"2026",
+"STRE",
+"M/s GT Design Studio, Raipur",
+82710
+],
+
+[
+38,
+"Proof Checking of Structural Design & Drawing for Cooling Tower Foundation at S. V. Airport, Raipur",
+"2026",
+"STRE",
+"Snowmex Engineers Ltd., Parliament Street, New Delhi",
+23600
+],
+
+[
+39,
+"Proof Checking of Architectural & Structural Drawing of Warehouse 1800 MT, 2500 MT and 3600 MT (SBC 180-200 kN/m2)",
+"2026",
+"STRE",
+"Executive Engineer, CG State Warehousing Corporation, District-Raipur (C. G.)",
+365115
+],
+
+[
+40,
+"Proof Checking of the Structural Design & Drawings for the proposed Samudayik Bhawan, Nagar Panchayat, Gunderdehi",
+"2026",
+"STRE",
+"Nagar Panchayat, Gunderdehi",
+88500
+],
+
+[
+41,
+"Proof Checking of Structural Design & Drawings for the Proposed Construction of the Modern Registry Building at Pandariya, District K.C.G.",
+"2026",
+"STRE",
+"M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)",
+15046
+],
+
+[
+42,
+"Structural Drawing of Proposed Construction of Shop and EWS building at Khamriya-Khurd, Dist. K.C.G.",
+"2026",
+"STRE",
+"M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)",
+23600
+],
+
+[
+43,
+"Proof Checking of Structural Design & Drawings for the Proposed Construction of the Modern Registry Building at Dongargarh, District- Rajnandgaon",
+"2026",
+"STRE",
+"M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)",
+15046
+],
+
+[
+44,
+"Proof Checking of the Structural Design & Drawings for the Multilevel Parking Building at Indira Market, Durg (C.G.)",
+"2026",
+"STRE",
+"Executive Engineer, Nagar Palik Nigam, Durg",
+368750
+],
+
+[
+45,
+"Proof Checking of Civil/Structural Drawing of proposed construction of Commercial Cum residential Complex at Talpuri Block-B, Bhilai, Dist-Durg (C.G.)",
+"2026",
+"STRE",
+"Executive Engineer, Chhattisgarh Housing and Infrastructure Development Board, Division Durg (C.G.)",
+249346
+],
+
+[
+46,
+"Advanced Surveying & Slope Stability Analysis of Lotlota Ash Dyke, Hasdeo Thermal Power Station, CSPGCL, Korba, Chhattisgarh, India",
+"2026",
+"EWRE",
+"CSPGCL Korba",
+1050024
+],
+
 ];
+
+
+/* =========================================================
+   NORMALISE ROWS -> always
+   [0]=S.No. [1]=Name [2]=Year [3]=Department [4]=Agency [5]=Fee (₹)
+========================================================= */
+
+const projects = rawProjects.map(function(r){
+
+    if(r.length >= 6){
+        return [r[0], r[1], r[2], r[3], r[4], Number(r[5]) || 0];
+    }
+
+    /* legacy 5-field row: [S.No., Name, Year, Agency, Fee] */
+    return [r[0], r[1], r[2], "—", r[3], Number(r[4]) || 0];
+
+});
 
 
 /* =========================================================
    YEARS
 ========================================================= */
 
-const years = [
-    "2019-20",
-    "2020-21",
-    "2021-22",
-    "2022-23",
-    "2023-24",
-    "2024-25",
-    "2025-26",
-    "2026-27",
-];
+const years = Array.from(new Set(projects.map(function(p){ return p[2]; }))).sort();
 
 
 /* =========================================================
@@ -4171,7 +4412,7 @@ function yearTotals(){
             })
             .reduce(function(total,project){
 
-                return total + (project[4] || 0);
+                return total + (project[5] || 0);
 
             },0);
 
@@ -4241,7 +4482,7 @@ function renderSummary(){
 
     body.innerHTML += `
         <tr class="summary-total">
-            <td colspan="2">Total (${years.length} Financial Years)</td>
+            <td colspan="2">Total (${years.length} Years)</td>
             <td><span class="count-badge">${grandProjects}</span></td>
             <td class="fee-cell"><span class="fee-value">${lakh(grandAmount)}</span></td>
         </tr>
@@ -4278,10 +4519,12 @@ function populateYears(){
    PROJECT DATABASE
 ========================================================= */
 
-function renderProjects(){
 function lakh2(value){
     return "₹" + ((value || 0) / 100000).toFixed(2) + " Lakh";
 }
+
+function renderProjects(){
+
     const search =
         document
         .getElementById("search")
@@ -4297,9 +4540,10 @@ function lakh2(value){
     const filtered =
         projects.filter(function(project){
 
+            /* search in name, year, department and sponsoring agency */
             const searchable =
                 project
-                .slice(1,4)
+                .slice(1,5)
                 .join(" ")
                 .toLowerCase();
 
@@ -4316,6 +4560,8 @@ function lakh2(value){
         });
 
 
+    window.currentFiltered = filtered;
+
     const body =
         document.getElementById("projectBody");
 
@@ -4326,15 +4572,16 @@ function lakh2(value){
 
     filtered.forEach(function(project){
 
-        filteredTotal += project[4] || 0;
+        filteredTotal += project[5] || 0;
 
         body.innerHTML += `
             <tr>
                 <td><span class="sno">${project[0]}</span></td>
                 <td class="proj-name">${project[1]}</td>
                 <td><span class="fy-pill">${project[2]}</span></td>
-                <td class="proj-agency">${project[3]}</td>
-                <td class="amount"><span class="fee-chip">${lakh2(project[4])}</span></td>
+                <td class="proj-dept">${project[3]}</td>
+                <td class="proj-agency">${project[4]}</td>
+                <td class="amount"><span class="fee-chip">${lakh2(project[5])}</span></td>
             </tr>
         `;
 
@@ -4365,15 +4612,17 @@ let feeChart = null;
 
 function drawChart(){
 
-    const type =
-        document
-        .getElementById("chartType")
-        .value;
+    const typeEl = document.getElementById("chartType");
+    const canvasEl = document.getElementById("feeChart");
 
-    const ctx =
-        document
-        .getElementById("feeChart")
-        .getContext("2d");
+    /* chart markup is not on the page; skip safely */
+    if(!typeEl || !canvasEl || typeof Chart === "undefined"){
+        return;
+    }
+
+    const type = typeEl.value;
+
+    const ctx = canvasEl.getContext("2d");
 
 
     if(feeChart){
@@ -4464,6 +4713,95 @@ function drawChart(){
 
     });
 
+}
+
+
+/* =========================================================
+   DOWNLOAD HELPERS (CSV / Excel)
+========================================================= */
+
+function saveFile(name, content, mime){
+    const blob = new Blob(["\ufeff" + content], {type: mime + ";charset=utf-8"});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 1000);
+}
+
+function toCSV(headers, rows){
+    const q = function(v){
+        return '"' + String(v === null || v === undefined ? "" : v).replace(/"/g,'""') + '"';
+    };
+    return [headers].concat(rows).map(function(r){ return r.map(q).join(","); }).join("\r\n");
+}
+
+function toXLS(title, headers, rows){
+    const e = function(v){
+        return String(v === null || v === undefined ? "" : v)
+            .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    };
+    return '<html xmlns:x="urn:schemas-microsoft-com:office:excel"><head><meta charset="UTF-8">' +
+        '<!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets><x:ExcelWorksheet><x:Name>' + e(title) +
+        '</x:Name></x:ExcelWorksheet></x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]--></head><body><table border="1">' +
+        '<tr>' + headers.map(function(h){ return "<th>" + e(h) + "</th>"; }).join("") + "</tr>" +
+        rows.map(function(r){
+            return "<tr>" + r.map(function(c){
+                return typeof c === "number" ? "<td>" + c + "</td>" : '<td style="mso-number-format:\'\\@\'">' + e(c) + "</td>";
+            }).join("") + "</tr>";
+        }).join("") + "</table></body></html>";
+}
+
+function downloadTable(base, title, headers, rows, fmt){
+    if(fmt === "xls"){
+        saveFile(base + ".xls", toXLS(title, headers, rows), "application/vnd.ms-excel");
+    }else{
+        saveFile(base + ".csv", toCSV(headers, rows), "text/csv");
+    }
+}
+
+function downloadSummary(fmt){
+    const totals = yearTotals();
+    const grand = totals.reduce(function(a,b){ return a + b; }, 0);
+    let count = 0;
+    const rows = years.map(function(y,i){
+        const c = yearProjectCount(y);
+        count += c;
+        return [i + 1, y, c, totals[i], grand ? Number((totals[i] / grand * 100).toFixed(1)) : 0];
+    });
+    rows.push(["", "Total", count, grand, 100]);
+    downloadTable("SRIC_Year_wise_Summary", "Summary",
+        ["S.No.", "Year", "No. of Projects", "Net Fee / Charges (Rs.)", "Share (%)"], rows, fmt);
+}
+
+function downloadProjects(fmt){
+    const list = window.currentFiltered || projects;
+    let total = 0;
+    const rows = list.map(function(p){
+        total += p[5] || 0;
+        return [p[0], p[1], p[2], p[3], p[4], p[5] || 0];
+    });
+    rows.push(["", "Total of listed projects", "", "", "", total]);
+    downloadTable("SRIC_Projects", "Projects",
+        ["S.No.", "Name of Project", "Year", "Department Involved", "Name of Sponsoring / Funding Agency", "Net Fee / Charges (Rs.)"],
+        rows, fmt);
+}
+
+function downloadExperts(fmt){
+    const rows = getFilteredExperts().map(function(e, i){
+        const p = e.projects || {}, b = e.publications || {};
+        const s = Number(p.sponsoredResearch || 0), n = Number(p.industryResearch || 0), c = Number(p.consultancy || 0);
+        return [i + 1, e.name, e.designation, e.department, e.university, e.email, e.phone,
+            (e.expertise || []).join("; "), s, n, c, s + n + c,
+            b.journals || 0, b.conferences || 0, b.bookChapters || 0, b.blogs || 0];
+    });
+    downloadTable("SRIC_Experts", "Experts",
+        ["S.No.", "Name", "Designation", "Department", "University", "Email", "Phone", "Areas of Expertise",
+         "Sponsored Research", "Industry Research", "Consultancy", "Total Projects",
+         "Journals", "Conferences", "Book Chapters", "Blogs"], rows, fmt);
 }
 
 
@@ -4847,18 +5185,16 @@ if (expertProjects && totalProjectsCard) {
     totalProjectsCard.textContent = expertProjects.textContent;
 }
     // Revenue Created = sum of Net Fee / Charges (₹)
-    // Project row format: [S.No., Project Name, Financial Year, Agency, Net Fee / Charges]
+    // Normalised project row: [S.No., Name, Year, Department, Agency, Net Fee / Charges]
     const revenueCreated = projects.reduce((sum, project) => {
-        const amount = Number(project[4]) || 0;
+        const amount = Number(project[5]) || 0;
         return sum + amount;
     }, 0);
 
     const revenueElement = document.getElementById("expertRevenue");
     if (revenueElement) {
         revenueElement.textContent =
-            "₹" + revenueCreated.toLocaleString("en-IN", {
-                maximumFractionDigits: 0
-            });
+            "₹" + Math.round(revenueCreated / 100000) + " Lakh";
     }
 // Update "SRIC at a Glance" Revenue Card (rounded to nearest lakh)
 const totalRevenueCard = document.getElementById("totalRevenue");
@@ -4877,22 +5213,27 @@ function toggleExpertDirectory(){
     button.setAttribute("aria-expanded", String(isOpen));
     text.textContent = isOpen
         ? "Hide Subject Matter Experts"
-        : `View ${experts.length} Subject Matter Experts`;
+        : "View Subject Matter Experts";
+}
+
+function getFilteredExperts(){
+    const q = document.getElementById("expertSearchBox").value.toLowerCase().trim();
+
+    return experts
+        .filter(e => [
+            e.name,
+            e.designation,
+            e.department,
+            e.university,
+            ...(e.expertise || [])
+        ].join(" ").toLowerCase().includes(q))
+        .sort((a, b) => a.id - b.id);
 }
 
 function renderExperts(){
     const grid = document.getElementById("expertGrid");
-    const q = document.getElementById("expertSearchBox").value.toLowerCase().trim();
 
-const filtered = experts
-    .filter(e => [
-        e.name,
-        e.designation,
-        e.department,
-        e.university,
-        ...(e.expertise || [])
-    ].join(" ").toLowerCase().includes(q))
-    .sort((a, b) => a.id - b.id);
+const filtered = getFilteredExperts();
 
     grid.innerHTML = "";
 
@@ -5069,7 +5410,7 @@ document.addEventListener("keydown", function(e){
 });
 
 updateExpertSummary();
-document.getElementById("expertToggleText").textContent = `View ${experts.length} Subject Matter Experts`;
+document.getElementById("expertToggleText").textContent = "View Subject Matter Experts";
 renderExperts();
 
 
@@ -5077,6 +5418,39 @@ renderExperts();
 /* =========================================================
    INITIALIZE
 ========================================================= */
+
+/* Sponsoring agencies = truly unique organisations in the project table.
+   Different spellings / offices of the same organisation are merged below
+   (display names in the table are not changed). Add a rule here if needed. */
+(function(){
+    const rules = [
+        [/kalpataru/,                     "kalpataru"],
+        [/jjm/,                           "jjm phed chhattisgarh"],
+        [/teqip/,                         "teqip-iii csvtu"],
+        [/\bbsp\b|bhilai steel/,          "bhilai steel plant"],
+        [/chhattisgarh housing/,          "chhattisgarh housing board"],
+        [/water resources department/,    "water resources department"],
+        [/raghunath/,                     "raghunath construction"],
+        [/cspgcl/,                        "cspgcl"],
+        [/secl/,                          "secl"],
+        [/gt design studio/,              "gt design studio"],
+        [/ravi shankar university/,       "pt. ravi shankar university"]
+    ];
+    function agencyKey(name){
+        const n = String(name || "").toLowerCase();
+        for(let i = 0; i < rules.length; i++){
+            if(rules[i][0].test(n)) return rules[i][1];
+        }
+        return n.replace(/[^a-z0-9]+/g, " ").trim();
+    }
+    const seen = new Set();
+    projects.forEach(function(p){
+        const key = agencyKey(p[4]);
+        if(key) seen.add(key);
+    });
+    const el = document.getElementById("totalAgencies");
+    if(el) el.textContent = seen.size;
+})();
 
 renderSummary();
 
@@ -5428,5 +5802,107 @@ function toggleGovProfile(panelId, btn){
     {N:20000,radius:.44,tilt:20,spin:0.000045,dot:2.8,landA:.85,seaA:.10,ocean:.55,grid:.16,halo:.30});
   })();
 </script>
-</body>
+
+<script id="sric-auto-collapse-js">
+(function () {
+  var lastY = window.scrollY || window.pageYOffset || 0;
+  var suppressUntil = 0;
+
+  document.addEventListener("click", function (e) {
+    if (e.target.closest("#expertToggleBtn, #projectCollapseBtn, .gov-expand-btn")) {
+      suppressUntil = Date.now() + 500;
+      lastY = window.scrollY || window.pageYOffset || 0;
+    }
+  }, true);
+
+  function getNavOffset() {
+    var nav = document.querySelector(".navbar");
+    return (nav ? nav.offsetHeight : 60) + 12;
+  }
+
+  function getNextSection(el) {
+    var sec = el ? el.closest("section") : null;
+    var next = sec ? sec.nextElementSibling : null;
+    while (next && next.tagName !== "SECTION") {
+      next = next.nextElementSibling;
+    }
+    return next;
+  }
+
+  function scrollToNextSection(targetEl) {
+    var nextSec = getNextSection(targetEl);
+    if (!nextSec) return;
+
+    suppressUntil = Date.now() + 700;
+    var top = nextSec.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0) - getNavOffset();
+    window.scrollTo({
+      top: Math.max(0, top),
+      behavior: "smooth"
+    });
+    setTimeout(function () {
+      lastY = window.scrollY || window.pageYOffset || 0;
+    }, 650);
+  }
+
+  function isScrolledPast(el) {
+    if (!el) return false;
+    var rect = el.getBoundingClientRect();
+    return rect.bottom < 80;
+  }
+
+  function collapseExperts(goToNext) {
+    var dir = document.getElementById("expertDirectory");
+    var btn = document.getElementById("expertToggleBtn");
+    var txt = document.getElementById("expertToggleText");
+    if (dir && dir.classList.contains("is-open")) {
+      dir.classList.remove("is-open");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+      if (txt) txt.textContent = "View Subject Matter Experts";
+      if (goToNext) scrollToNextSection(dir);
+    }
+  }
+
+  function collapseProjects(goToNext) {
+    var panel = document.getElementById("projectDatabasePanel");
+    var btn = document.getElementById("projectCollapseBtn");
+    if (panel && panel.classList.contains("open")) {
+      panel.classList.remove("open");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+      if (goToNext) scrollToNextSection(panel);
+    }
+  }
+
+  window.addEventListener("scroll", function () {
+    var currentY = window.scrollY || window.pageYOffset || 0;
+    var scrollingDown = currentY > lastY + 4;
+    lastY = currentY;
+
+    if (!scrollingDown || Date.now() < suppressUntil) return;
+
+    var activeId = document.activeElement && document.activeElement.id;
+    if (activeId === "expertSearchBox" || activeId === "search") return;
+
+    var expDir = document.getElementById("expertDirectory");
+    if (expDir && expDir.classList.contains("is-open") && isScrolledPast(expDir.parentElement || expDir)) {
+      collapseExperts(true);
+      return;
+    }
+
+    var projPanel = document.getElementById("projectDatabasePanel");
+    if (projPanel && projPanel.classList.contains("open") && isScrolledPast(projPanel.parentElement || projPanel)) {
+      collapseProjects(true);
+      return;
+    }
+
+    document.querySelectorAll(".gov-profile-panel.open").forEach(function (panel) {
+      var card = panel.closest(".gov-tier-card") || panel;
+      if (isScrolledPast(card)) {
+        panel.classList.remove("open");
+        var btn = document.querySelector('[aria-controls="' + panel.id + '"]');
+        if (btn) btn.setAttribute("aria-expanded", "false");
+      }
+    });
+  }, { passive: true });
+})();
+</script></body>
 </html>
