@@ -13,13 +13,9 @@ content="Sponsored Research and Industrial Consultancy Cell, Chhattisgarh Swami 
 .about-text p,
 .info-card p,
 .service-card p,
-.panel-description,
 .contact-card p {
     text-align: justify;
 }
-/* =========================================================
-   GLOBAL
-========================================================= */
 
 *{
     margin:0;
@@ -32,9 +28,6 @@ html{
 }
 
 body{
-    font-family:"Segoe UI",Arial,Helvetica,sans-serif;
-    color:#222;
-    background:#f5f7fa;
     line-height:1.6;
 }
 
@@ -53,15 +46,8 @@ img{
     margin:auto;
 }
 
-
-/* =========================================================
-   TOP BAR
-========================================================= */
-
 .topbar{
-    background:#082c57;
     color:#fff;
-    font-size:13px;
     padding:7px 4%;
 }
 
@@ -83,17 +69,6 @@ img{
     color:#ffd15c;
 }
 
-
-/* =========================================================
-   HEADER
-========================================================= */
-
-.header{
-    background:#fff;
-    padding:15px 4%;
-    border-bottom:1px solid #ddd;
-}
-
 .header-inner{
     max-width:1400px;
     margin:auto;
@@ -103,22 +78,11 @@ img{
 }
 
 .logo{
-    width:82px;
-    height:82px;
     object-fit:contain;
-    border-radius:10%;
 }
 
 .brand h1{
-    font-size:25px;
-    color:#082c57;
     margin-bottom:2px;
-}
-
-.brand h2{
-    font-size:18px;
-    font-weight:600;
-    color:#555;
 }
 
 .brand p{
@@ -126,18 +90,11 @@ img{
     font-size:13px;
 }
 
-
-/* =========================================================
-   NAVIGATION
-========================================================= */
-
 .navbar{
-    background:#123f73;
     color:#fff;
     position:sticky;
     top:0;
     z-index:999;
-    box-shadow:0 2px 8px rgba(0,0,0,.15);
 }
 
 .nav-inner{
@@ -154,9 +111,6 @@ img{
 
 .nav-links a{
     display:block;
-    padding:14px 17px;
-    font-size:14px;
-    transition:.2s;
 }
 
 .nav-links a:hover,
@@ -174,19 +128,7 @@ img{
     cursor:pointer;
 }
 
-
-/* =========================================================
-   HERO
-========================================================= */
-
 .hero{
-    min-height:390px;
-    background:
-        linear-gradient(
-            rgba(5,37,73,.84),
-            rgba(12,74,125,.82)
-        ),
-        linear-gradient(135deg,#123f73,#0a6ca8);
     color:#fff;
     display:flex;
     align-items:center;
@@ -200,23 +142,17 @@ img{
 
 .hero-tag{
     display:inline-block;
-    border:1px solid rgba(255,255,255,.5);
-    padding:7px 15px;
     border-radius:20px;
-    font-size:13px;
     margin-bottom:18px;
 }
 
 .hero h1{
     font-size:44px;
-    line-height:1.2;
     margin-bottom:15px;
 }
 
 .hero p{
     max-width:800px;
-    color:#e9f2fb;
-    font-size:17px;
 }
 
 .hero-buttons{
@@ -228,79 +164,27 @@ img{
 
 .btn{
     display:inline-block;
-    padding:11px 20px;
-    border-radius:5px;
-    font-size:14px;
     font-weight:600;
     cursor:pointer;
     border:1px solid transparent;
 }
 
-.btn-primary{
-    background:#e4a400;
-    color:#fff;
-}
-
-.btn-primary:hover{
-    background:#c88e00;
-}
-
 .btn-outline{
-    border-color:#fff;
     color:#fff;
 }
-
-.btn-outline:hover{
-    background:#fff;
-    color:#123f73;
-}
-
-
-/* =========================================================
-   SECTION
-========================================================= */
 
 section{
     scroll-margin-top:70px;
 }
 
-.section{
-    padding:65px 0;
-}
-
-.section-light{
-    background:#fff;
-}
-
-.section-title{
-    text-align:center;
-    margin-bottom:38px;
-}
-
-.section-title .small-title{
-    color:#e0a000;
-    font-size:13px;
-    font-weight:700;
-    text-transform:uppercase;
-    letter-spacing:1px;
-}
-
 .section-title h2{
-    color:#092f5b;
     font-size:31px;
-    margin:5px 0 10px;
 }
 
 .section-title p{
-    color:#6d7379;
     max-width:800px;
     margin:auto;
 }
-
-
-/* =========================================================
-   ABOUT
-========================================================= */
 
 .about-grid{
     display:grid;
@@ -311,39 +195,16 @@ section{
 
 .about-text{
     background:#fff;
-    padding:30px;
     border-radius:10px;
     box-shadow:0 3px 16px rgba(0,0,0,.07);
 }
 
 .about-text h3{
-    color:#092f5b;
     margin-bottom:14px;
-    font-size:23px;
 }
 
 .about-text p{
     margin-bottom:13px;
-    color:#555;
-}
-
-.about-list{
-    list-style:none;
-    margin-top:20px;
-}
-
-.about-list li{
-    padding:10px 0 10px 28px;
-    border-bottom:1px solid #eee;
-    position:relative;
-}
-
-.about-list li:before{
-    content:"✓";
-    position:absolute;
-    left:0;
-    color:#e0a000;
-    font-weight:bold;
 }
 
 .about-side{
@@ -356,11 +217,9 @@ section{
     padding:22px;
     border-radius:10px;
     box-shadow:0 3px 16px rgba(0,0,0,.07);
-    border-left:4px solid #123f73;
 }
 
 .info-card h4{
-    color:#092f5b;
     margin-bottom:6px;
 }
 
@@ -368,11 +227,6 @@ section{
     color:#666;
     font-size:14px;
 }
-
-
-/* =========================================================
-   STATS
-========================================================= */
 
 .stats{
     display:grid;
@@ -383,10 +237,8 @@ section{
 .stat-card{
     background:#fff;
     border-radius:10px;
-    padding:25px;
     text-align:center;
     box-shadow:0 3px 15px rgba(0,0,0,.07);
-    border-top:4px solid #123f73;
 }
 
 .stat-icon{
@@ -394,14 +246,7 @@ section{
     margin-bottom:8px;
 }
 
-.stat-number{
-    font-size:29px;
-    font-weight:700;
-    color:#092f5b;
-}
-
 .stat-label{
-    color:#777;
     font-size:14px;
 }
 
@@ -411,64 +256,16 @@ section{
     margin-top:3px;
 }
 
-
-/* =========================================================
-   PROJECT SECTION
-========================================================= */
-
-.project-summary{
-    margin-bottom:30px;
-}
-
 .panel{
     background:#fff;
     border-radius:10px;
-    padding:27px;
     box-shadow:0 3px 15px rgba(0,0,0,.07);
     margin-bottom:30px;
 }
 
 .panel-title{
-    color:#092f5b;
-    font-size:22px;
     margin-bottom:6px;
 }
-
-.panel-description{
-    color:#777;
-    font-size:14px;
-    margin-bottom:20px;
-}
-
-
-/* =========================================================
-   CHART
-========================================================= */
-
-.chart-header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:15px;
-    margin-bottom:18px;
-}
-
-.chart-select{
-    padding:9px 12px;
-    border:1px solid #ccc;
-    border-radius:5px;
-    background:#fff;
-}
-
-.chart-container{
-    height:410px;
-    position:relative;
-}
-
-
-/* =========================================================
-   TABLE
-========================================================= */
 
 .table-responsive{
     overflow-x:auto;
@@ -481,29 +278,14 @@ section{
 }
 
 .project-table th{
-    background:#123f73;
     color:#fff;
-    padding:12px 10px;
     text-align:center;
-    font-size:13px;
     position:sticky;
     top:0;
 }
 
 .project-table td{
-    padding:11px 10px;
-    border-bottom:1px solid #e5e8ec;
     vertical-align:top;
-    font-size:13px;
-}
-
-.project-table tbody tr:hover{
-    background:#f1f6fb;
-}
-
-.project-table tfoot th{
-    background:#e9eef5;
-    color:#092f5b;
 }
 
 .amount{
@@ -514,11 +296,6 @@ section{
 .center{
     text-align:center;
 }
-
-
-/* =========================================================
-   SEARCH
-========================================================= */
 
 .database-header{
     display:flex;
@@ -553,11 +330,6 @@ section{
     margin:15px 0;
 }
 
-
-/* =========================================================
-   SERVICES
-========================================================= */
-
 .service-grid{
     display:grid;
     grid-template-columns:repeat(3,1fr);
@@ -567,23 +339,10 @@ section{
 .service-card{
     background:#fff;
     border-radius:10px;
-    padding:27px;
     box-shadow:0 3px 15px rgba(0,0,0,.07);
-    transition:.25s;
-}
-
-.service-card:hover{
-    transform:translateY(-4px);
-    box-shadow:0 7px 22px rgba(0,0,0,.12);
-}
-
-.service-icon{
-    font-size:32px;
-    margin-bottom:12px;
 }
 
 .service-card h3{
-    color:#092f5b;
     margin-bottom:8px;
 }
 
@@ -591,104 +350,6 @@ section{
     color:#666;
     font-size:14px;
 }
-
-
-/* =========================================================
-   PROCESS
-========================================================= */
-
-.process-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:20px;
-}
-
-.process-card{
-    background:#fff;
-    border-radius:10px;
-    padding:25px;
-    text-align:center;
-    box-shadow:0 3px 15px rgba(0,0,0,.07);
-}
-
-.process-number{
-    width:45px;
-    height:45px;
-    border-radius:50%;
-    background:#123f73;
-    color:#fff;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    margin:0 auto 14px;
-    font-weight:bold;
-}
-
-.process-card h3{
-    color:#092f5b;
-    font-size:18px;
-    margin-bottom:7px;
-}
-
-.process-card p{
-    color:#666;
-    font-size:13px;
-}
-
-
-/* =========================================================
-   NOTICES
-========================================================= */
-
-.notice-grid{
-    display:grid;
-    grid-template-columns:1.3fr 1fr;
-    gap:25px;
-}
-
-.notice-list{
-    background:#fff;
-    border-radius:10px;
-    box-shadow:0 3px 15px rgba(0,0,0,.07);
-}
-
-.notice-item{
-    padding:17px 20px;
-    border-bottom:1px solid #eee;
-    display:flex;
-    gap:15px;
-}
-
-.notice-item:last-child{
-    border-bottom:0;
-}
-
-.notice-date{
-    min-width:70px;
-    text-align:center;
-    background:#edf3f8;
-    color:#123f73;
-    padding:7px;
-    border-radius:5px;
-    font-weight:bold;
-    font-size:12px;
-}
-
-.notice-content h4{
-    color:#092f5b;
-    font-size:15px;
-    margin-bottom:3px;
-}
-
-.notice-content p{
-    color:#777;
-    font-size:12px;
-}
-
-
-/* =========================================================
-   DOWNLOADS
-========================================================= */
 
 .download-grid{
     display:grid;
@@ -708,7 +369,7 @@ section{
 }
 
 .download-item h4{
-    color:#092f5b;
+    color:#0f4c93;
     font-size:15px;
 }
 
@@ -718,10 +379,9 @@ section{
 }
 
 .download-btn{
-    background:#123f73;
+    background:#1259aa;
     color:#fff;
     padding:8px 13px;
-    border-radius:5px;
     font-size:12px;
     white-space:nowrap;
 }
@@ -729,11 +389,6 @@ section{
 .download-btn:hover{
     background:#e0a000;
 }
-
-
-/* =========================================================
-   CONTACT
-========================================================= */
 
 .contact-grid{
     display:grid;
@@ -749,7 +404,7 @@ section{
 }
 
 .contact-card h3{
-    color:#092f5b;
+    color:#0f4c93;
     margin-bottom:18px;
 }
 
@@ -762,7 +417,6 @@ section{
 .contact-icon{
     width:40px;
     height:40px;
-    border-radius:50%;
     background:#edf3f8;
     display:flex;
     justify-content:center;
@@ -771,7 +425,7 @@ section{
 }
 
 .contact-row h4{
-    color:#123f73;
+    color:#1259aa;
     font-size:14px;
 }
 
@@ -780,59 +434,16 @@ section{
     font-size:13px;
 }
 
-
-/* =========================================================
-   FOOTER
-========================================================= */
-
 footer{
-    background:#071f3c;
     color:#fff;
-    padding:45px 0 20px;
-}
-
-.footer-grid{
-    display:grid;
-    grid-template-columns:2fr 1fr 1fr 1fr;
-    gap:30px;
-}
-
-.footer-col h3{
-    font-size:18px;
-    margin-bottom:15px;
-}
-
-.footer-col p,
-.footer-col li{
-    color:#cbd8e5;
-    font-size:13px;
-}
-
-.footer-col ul{
-    list-style:none;
-}
-
-.footer-col li{
-    padding:6px 0;
-}
-
-.footer-col li a:hover{
-    color:#ffd15c;
 }
 
 .footer-bottom{
     border-top:1px solid rgba(255,255,255,.15);
     margin-top:30px;
     padding-top:18px;
-    text-align:center;
     color:#aebdcc;
-    font-size:12px;
 }
-
-
-/* =========================================================
-   BACK TO TOP
-========================================================= */
 
 #topButton{
     position:fixed;
@@ -841,7 +452,6 @@ footer{
     width:43px;
     height:43px;
     border:0;
-    border-radius:50%;
     background:#e0a000;
     color:#fff;
     cursor:pointer;
@@ -849,11 +459,6 @@ footer{
     z-index:1000;
     font-size:20px;
 }
-
-
-/* =========================================================
-   RESPONSIVE
-========================================================= */
 
 @media(max-width:1100px){
 
@@ -863,14 +468,6 @@ footer{
 
     .service-grid{
         grid-template-columns:repeat(2,1fr);
-    }
-
-    .process-grid{
-        grid-template-columns:repeat(2,1fr);
-    }
-
-    .footer-grid{
-        grid-template-columns:2fr 1fr 1fr;
     }
 
 }
@@ -913,17 +510,12 @@ footer{
     }
 
     .about-grid,
-    .notice-grid,
-    .contact-grid{
+.contact-grid {
         grid-template-columns:1fr;
     }
 
     .download-grid{
         grid-template-columns:1fr;
-    }
-
-    .footer-grid{
-        grid-template-columns:1fr 1fr;
     }
 
 }
@@ -972,18 +564,8 @@ footer{
     }
 
     .stats,
-    .service-grid,
-    .process-grid{
+.service-grid {
         grid-template-columns:1fr;
-    }
-
-    .chart-container{
-        height:320px;
-    }
-
-    .chart-header{
-        flex-direction:column;
-        align-items:stretch;
     }
 
     .database-header{
@@ -1002,17 +584,8 @@ footer{
         width:100%;
     }
 
-    .footer-grid{
-        grid-template-columns:1fr;
-    }
-
 }
 
-
-
-/* =========================================================
-   COLLAPSIBLE SUBJECT MATTER EXPERT SECTION
-========================================================= */
 .expert-section-toggle{
     display:flex;
     justify-content:center;
@@ -1025,8 +598,8 @@ footer{
     align-items:center;
     justify-content:center;
     gap:10px;
-    border:1px solid #123f73;
-    background:#123f73;
+    border:1px solid #1259aa;
+    background:#1259aa;
     color:#fff;
     padding:11px 20px;
     border-radius:6px;
@@ -1066,17 +639,13 @@ footer{
     to{opacity:1;transform:translateY(0)}
 }
 
-
-/* =========================================================
-   GOVERNANCE STRUCTURE (ABOUT SECTION)
-========================================================= */
 .governance-block{
     margin-top:34px;
     background:#fff;
     padding:30px;
     border-radius:10px;
     box-shadow:0 3px 16px rgba(0,0,0,.07);
-    border-top:4px solid #123f73;
+    border-top:4px solid #1259aa;
 }
 
 .governance-header{
@@ -1084,7 +653,7 @@ footer{
 }
 
 .governance-header h3{
-    color:#092f5b;
+    color:#0f4c93;
     font-size:23px;
     margin-bottom:6px;
 }
@@ -1104,7 +673,7 @@ footer{
 .gov-tier-card{
     background:#f8fbfe;
     border:1px solid #dce5ee;
-    border-left:4px solid #123f73;
+    border-left:4px solid #1259aa;
     border-radius:8px;
     padding:18px;
     display:flex;
@@ -1116,7 +685,7 @@ footer{
     display:inline-block;
     width:fit-content;
     background:#edf3f8;
-    color:#123f73;
+    color:#1259aa;
     font-size:11px;
     font-weight:700;
     padding:3px 9px;
@@ -1147,7 +716,7 @@ footer{
     align-items:center;
     justify-content:center;
     font-weight:700;
-    color:#123f73;
+    color:#1259aa;
     font-size:15px;
     position:relative;
 }
@@ -1172,7 +741,7 @@ footer{
 }
 
 .gov-tier-card h4{
-    color:#092f5b;
+    color:#0f4c93;
     font-size:16px;
     margin-top:0;
 }
@@ -1198,9 +767,9 @@ footer{
     gap:6px;
     padding:7px 12px;
     border-radius:5px;
-    border:1px solid #123f73;
+    border:1px solid #1259aa;
     background:#fff;
-    color:#123f73;
+    color:#1259aa;
     font-size:12px;
     font-weight:700;
     cursor:pointer;
@@ -1209,7 +778,7 @@ footer{
 
 .gov-expand-btn:hover,
 .gov-expand-btn[aria-expanded="true"]{
-    background:#123f73;
+    background:#1259aa;
     color:#fff;
 }
 
@@ -1262,88 +831,48 @@ footer{
     text-align:left;
 }
 
-.governance-note{
-    margin-top:18px;
-    padding:12px 15px;
-    background:#fff9e6;
-    border-left:3px solid #e0a000;
-    border-radius:6px;
-    font-size:12.5px;
-    color:#5a4a12;
-}
-
 @media(max-width:950px){
     .governance-grid{
         grid-template-columns:1fr;
     }
 }
 
-
 .gov-roster-grid{
     display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:20px;
-    margin-top:22px;
 }
 
 .gov-roster-panel{
-    background:#f8fbfe;
-    border:1px solid #dce5ee;
-    border-top:3px solid #123f73;
-    border-radius:8px;
-    padding:18px 20px;
+    border-top:3px solid #1259aa;
 }
 
 .gov-roster-panel h4{
-    color:#092f5b;
-    font-size:16px;
     margin-bottom:12px;
 }
 
 .gov-member-list{
     list-style:none;
     margin:0;
-    padding:0;
     display:grid;
-    gap:10px;
 }
 
 .gov-member-item{
     display:flex;
     align-items:center;
     justify-content:space-between;
-    gap:12px;
-    padding:10px 12px;
-    background:#fff;
-    border:1px solid #e4ebf2;
-    border-radius:6px;
 }
 
 .gov-member-left{
     display:flex;
     align-items:center;
-    gap:11px;
     min-width:0;
 }
 
 .gov-member-photo{
-    width:60px;
-    height:60px;
-    min-width:60px;
-    max-width:60px;
-    min-height:60px;
-    max-height:60px;
-    flex:0 0 60px;
-    border-radius:24%;
     overflow:hidden;
-    background:#edf3f8;
-    border:1px solid #cbd9e6;
     display:flex;
     align-items:center;
     justify-content:center;
     font-weight:700;
-    color:#123f73;
-    font-size:12px;
     position:relative;
 }
 
@@ -1362,36 +891,15 @@ footer{
 }
 
 .gov-member-name{
-    font-size:13.5px;
     font-weight:700;
-    color:#092f5b;
-    line-height:1.3;
-}
-
-.gov-member-role{
-    font-size:12px;
-    font-weight:600;
-    color:#b88200;
-    white-space:nowrap;
 }
 
 @media(max-width:950px){
     .gov-roster-grid{
         grid-template-columns:1fr;
     }
-    .gov-member-item{
-        flex-direction:column;
-        align-items:flex-start;
-    }
-    .gov-member-role{
-        white-space:normal;
-        padding-left:55px;
-    }
-}
 
-/* =========================================================
-   INTEGRATED SUBJECT MATTER EXPERT DIRECTORY
-========================================================= */
+}
 
 .expert-directory-wrap{
     margin-top:30px;
@@ -1409,15 +917,14 @@ footer{
     border:1px solid #dce5ee;
     border-radius:10px;
     padding:17px 10px;
-    text-align:center;
     box-shadow:0 3px 15px rgba(0,0,0,.07);
-    border-top:4px solid #123f73;
+    border-top:4px solid #1259aa;
 }
 
 .expert-stat strong{
     display:block;
     font-size:27px;
-    color:#092f5b;
+    color:#0f4c93;
 }
 
 .expert-stat span{
@@ -1483,7 +990,7 @@ footer{
 }
 
 .expert-card-top h3{
-    color:#092f5b;
+    color:#0f4c93;
     font-size:19px;
     line-height:1.3;
 }
@@ -1535,7 +1042,7 @@ footer{
 
 .expert-project-mini strong{
     display:block;
-    color:#092f5b;
+    color:#0f4c93;
     font-size:18px;
 }
 
@@ -1564,7 +1071,7 @@ footer{
 .expert-view-btn{
     width:100%;
     border:0;
-    background:#123f73;
+    background:#1259aa;
     color:#fff;
     padding:11px;
     border-radius:6px;
@@ -1586,7 +1093,6 @@ footer{
     grid-column:1/-1;
 }
 
-/* Expert profile modal */
 .expert-modal{
     display:none;
     position:fixed;
@@ -1618,7 +1124,7 @@ footer{
     align-items:center;
     gap:20px;
     padding:27px;
-    background:linear-gradient(135deg,#123f73,#0a6ca8);
+    background:linear-gradient(135deg,#1259aa,#0a6ca8);
     color:#fff;
 }
 
@@ -1702,7 +1208,7 @@ footer{
 
 .expert-detail-section h3{
     font-size:15px;
-    color:#092f5b;
+    color:#0f4c93;
     padding-bottom:7px;
     margin-bottom:10px;
     border-bottom:2px solid #eef3f7;
@@ -1732,7 +1238,7 @@ footer{
 
 .expert-project-total strong{
     display:block;
-    color:#092f5b;
+    color:#0f4c93;
     font-size:19px;
 }
 
@@ -1758,7 +1264,7 @@ footer{
 .expert-publication-item strong{
     display:block;
     font-size:19px;
-    color:#092f5b;
+    color:#0f4c93;
 }
 
 .expert-publication-item span{
@@ -1800,8 +1306,6 @@ footer{
     .expert-project-mini{grid-template-columns:repeat(2,1fr)}
 }
 
-
-/* Year-wise summary table: refined look */
 #summaryBody{font-variant-numeric:tabular-nums}
 .summary-table{
     min-width:0;
@@ -1811,13 +1315,13 @@ footer{
     border-top:4px solid #e4a400;
     border-radius:12px;
     overflow:hidden;
-    box-shadow:0 8px 24px rgba(18,63,115,.10);
+    box-shadow:0 8px 24px rgba(18,89,170,.10);
 }
 .summary-table th,
 .summary-table td,
 .summary-table td.amount{text-align:center;vertical-align:middle}
 .summary-table th{
-    background:linear-gradient(135deg,#0b2f5c,#1a5a9a);
+    background:linear-gradient(135deg,#0f4c93,#1a5a9a);
     color:#fff;
     font-size:12px;
     letter-spacing:1px;
@@ -1837,12 +1341,12 @@ footer{
 .sno{
     display:inline-flex;align-items:center;justify-content:center;
     width:28px;height:28px;border-radius:50%;
-    background:#edf3f8;color:#123f73;font-weight:700;font-size:12px;
+    background:#edf3f8;color:#1259aa;font-weight:700;font-size:12px;
 }
 .fy-pill{
     display:inline-block;
     background:linear-gradient(135deg,#eef5fc,#dfeaf6);
-    color:#0b2f5c;
+    color:#0f4c93;
     border:1px solid #c3d5e8;
     border-radius:20px;
     padding:4px 16px;
@@ -1851,7 +1355,7 @@ footer{
 }
 .count-badge{
     display:inline-block;min-width:36px;
-    background:linear-gradient(135deg,#123f73,#1a5a9a);
+    background:linear-gradient(135deg,#1259aa,#1a5a9a);
     color:#fff;border-radius:8px;
     padding:4px 10px;font-weight:700;font-size:13px;
 }
@@ -1859,7 +1363,7 @@ footer{
 .fee-top{
     display:flex;justify-content:center;align-items:baseline;gap:10px;
 }
-.fee-value{font-weight:800;color:#092f5b;font-size:15px}
+.fee-value{font-weight:800;color:#0f4c93;font-size:15px}
 .fee-share{font-size:12px;color:#6d7f92;font-weight:600}
 .fee-bar{
     width:75%;max-width:280px;height:9px;
@@ -1868,13 +1372,13 @@ footer{
 }
 .fee-bar span{
     display:block;height:100%;width:var(--w);
-    background:linear-gradient(90deg,#123f73,#2c8ac4 60%,#e4a400);
+    background:linear-gradient(90deg,#1259aa,#2c8ac4 60%,#e4a400);
     border-radius:6px;
     animation:feeGrow .9s ease-out both;
 }
 @keyframes feeGrow{from{width:0}to{width:var(--w)}}
 .summary-table .summary-total td{
-    background:linear-gradient(135deg,#0b2f5c,#1a5a9a);
+    background:linear-gradient(135deg,#0f4c93,#1a5a9a);
     color:#fff;
     font-weight:800;
     border-bottom:0;
@@ -1886,7 +1390,6 @@ footer{
 .summary-table .summary-total .count-badge{background:#e4a400;color:#fff}
 @media (prefers-reduced-motion:reduce){.fee-bar span{animation:none}}
 
-/* Detailed project table: refined look */
 .detail-table{
     border-collapse:separate;
     border-spacing:0;
@@ -1894,11 +1397,11 @@ footer{
     border-top:4px solid #e4a400;
     border-radius:12px;
     overflow:hidden;
-    box-shadow:0 8px 24px rgba(18,63,115,.10);
+    box-shadow:0 8px 24px rgba(18,89,170,.10);
     font-variant-numeric:tabular-nums;
 }
 .detail-table th{
-    background:linear-gradient(135deg,#0b2f5c,#1a5a9a);
+    background:linear-gradient(135deg,#0f4c93,#1a5a9a);
     color:#fff;
     font-size:12px;
     letter-spacing:1px;
@@ -1923,7 +1426,7 @@ footer{
 .detail-table tbody tr{transition:background .2s}
 .detail-table tbody tr:nth-child(even){background:#f6f9fd}
 .detail-table tbody tr:hover{background:#e8f1fb}
-.detail-table td.proj-name{font-weight:600;color:#092f5b;line-height:1.5;min-width:340px}
+.detail-table td.proj-name{font-weight:600;color:#0f4c93;line-height:1.5;min-width:340px}
 .detail-table td.proj-dept{color:#4d6176;min-width:130px}
 .detail-table td.proj-agency{color:#4d6176;min-width:200px}
 .fee-chip{
@@ -1938,7 +1441,7 @@ footer{
     white-space:nowrap;
 }
 .detail-table tfoot td{
-    background:linear-gradient(135deg,#0b2f5c,#1a5a9a);
+    background:linear-gradient(135deg,#0f4c93,#1a5a9a);
     color:#fff;
     font-weight:800;
     border-bottom:0;
@@ -1950,18 +1453,13 @@ footer{
 .detail-table tfoot .detail-total-value{color:#ffd15c;font-size:15px;text-align:center}
 </style>
 
-<!-- Revenue Created: Net Fee / Charges (₹) is summed across the Project Database. -->
-<!-- Total Projects is sourced from Project Database; it is not summed from expert profile project statistics. -->
-<!-- Expert statistic: Departments = number of unique departments represented by experts; calculated dynamically. -->
-<!-- Chart.js -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
 
 <style id="sric-collapsible-projects">
 .project-collapse-wrap{margin-top:10px}
 .project-collapse-btn{
     width:100%; display:flex; align-items:center; justify-content:space-between;
-    gap:15px; border:1px solid #d7e0ea; background:#fff; color:#092f5b;
+    gap:15px; border:1px solid #d7e0ea; background:#fff; color:#0f4c93;
     padding:15px 18px; border-radius:8px; cursor:pointer; font-weight:700;
     font-size:15px; box-shadow:0 3px 12px rgba(0,0,0,.05); text-align:left;
 }
@@ -1975,27 +1473,8 @@ footer{
 }
 </style>
 
-
 <style id="latest-circular-highlight">
-.latest-circular-item{
-    position:relative;
-    border-left:4px solid #e0a000 !important;
-    background:linear-gradient(90deg,#fff8df,#fff) !important;
-    animation:latestCircularPulse 1.7s ease-in-out infinite;
-}
-.latest-circular-badge{
-    display:inline-block;
-    margin-left:8px;
-    padding:2px 7px;
-    border-radius:12px;
-    background:#d71920;
-    color:#fff;
-    font-size:10px;
-    font-weight:800;
-    letter-spacing:.4px;
-    vertical-align:middle;
-    animation:latestCircularBlink 1s steps(2,start) infinite;
-}
+
 @keyframes latestCircularPulse{
     0%,100%{box-shadow:0 0 0 rgba(224,160,0,0)}
     50%{box-shadow:0 0 12px rgba(224,160,0,.28)}
@@ -2004,21 +1483,11 @@ footer{
     0%,49%{opacity:1}
     50%,100%{opacity:.35}
 }
-@media (prefers-reduced-motion:reduce){
-    .latest-circular-item,.latest-circular-badge{animation:none}
-}
+
 </style>
 
-
 <style id="sric-expert-stats-center">
-.expert-stats{
-    display:flex !important;
-    justify-content:center !important;
-    align-items:stretch !important;
-    text-align:center !important;
-    flex-wrap:wrap !important;
-    gap:16px !important;
-}
+
 .expert-stat{
     text-align:center !important;
     display:flex !important;
@@ -2032,37 +1501,14 @@ footer{
 }
 </style>
 
-
 <style id="sric-expert-section-center">
-/* Center the complete Subject Matter Experts block */
-#experts .container,
-#subjectMatterExperts .container,
-.expert-section .container{
+
+#experts .container {
     margin-left:auto !important;
     margin-right:auto !important;
 }
 
-#experts .expert-content,
-#subjectMatterExperts .expert-content,
-.expert-section .expert-content{
-    width:100% !important;
-    margin-left:auto !important;
-    margin-right:auto !important;
-}
-
-#experts .expert-stats,
-#subjectMatterExperts .expert-stats,
-.expert-section .expert-stats{
-    width:100% !important;
-    max-width:1120px !important;
-    margin-left:auto !important;
-    margin-right:auto !important;
-    justify-content:center !important;
-}
-
-#experts .expert-search,
-#subjectMatterExperts .expert-search,
-.expert-section .expert-search{
+#experts .expert-search {
     display:block !important;
     width:100% !important;
     max-width:1120px !important;
@@ -2070,32 +1516,22 @@ footer{
     margin-right:auto !important;
 }
 
-#experts .expert-grid,
-#subjectMatterExperts .expert-grid,
-.expert-section .expert-grid{
+#experts .expert-grid {
     width:100% !important;
     max-width:1120px !important;
     margin-left:auto !important;
     margin-right:auto !important;
 }
 
-#experts .expert-toggle,
-#subjectMatterExperts .expert-toggle,
-.expert-section .expert-toggle{
-    display:flex !important;
-    width:max-content !important;
-    margin-left:auto !important;
-    margin-right:auto !important;
-}
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style id="sric-visual-refresh">
-/* ===== SRIC visual refresh: overrides only, no content changes ===== */
+
 :root{
-  --navy:#0a2a52; --navy-deep:#061b38; --navy-mid:#14477f;
+  --navy:#1259aa; --navy-deep:#0a3b7c; --navy-mid:#1b6fc0;
   --gold:#c8962b; --gold-soft:#f6ecd3;
   --paper:#f3f5f9; --ink:#1d2733; --muted:#5d6876; --line:#e3e8ef;
   --shadow:0 1px 2px rgba(10,42,82,.06),0 8px 24px rgba(10,42,82,.08);
@@ -2104,7 +1540,6 @@ footer{
 body{font-family:"Public Sans","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);}
 h1,h2,h3,.panel-title,.section-title h2{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;letter-spacing:-.005em;}
 
-/* top bar + header */
 .topbar{background:var(--navy-deep);font-size:12.5px;letter-spacing:.01em;}
 .header{background:#fff;border-bottom:0;padding:18px 4%;position:relative;}
 .header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;
@@ -2113,29 +1548,20 @@ h1,h2,h3,.panel-title,.section-title h2{font-family:"Source Serif 4",Georgia,"Ti
 .brand h1{font-size:26px;font-weight:700;color:var(--navy);line-height:1.2;}
 .brand h2{font-family:"Public Sans",sans-serif;font-size:15.5px;font-weight:500;color:var(--muted);margin-top:3px;}
 
-/* navigation */
-.navbar{background:var(--navy);box-shadow:0 6px 18px rgba(6,27,56,.18);}
+.navbar{background:var(--navy);box-shadow:0 6px 18px rgba(10,59,124,.18);}
 .nav-links a{font-size:14px;font-weight:500;padding:16px 18px;position:relative;transition:background .2s,color .2s;}
-.nav-links a:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;background:var(--gold);
+.nav-links a:after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:3px;
   transform:scaleX(0);transform-origin:left;transition:transform .25s;}
 .nav-links a:hover,.nav-links a.active{background:rgba(255,255,255,.07);color:#fff;}
 .nav-links a:hover:after,.nav-links a.active:after{transform:scaleX(1);}
 
-/* hero */
-.hero{position:relative;min-height:470px;overflow:hidden;
-  background:
-    radial-gradient(900px 420px at 85% -10%,rgba(200,150,43,.28),transparent 60%),
-    radial-gradient(700px 500px at 0% 110%,rgba(20,71,127,.9),transparent 65%),
-    linear-gradient(135deg,var(--navy-deep),var(--navy) 55%,var(--navy-mid));}
-.hero:before{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
-  background-size:44px 44px;
-  -webkit-mask-image:linear-gradient(100deg,transparent 20%,#000 90%);mask-image:linear-gradient(100deg,transparent 20%,#000 90%);}
-.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,var(--gold),transparent 70%);}
+.hero{position:relative;min-height:470px;overflow:hidden;}
+.hero:before{content:"";position:absolute;inset:0;pointer-events:none;}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;}
 .hero-content{position:relative;z-index:1;}
 .hero-tag{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(4px);
   padding:7px 16px;font-weight:500;letter-spacing:.02em;}
-.hero h1{font-size:clamp(32px,5vw,54px);font-weight:700;line-height:1.12;max-width:860px;text-wrap:balance;}
+.hero h1{font-size:clamp(32px,5vw,54px);font-weight:700;line-height:1.12;text-wrap:balance;}
 .hero p{font-size:17.5px;line-height:1.7;color:#dbe8f6;}
 .btn{border-radius:8px;padding:12px 24px;font-size:14.5px;transition:transform .18s,box-shadow .18s,background .18s,color .18s;}
 .btn-primary{background:var(--gold);color:#1b1405;box-shadow:0 6px 18px rgba(200,150,43,.35);}
@@ -2143,18 +1569,21 @@ h1,h2,h3,.panel-title,.section-title h2{font-family:"Source Serif 4",Georgia,"Ti
 .btn-outline{border-color:rgba(255,255,255,.7);}
 .btn-outline:hover{background:#fff;color:var(--navy);transform:translateY(-2px);}
 
-/* sections */
-.section{padding:84px 0;}
 .section-light{background:#fff;}
-.section-title{margin-bottom:48px;}
-.section-title .small-title{display:inline-block;color:#8a6410;background:var(--gold-soft);
-  padding:5px 14px;border-radius:999px;text-transform:none;letter-spacing:.02em;font-size:13px;font-weight:600;}
+
+.section-title .small-title{display:inline-block;
+  padding:5px 14px;border-radius:999px;text-transform:none;letter-spacing:.02em;}
 .section-title h2{font-size:clamp(26px,3.4vw,36px);font-weight:700;color:var(--navy);margin:12px 0 14px;}
-.section-title h2:after{content:"";display:block;width:56px;height:3px;border-radius:2px;background:var(--gold);margin:14px auto 0;}
+.section-title h2:after{content:"";display:block;height:3px;border-radius:2px;margin:14px auto 0;}
 .section-title p{font-size:16px;color:var(--muted);}
 
-/* cards and panels */
-.about-text,.info-card,.service-card,.process-card,.stat-card,.panel,.notice-list,.download-item,.contact-card{
+.about-text,
+.info-card,
+.service-card,
+.stat-card,
+.panel,
+.download-item,
+.contact-card {
   border-radius:14px;box-shadow:var(--shadow);border:1px solid var(--line);}
 .about-text{padding:36px;}
 .about-text h3{font-size:25px;color:var(--navy);}
@@ -2162,62 +1591,51 @@ h1,h2,h3,.panel-title,.section-title h2{font-family:"Source Serif 4",Georgia,"Ti
 .info-card{border-left:4px solid var(--gold);transition:box-shadow .2s;}
 .info-card:hover{box-shadow:var(--shadow-lg);}
 .info-card h4{color:var(--navy);}
-.about-list li{border-bottom:1px dashed var(--line);}
-.about-list li:before{color:var(--gold);}
 
 .stat-card{border-top:0;position:relative;overflow:hidden;padding:28px 22px;}
-.stat-card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--navy),var(--navy-mid));}
+.stat-card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;}
 .stat-number{font-family:"Source Serif 4",Georgia,serif;font-size:34px;font-weight:700;color:var(--navy);}
 .stat-label{color:var(--muted);font-weight:500;}
 
 .service-card{padding:30px;transition:transform .25s,box-shadow .25s;}
 .service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
-.service-icon{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:14px;
-  background:linear-gradient(135deg,#eaf1fa,var(--gold-soft));font-size:28px;margin-bottom:16px;}
+.service-icon{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:14px;font-size:28px;margin-bottom:16px;}
 .service-card h3{color:var(--navy);font-size:20px;}
-.process-number{background:linear-gradient(135deg,var(--navy),var(--navy-mid));box-shadow:0 6px 14px rgba(10,42,82,.25);}
-.process-card h3{color:var(--navy);}
 
 .panel{padding:32px;}
 .panel-title{font-size:24px;color:var(--navy);}
 
-/* governance + experts */
 .governance-block,.gov-tier-card,.gov-roster-panel,.expert-card{border-radius:14px !important;}
 .gov-tier-card,.gov-roster-panel,.expert-card{box-shadow:var(--shadow) !important;border:1px solid var(--line) !important;transition:box-shadow .2s,transform .2s;}
 .gov-tier-card:hover,.expert-card:hover{box-shadow:var(--shadow-lg) !important;transform:translateY(-3px);}
 .gov-tier-card h4,.governance-header h3,.gov-roster-panel h4,.expert-card-top h3{font-family:"Source Serif 4",Georgia,serif;color:var(--navy);}
 .gov-expand-btn,.expert-view-btn{border-radius:8px !important;transition:background .2s,color .2s,box-shadow .2s;}
 
-/* tables */
 .table-responsive{border-radius:12px;border:1px solid var(--line);background:#fff;}
-.project-table th{background:var(--navy);font-weight:600;padding:14px 12px;font-size:13px;}
+.project-table th{padding:14px 12px;}
 .project-table td{padding:13px 12px;border-bottom:1px solid #edf0f5;font-size:13.5px;}
 .project-table tbody tr:nth-child(even){background:#f8fafc;}
 .project-table tbody tr:hover{background:#eef4fb;}
 .project-table tfoot th{background:var(--gold-soft);color:#5f4608;}
 
-/* inputs */
-.search-box,.year-select,.chart-select{border:1px solid #cfd8e3;border-radius:8px;padding:11px 14px;font-family:inherit;transition:border-color .2s,box-shadow .2s;}
-.search-box:focus,.year-select:focus,.chart-select:focus{outline:0;border-color:var(--navy-mid);box-shadow:0 0 0 3px rgba(20,71,127,.18);}
+.search-box,
+.year-select {border:1px solid #cfd8e3;border-radius:8px;padding:11px 14px;font-family:inherit;transition:border-color .2s,box-shadow .2s;}
+.search-box:focus,
+.year-select:focus {outline:0;border-color:var(--navy-mid);box-shadow:0 0 0 3px rgba(20,71,127,.18);}
 
-/* notices, downloads, contact */
-.notice-item{padding:18px 22px;transition:background .2s;}
-.notice-item:hover{background:#f7f9fc;}
-.notice-date{background:var(--navy);color:#fff;border-radius:8px;}
-.notice-content h4,.download-item h4,.contact-card h3{color:var(--navy);}
+.download-item h4,
+.contact-card h3 {color:var(--navy);}
 .download-item{transition:box-shadow .2s,transform .2s;}
 .download-item:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);}
 .download-btn{border-radius:8px;}
 .contact-icon{border-radius:12px;}
 
-/* footer + back to top */
-footer{background:linear-gradient(180deg,var(--navy),var(--navy-deep));border-top:4px solid var(--gold);}
-#topButton{border-radius:12px;box-shadow:0 8px 20px rgba(6,27,56,.3);}
+footer{border-top:4px solid var(--gold);}
+#topButton{border-radius:12px;box-shadow:0 8px 20px rgba(10,59,124,.3);}
 
-/* accessibility */
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
 @media (max-width:760px){
-  .section{padding:56px 0;}
+
   .hero{min-height:400px;}
   .brand h1{font-size:19px;}
   .about-text{padding:24px;}
@@ -2227,33 +1645,28 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <style id="sric-science-theme">
 :root{--cyan:#2ec4d6;--cyan-soft:#e3f8fb;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;}
 
-/* hero: lab / instrument feel */
 .hero{background:
   radial-gradient(700px 480px at 78% 40%,rgba(46,196,214,.20),transparent 62%),
   radial-gradient(900px 420px at 90% -10%,rgba(200,150,43,.18),transparent 60%),
-  linear-gradient(135deg,#041428,#07254a 55%,#0d3a6b) !important;}
+  linear-gradient(135deg,#0a3b7c,#0c3d7a 55%,#1b78c8) !important;}
 .hero:before{background-image:
   linear-gradient(rgba(46,196,214,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(46,196,214,.07) 1px,transparent 1px),
   linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) !important;
   background-size:176px 176px,176px 176px,44px 44px,44px 44px !important;
   -webkit-mask-image:none !important;mask-image:none !important;}
 .hero:after{background:linear-gradient(90deg,var(--cyan),var(--gold) 40%,transparent 85%) !important;}
-.hero-orbits{position:absolute;right:max(2%,calc((100% - 1400px)/2));top:50%;width:min(560px,46vw);transform:translateY(-50%);
-  color:rgba(150,220,235,.9);pointer-events:none;z-index:0;}
-.hero-orbits .orb{transform-origin:300px 300px;}
-.hero-orbits .o1{animation:orbspin 26s linear infinite;}
-.hero-orbits .o2{animation:orbspin 38s linear infinite reverse;transform:rotate(60deg);}
-.hero-orbits .o3{animation:orbspin 52s linear infinite;transform:rotate(120deg);}
+
 @keyframes orbspin{to{transform:rotate(360deg);}}
-.hero-orbits .o2{animation-name:orbspin2}.hero-orbits .o3{animation-name:orbspin3}
+
 @keyframes orbspin2{from{transform:rotate(60deg)}to{transform:rotate(-300deg)}}
 @keyframes orbspin3{from{transform:rotate(120deg)}to{transform:rotate(480deg)}}
 .hero-tag{font-family:var(--mono);font-size:12.5px;border-color:rgba(46,196,214,.55);color:#bff0f6;}
 .hero h1{max-width:760px;}
-@media(max-width:900px){.hero-orbits{opacity:.35;width:90vw;right:-20%;}}
 
-/* scientific accents elsewhere */
-.stat-number,.project-count,.notice-date,.amount,.process-number,.expert-project-mini strong{font-family:var(--mono);}
+.stat-number,
+.project-count,
+.amount,
+.expert-project-mini strong {font-family:var(--mono);}
 .stat-card:before{background:linear-gradient(90deg,var(--cyan),var(--navy-mid)) !important;}
 .section-title .small-title{background:var(--cyan-soft);color:#0a6b78;font-family:var(--mono);font-weight:500;font-size:12.5px;}
 .section-title h2:after{background:linear-gradient(90deg,var(--cyan),var(--gold));width:72px;}
@@ -2261,55 +1674,37 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .section.section-light{background-color:#fff;}
 .service-icon{background:linear-gradient(135deg,var(--cyan-soft),#eef3fb) !important;border:1px solid #cfeaf0;}
 .info-card{border-left-color:var(--cyan) !important;}
-.project-table th{background:linear-gradient(180deg,#0d3260,#0a2a52) !important;font-family:var(--mono);font-weight:500;font-size:12px;}
+.project-table th{background:linear-gradient(180deg,#12509a,#1259aa) !important;font-family:var(--mono);font-weight:500;font-size:12px;}
 .nav-links a:after{background:var(--cyan) !important;}
-.notice-date{background:linear-gradient(135deg,var(--navy),var(--navy-mid)) !important;}
-footer{background:linear-gradient(180deg,#0a2a52,#041428) !important;border-top-color:var(--cyan) !important;}
 
-/* visitor band */
-.visitor-band{position:relative;overflow:hidden;color:#fff;
-  background:radial-gradient(600px 420px at 25% 50%,rgba(46,196,214,.18),transparent 65%),linear-gradient(180deg,#041428,#071f3f);
-  padding:56px 0;border-bottom:4px solid var(--gold);}
-.visitor-band:before{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(rgba(46,196,214,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(46,196,214,.06) 1px,transparent 1px);background-size:44px 44px;}
-.visitor-inner{position:relative;display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:56px;align-items:center;}
-.globe-wrap{position:relative;aspect-ratio:1;max-width:420px;width:100%;margin:auto;}
-.globe-wrap canvas{width:100%;height:100%;display:block;}
-.globe-tag{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);white-space:nowrap;font:500 12px var(--mono);
-  background:rgba(4,20,40,.85);border:1px solid rgba(46,196,214,.5);color:#bff0f6;padding:6px 12px;border-radius:999px;}
-.globe-tag i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-right:8px;box-shadow:0 0 0 0 rgba(200,150,43,.7);animation:ping 2s infinite;}
+footer{background:linear-gradient(180deg,#1259aa,#0a3b7c) !important;border-top-color:var(--cyan) !important;}
+
 @keyframes ping{70%{box-shadow:0 0 0 9px rgba(200,150,43,0);}100%{box-shadow:0 0 0 0 rgba(200,150,43,0);}}
-.visitor-kicker{font:500 13px var(--mono);color:var(--cyan);margin-bottom:6px;}
-.visitor-copy h2{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(26px,3.4vw,38px);margin-bottom:22px;}
+
 .odometer{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px;}
 .odometer .digit{width:clamp(38px,6vw,56px);height:clamp(56px,8.5vw,78px);display:flex;align-items:center;justify-content:center;
   font:600 clamp(28px,4.6vw,44px) var(--mono);color:#fff;border-radius:8px;position:relative;
-  background:linear-gradient(180deg,#0f3868 0,#0f3868 49%,#0a2a52 50%,#0a2a52 100%);
+  background:linear-gradient(180deg,#145aa3 0,#145aa3 49%,#1259aa 50%,#1259aa 100%);
   border:1px solid rgba(46,196,214,.4);box-shadow:inset 0 -6px 12px rgba(0,0,0,.25),0 6px 16px rgba(0,0,0,.3);}
 .odometer .digit:after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.45);}
 .odometer .sep{align-self:flex-end;font:600 34px var(--mono);color:var(--cyan);padding:0 1px 6px;}
-.visitor-note{color:#a9c2dc;font-size:14px;max-width:520px;}
-.visitor-meta{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap;}
-.visitor-meta div{border-left:2px solid var(--cyan);padding-left:12px;}
-.visitor-meta b{display:block;font:600 20px var(--mono);}
-.visitor-meta span{font-size:12px;color:#9db8d4;}
-@media(max-width:820px){.visitor-inner{grid-template-columns:1fr;gap:34px;text-align:center}.odometer,.visitor-meta{justify-content:center}.visitor-note{margin:auto}}
+
+@media(max-width:820px){.odometer {justify-content:center}}
 </style>
 <style id="sric-real-globe-css">
-.hero-orbits{display:none !important;}
+
 .hero-globe{position:absolute;z-index:0;pointer-events:none;
   width:min(560px,70vw);height:min(560px,70vw);right:max(3%,calc((100% - 1400px)/2));top:50%;transform:translateY(-50%);opacity:.92;}
-.hero-content{text-shadow:0 2px 14px rgba(4,20,40,.55);}
+.hero-content{text-shadow:0 2px 14px rgba(10,59,124,.55);}
 .hero h1,.hero p{position:relative;}
 @media(max-width:900px){.hero-globe{right:50%;transform:translate(50%,-50%);opacity:.45;width:110vw;height:110vw;}}
 </style>
 <style id="sric-footer-visitors">
-.footer-visitors{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;padding:30px 0 22px;
+.footer-visitors{display:flex;align-items:center;flex-wrap:wrap;
   border-bottom:1px solid rgba(255,255,255,.12);margin-bottom:6px;}
-.fv-label{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600;color:#fff;}
+.fv-label{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:#fff;}
 .footer-visitors .odometer{margin:0;gap:5px;flex-wrap:nowrap;}
-.footer-visitors .odometer .digit{width:32px;height:44px;font-size:23px;border-radius:6px;}
-.footer-visitors .odometer .sep{font-size:22px;padding:0 0 4px;}
+
 </style>
 <style id="sric-footer-compact">
 footer{padding:14px 0 !important;border-top-width:3px !important;}
@@ -2330,8 +1725,8 @@ footer .footer-bottom{padding-right:60px !important;}
 #contact .contact-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px;align-items:stretch;}
 #contact .contact-card{border-radius:18px;padding:34px;}
 #contact .contact-card:first-child{position:relative;overflow:hidden;color:#fff;border:0;
-  background:radial-gradient(420px 300px at 100% 0,rgba(46,196,214,.25),transparent 65%),linear-gradient(150deg,#0a2a52,#041428);
-  box-shadow:0 18px 40px rgba(6,27,56,.28);}
+  background:radial-gradient(420px 300px at 100% 0,rgba(46,196,214,.25),transparent 65%),linear-gradient(150deg,#1259aa,#0a3b7c);
+  box-shadow:0 18px 40px rgba(10,59,124,.28);}
 #contact .contact-card:first-child:before{content:"";position:absolute;inset:0;pointer-events:none;
   background-image:linear-gradient(rgba(46,196,214,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(46,196,214,.07) 1px,transparent 1px);background-size:36px 36px;}
 #contact .contact-card:first-child>*{position:relative;}
@@ -2361,11 +1756,11 @@ footer .footer-bottom{padding-right:60px !important;}
 </style>
 <style id="sric-download-buttons">
 .dl-bar{display:flex;justify-content:flex-end;gap:8px;margin:0 0 12px;flex-wrap:wrap}
-.dl-btn{display:inline-flex;align-items:center;gap:7px;border:1px solid #123f73;background:#fff;color:#123f73;
+.dl-btn{display:inline-flex;align-items:center;gap:7px;border:1px solid #1259aa;background:#fff;color:#1259aa;
   padding:8px 14px;border-radius:8px;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;transition:.2s}
-.dl-btn:hover{background:#123f73;color:#fff}
-.dl-btn.dl-xls{border-color:#1d7a46;color:#1d7a46}
-.dl-btn.dl-xls:hover{background:#1d7a46;color:#fff}
+.dl-btn:hover{background:#1259aa;color:#fff}
+.dl-btn.dl-pdf{border-color:#c0392b;color:#c0392b}
+.dl-btn.dl-pdf:hover{background:#c0392b;color:#fff}
 </style>
 <style id="sric-experts-hero">
 #sponsored .expert-hero{
@@ -2378,9 +1773,9 @@ footer .footer-bottom{padding-right:60px !important;}
     linear-gradient(rgba(46,196,214,.07) 1px,transparent 1px) 0 0/34px 34px,
     linear-gradient(90deg,rgba(46,196,214,.07) 1px,transparent 1px) 0 0/34px 34px,
     radial-gradient(520px 260px at 50% 0,rgba(46,196,214,.22),transparent 70%),
-    linear-gradient(160deg,#041428,#0a2a52 60%,#0d3a6b);
+    linear-gradient(160deg,#0a3b7c,#1259aa 60%,#1b78c8);
   background-position:center top,0 0,0 0,0 0,0 0;
-  box-shadow:0 18px 44px rgba(6,27,56,.28);
+  box-shadow:0 18px 44px rgba(10,59,124,.28);
 }
 #sponsored .expert-hero:before,#sponsored .expert-hero:after{
   content:"";position:absolute;z-index:-1;pointer-events:none;
@@ -2402,21 +1797,20 @@ footer .footer-bottom{padding-right:60px !important;}
 
 #sponsored .expert-hero .expert-section-toggle{margin:0}
 #sponsored .expert-hero .expert-toggle-btn{
-  position:relative;gap:12px;padding:13px 26px;border-radius:999px;
+  position:relative;border-radius:999px;
   background:linear-gradient(180deg,rgba(46,196,214,.2),rgba(46,196,214,.06));
-  border:1px solid rgba(46,196,214,.8);color:#fff;font-family:var(--mono);font-size:13.5px;font-weight:500;letter-spacing:.03em;
+  border:1px solid rgba(46,196,214,.8);color:#fff;font-family:var(--mono);letter-spacing:.03em;
   box-shadow:0 0 0 4px rgba(46,196,214,.1),0 0 22px rgba(46,196,214,.35);
   transition:box-shadow .25s,background .25s,transform .2s;
 }
 #sponsored .expert-hero .expert-toggle-btn:before{
-  content:"";width:20px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffd15c' stroke-width='1.6'%3E%3Cellipse cx='12' cy='12' rx='10' ry='4'/%3E%3Cellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(60 12 12)'/%3E%3Cellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(120 12 12)'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23ffd15c'/%3E%3C/svg%3E") center/contain no-repeat;
+  content:"";background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffd15c' stroke-width='1.6'%3E%3Cellipse cx='12' cy='12' rx='10' ry='4'/%3E%3Cellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(60 12 12)'/%3E%3Cellipse cx='12' cy='12' rx='10' ry='4' transform='rotate(120 12 12)'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23ffd15c'/%3E%3C/svg%3E") center/contain no-repeat;
   animation:expSpin 12s linear infinite;
 }
 #sponsored .expert-hero .expert-toggle-btn:hover{
   background:linear-gradient(180deg,rgba(242,185,59,.3),rgba(242,185,59,.1));border-color:#ffd15c;
   box-shadow:0 0 0 4px rgba(242,185,59,.15),0 0 26px rgba(242,185,59,.45);transform:translateY(-2px);
 }
-#sponsored .expert-hero .expert-toggle-icon{font-size:11px;color:#7ff0ff}
 
 @media(max-width:700px){
   #sponsored .expert-hero{padding:40px 16px 36px}
@@ -2436,7 +1830,7 @@ footer .footer-bottom{padding-right:60px !important;}
 }
 </style>
 <style id="sric-unified-sections">
-/* One consistent rhythm for every section */
+
 .section{padding:56px 0;}
 .section-title{margin-bottom:30px;text-align:center;}
 .section-title .small-title{margin:0;}
@@ -2449,7 +1843,7 @@ footer .footer-bottom{padding-right:60px !important;}
   background:linear-gradient(90deg,var(--cyan),var(--gold));margin:12px auto 0;}
 .section-title p,#contact .section-title p{
   font-size:15px;color:var(--muted);max-width:720px;margin:0 auto;text-align:center;line-height:1.6;}
-/* Compact download cards */
+
 #downloads .download-grid{gap:10px;}
 #downloads .download-item{padding:10px 16px;}
 #downloads .download-item h4{font-size:14px;margin:0 0 2px;}
@@ -2485,9 +1879,8 @@ footer .footer-bottom{padding-right:60px !important;}
 #notices .tn-tag,#notices .tn-chip{
   font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
   padding:4px 10px;border-radius:999px;line-height:1.2;}
-#notices .tn-tag{background:var(--gold-soft);color:#8a6410;border:1px solid rgba(200,150,43,.4);font-weight:600;}
-#notices .tn-tag:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
-  background:var(--gold);margin-right:7px;vertical-align:1px;animation:tnPulse 2s ease-in-out infinite;}
+#notices .tn-tag{font-weight:600;}
+#notices .tn-tag:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:7px;vertical-align:1px;animation:tnPulse 2s ease-in-out infinite;}
 #notices .tn-tag{background:#fff1d6;color:#8a5200;border:1px solid #f0b445;}
 #notices .tn-tag:before{background:#e8920c;}
 #notices .tn-reg{background:#e4ecff;color:#1d4ed8;border:1px solid #9db8f5;}
@@ -2505,14 +1898,270 @@ footer .footer-bottom{padding-right:60px !important;}
   #notices .tn-btn{justify-content:center;}
 }
 </style>
+<style id="sric-expert-3col">
+
+#sponsored .expert-hero .expert-toggle-btn{
+  font-size:17px;font-weight:700;padding:16px 34px;gap:14px;
+  animation:expPulse 2.4s ease-in-out infinite;
+}
+#sponsored .expert-hero .expert-toggle-btn:before{width:26px;height:26px}
+#sponsored .expert-hero .expert-toggle-icon{font-size:15px;color:#ffd15c;animation:expBounce 1.6s ease-in-out infinite}
+#sponsored .expert-hero .expert-toggle-btn[aria-expanded="true"]{animation:none}
+#sponsored .expert-hero .expert-toggle-btn[aria-expanded="true"] .expert-toggle-icon{animation:none}
+#sponsored .expert-hero .expert-section-toggle:after{
+  content:"Click to browse all experts, their projects & publications";
+  display:block;
+}
+#sponsored .expert-hero .expert-section-toggle{flex-direction:column;gap:12px}
+#sponsored .expert-hero .expert-section-toggle:after{
+  font-size:13.5px;color:#9fc3e2;letter-spacing:.02em;text-align:center;
+}
+@keyframes expPulse{
+  0%,100%{box-shadow:0 0 0 4px rgba(46,196,214,.12),0 0 22px rgba(46,196,214,.35)}
+  50%{box-shadow:0 0 0 10px rgba(46,196,214,.06),0 0 36px rgba(46,196,214,.65)}
+}
+@keyframes expBounce{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+@media(prefers-reduced-motion:reduce){
+  #sponsored .expert-hero .expert-toggle-btn,#sponsored .expert-hero .expert-toggle-icon{animation:none}
+}
+@media(max-width:600px){
+  #sponsored .expert-hero .expert-toggle-btn{font-size:15px;padding:14px 22px}
+}
+
+#expertDirectory .expert-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  max-width:none;
+}
+@media(max-width:1000px){#expertDirectory .expert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){#expertDirectory .expert-grid{grid-template-columns:1fr}}
+
+#expertDirectory .expert-card-top{padding:14px 16px;gap:12px}
+#expertDirectory .expert-photo{
+  width:64px!important;height:64px!important;min-width:64px!important;max-width:64px!important;
+  min-height:64px!important;max-height:64px!important;flex:0 0 64px!important;
+}
+#expertDirectory .expert-card-top h3{font-size:20px;line-height:1.25}
+#expertDirectory .expert-designation{font-size:15px;line-height:1.35}
+#expertDirectory .expert-card-body{padding:14px 16px 16px}
+#expertDirectory .expert-department{font-size:15px;margin-bottom:10px;line-height:1.4}
+#expertDirectory .expert-tags{gap:5px;margin-bottom:12px}
+#expertDirectory .expert-tag{font-size:13px;padding:4px 10px}
+#expertDirectory .expert-project-mini{gap:6px;margin-bottom:12px}
+#expertDirectory .expert-project-mini div{padding:7px 2px}
+#expertDirectory .expert-project-mini strong{font-size:20px}
+#expertDirectory .expert-project-mini span{font-size:11.5px;line-height:1.2;display:block}
+#expertDirectory .expert-publication-mini{gap:5px;margin-bottom:12px}
+#expertDirectory .expert-publication-mini span{font-size:13px;padding:5px 6px}
+#expertDirectory .expert-view-btn{font-size:15px;padding:10px}
+#expertDirectory .expert-card:hover{transform:translateY(-2px)}
+</style>
+
+<style id="sric-roster-compact">
+
+.gov-roster-grid{gap:16px !important;margin-top:18px !important;align-items:start}
+
+.gov-roster-panel{
+  padding:0 !important;overflow:hidden;
+  background:#fff !important;
+  border:1px solid #d8e2ee !important;
+  border-radius:14px !important;
+  box-shadow:0 1px 2px rgba(10,42,82,.06),0 8px 22px rgba(10,42,82,.08) !important;
+}
+
+.gov-roster-panel h4{
+  position:relative;margin:0 !important;
+  padding:11px 16px 11px 30px;
+  font-size:16px !important;font-weight:700;letter-spacing:.02em;
+  color:#fff !important;
+  background:linear-gradient(120deg,#0a3b7c,#1b6fc0);
+}
+.gov-roster-panel h4:before{
+  content:"";position:absolute;left:14px;top:50%;width:6px;height:6px;margin-top:-3px;
+  border-radius:50%;background:#ffd15c;box-shadow:0 0 0 3px rgba(255,209,92,.25);
+}
+
+.gov-member-list{padding:10px 12px 12px !important;gap:6px !important}
+
+.gov-member-item{
+  position:relative;gap:10px !important;
+  padding:6px 10px 6px 12px !important;
+  background:linear-gradient(90deg,#f6f9fd,#fff 60%) !important;
+  border:1px solid #e3eaf3 !important;border-radius:10px !important;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.gov-member-item:before{
+  content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;
+  background:linear-gradient(180deg,#2ec4d6,#1b6fc0);
+}
+.gov-member-item:hover{
+  transform:translateY(-1px);border-color:#b9cde3 !important;
+  box-shadow:0 6px 16px rgba(10,42,82,.12);
+}
+
+.gov-member-list .gov-member-item:first-child .gov-member-role{
+  background:linear-gradient(135deg,#c8962b,#e8b94a);color:#fff;border-color:transparent;
+}
+.gov-roster-panel:first-child .gov-member-item:first-child:before{background:linear-gradient(180deg,#e8b94a,#c8962b)}
+
+.gov-member-left{gap:10px !important}
+.gov-member-photo{
+  border-radius:50% !important;
+  border:2px solid #fff !important;
+  box-shadow:0 0 0 2px #2ec4d6,0 3px 8px rgba(10,42,82,.18);
+  background:linear-gradient(135deg,#1b6fc0,#1259aa) !important;
+  color:#fff !important;letter-spacing:.03em;
+}
+.gov-member-photo img{object-position:center top}
+
+.gov-member-name{font-size:15px !important;line-height:1.3 !important;color:#1259aa !important}
+
+.gov-member-role{
+  font-size:12.5px !important;font-weight:700;white-space:nowrap;
+  padding:4px 11px;border-radius:999px;
+  color:#8a6208 !important;background:#fbf3dc;border:1px solid #efdca2;
+}
+
+.gov-member-item .download-btn{
+  font-size:12.5px !important;font-weight:700;white-space:nowrap;
+  padding:5px 12px !important;border-radius:999px !important;
+  background:linear-gradient(135deg,#1b6fc0,#1259aa) !important;color:#fff !important;
+  box-shadow:0 2px 6px rgba(10,42,82,.25);
+  transition:background .2s,transform .2s,box-shadow .2s;
+}
+.gov-member-item .download-btn:hover{
+  background:linear-gradient(135deg,#c8962b,#e8b94a) !important;transform:translateY(-1px);
+  box-shadow:0 4px 10px rgba(200,150,43,.4);
+}
+
+@media(max-width:950px){
+  .gov-member-item{flex-direction:row !important;flex-wrap:wrap;align-items:center !important}
+  .gov-member-role{padding-left:11px !important;white-space:nowrap}
+}
+@media(max-width:520px){
+  .gov-member-item{flex-direction:column !important;align-items:flex-start !important;gap:6px !important}
+  .gov-member-role,.gov-member-item .download-btn{margin-left:56px}
+}
+</style>
+
+<style id="sric-roster-horizontal">
+
+.gov-roster-grid{grid-template-columns:1fr !important}
+
+.gov-roster-panel .gov-member-list{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-auto-flow:column;
+  column-gap:14px;
+}
+
+.gov-roster-grid .gov-roster-panel:nth-child(1) .gov-member-list{grid-template-rows:repeat(2,auto)}
+
+.gov-roster-grid .gov-roster-panel:nth-child(2) .gov-member-list{grid-template-rows:auto}
+
+@media(max-width:760px){
+  .gov-roster-panel .gov-member-list{
+    grid-template-columns:1fr;grid-auto-flow:row;grid-template-rows:none !important;
+  }
+}
+</style>
+
+<style id="sric-services-compact-photo">
+
+.gov-member-photo{
+  width:56px !important;height:56px !important;min-width:56px !important;max-width:56px !important;
+  min-height:56px !important;max-height:56px !important;flex:0 0 56px !important;
+  font-size:14px !important;
+}
+
+#services .service-grid{gap:14px}
+#services .service-card{
+  display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:6px;align-items:center;
+  padding:14px 16px !important;border-radius:12px;
+  border-left:3px solid #2ec4d6;
+}
+#services .service-icon{
+  width:40px !important;height:40px !important;font-size:21px !important;
+  border-radius:10px !important;margin:0 !important;
+}
+#services .service-card h3{
+  font-size:17px !important;line-height:1.25;margin:0 !important;
+}
+#services .service-card p{
+  grid-column:1 / -1;margin:0;
+  font-size:13.5px;line-height:1.5;color:#55616f;
+}
+#services .service-card:hover{transform:translateY(-2px)}
+@media(max-width:700px){#services .service-card{padding:12px 14px !important}}
+</style>
+
+<style id="sric-roster-tech-blue">
+
+.gov-roster-grid .gov-roster-panel{
+  position:relative;isolation:isolate;overflow:hidden;
+  border:1px solid rgba(46,196,214,.35) !important;
+  border-radius:16px !important;
+}
+
+.gov-roster-grid .gov-roster-panel:before,
+.gov-roster-grid .gov-roster-panel:after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' fill='none' stroke='%232ec4d6' stroke-width='1.1'%3E%3Cellipse cx='100' cy='100' rx='88' ry='30' stroke-opacity='.75'/%3E%3Cellipse cx='100' cy='100' rx='88' ry='30' transform='rotate(60 100 100)' stroke-opacity='.75'/%3E%3Cellipse cx='100' cy='100' rx='88' ry='30' transform='rotate(120 100 100)' stroke-opacity='.75'/%3E%3Ccircle cx='100' cy='100' r='96' stroke-opacity='.25' stroke-dasharray='2 5'/%3E%3Ccircle cx='100' cy='100' r='7' fill='%23f2b93b' stroke='none'/%3E%3Ccircle cx='188' cy='100' r='4' fill='%237ff0ff' stroke='none'/%3E%3Ccircle cx='56' cy='176' r='4' fill='%237ff0ff' stroke='none'/%3E%3Ccircle cx='56' cy='24' r='4' fill='%237ff0ff' stroke='none'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.gov-roster-grid .gov-roster-panel:before{width:210px;height:210px;right:-50px;top:-70px;animation:expSpin 60s linear infinite}
+.gov-roster-grid .gov-roster-panel:after{width:140px;height:140px;left:-40px;bottom:-60px;animation:expSpin 45s linear infinite reverse}
+
+.gov-roster-grid .gov-roster-panel h4{
+  background:transparent !important;color:#fff !important;
+  padding:14px 18px 10px 32px;
+  font-size:18px !important;
+  text-shadow:0 2px 14px rgba(46,196,214,.4);
+}
+.gov-roster-grid .gov-roster-panel h4:before{
+  background:#2ec4d6;box-shadow:0 0 0 3px rgba(46,196,214,.25),0 0 10px rgba(46,196,214,.9);
+}
+.gov-roster-grid .gov-roster-panel h4:after{
+  content:"";display:block;width:64px;height:3px;border-radius:2px;margin-top:7px;
+  background:linear-gradient(90deg,#2ec4d6,#ffd15c);box-shadow:0 0 10px rgba(46,196,214,.6);
+}
+
+.gov-roster-grid .gov-member-list{padding:4px 14px 16px !important}
+.gov-roster-grid .gov-member-item{
+  background:linear-gradient(90deg,#f1f7fd,#fff 65%) !important;
+  border:1px solid rgba(255,255,255,.55) !important;
+  box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+.gov-roster-grid .gov-member-item:hover{
+  border-color:#2ec4d6 !important;
+  box-shadow:0 0 0 2px rgba(46,196,214,.35),0 8px 20px rgba(0,0,0,.28);
+}
+.gov-roster-grid .gov-member-photo{box-shadow:0 0 0 2px #2ec4d6,0 0 12px rgba(46,196,214,.55)}
+
+@media(max-width:700px){.gov-roster-grid .gov-roster-panel:after{display:none}}
+@media(prefers-reduced-motion:reduce){
+  .gov-roster-grid .gov-roster-panel:before,.gov-roster-grid .gov-roster-panel:after{animation:none}
+}
+</style>
+
+<style id="sric-roster-brighter-blue">
+
+.gov-roster-grid .gov-roster-panel{
+  border-color:rgba(90,215,235,.55) !important;
+  background:
+    linear-gradient(90deg,transparent,rgba(70,215,235,.95),rgba(255,200,70,.95),transparent) top/70% 3px no-repeat,
+    linear-gradient(rgba(120,225,240,.10) 1px,transparent 1px) 0 0/30px 30px,
+    linear-gradient(90deg,rgba(120,225,240,.10) 1px,transparent 1px) 0 0/30px 30px,
+    radial-gradient(520px 240px at 50% 0,rgba(70,215,235,.32),transparent 70%),
+    linear-gradient(160deg,#0a3b7c,#1259aa 55%,#1b78c8) !important;
+  background-position:center top,0 0,0 0,0 0,0 0 !important;
+  box-shadow:0 14px 34px rgba(18,89,170,.35) !important;
+}
+.gov-roster-grid .gov-roster-panel:before{opacity:.7}
+.gov-roster-grid .gov-roster-panel:after{opacity:.55}
+</style>
+
 </head>
 
 <body>
-
-
-<!-- =========================================================
-     TOP BAR
-========================================================= -->
 
 <div class="topbar">
 
@@ -2524,17 +2173,12 @@ footer .footer-bottom{padding-right:60px !important;}
 
         <div class="top-links">
             <a href="https://csvtu.ac.in/" target="_blank">CSVTU Website</a>
-            
+
         </div>
 
     </div>
 
 </div>
-
-
-<!-- =========================================================
-     HEADER
-========================================================= -->
 
 <header class="header">
 
@@ -2549,25 +2193,18 @@ footer .footer-bottom{padding-right:60px !important;}
         <div class="brand">
 
             <h1>
-               Sponsored Research & Industrial Consultancy Cell 
+               Sponsored Research & Industrial Consultancy Cell
             </h1>
 
             <h2>
-               Chhattisgarh Swami Vivekanand Technical University 
+               Chhattisgarh Swami Vivekanand Technical University
             </h2>
-
-
 
         </div>
 
     </div>
 
 </header>
-
-
-<!-- =========================================================
-     NAVIGATION
-========================================================= -->
 
 <nav class="navbar">
 
@@ -2601,16 +2238,12 @@ footer .footer-bottom{padding-right:60px !important;}
                 Research & Consultancy
             </a>
 
-            
-
-            
+            <a href="#downloads">
+                Downloads
+            </a>
 
             <a href="#notices">
                 Notices
-            </a>
-
-            <a href="#downloads">
-                Downloads
             </a>
 
             <a href="#contact">
@@ -2623,18 +2256,13 @@ footer .footer-bottom{padding-right:60px !important;}
 
 </nav>
 
-
-<!-- =========================================================
-     HERO
-========================================================= -->
-
 <section id="home" class="hero">
 
     <canvas id="heroGlobe" class="hero-globe" width="1000" height="1000" aria-hidden="true"></canvas>
 <div class="hero-content">
 
         <span class="hero-tag">
-SRIC CELL       •     CSVTU  
+SRIC CELL       •     CSVTU
         </span>
 
         <h1>
@@ -2662,14 +2290,6 @@ SRIC CELL       •     CSVTU
 
 </section>
 
-
-
-
-
-<!-- =========================================================
-     ABOUT SRIC
-========================================================= -->
-
 <section id="about" class="section">
 
     <div class="container">
@@ -2684,9 +2304,7 @@ SRIC CELL       •     CSVTU
                 Sponsored Research & Industrial Consultancy Cell
             </h2>
 
-
         </div>
-
 
         <div class="about-grid">
 
@@ -2714,17 +2332,12 @@ Bhilai has established “Sponsored Research and Industrial Consultancy (SRIC)�
                 </p>
 
                 <p>
-                    
 
 SRIC activities are intended to strengthen the University's contribution towards applied research, technology development, engineering design and analysis, technical assessment, advanced mapping and surveying, GIS and geospatial technologies, environmental and sustainability studies, water resources and hydrology, structural and infrastructure assessment, materials testing and characterization, renewable energy and energy systems, information technology, artificial intelligence and data analytics, electronics and communication, industrial automation and instrumentation, mechanical and manufacturing engineering, transportation and urban infrastructure, disaster management, and other specialized technical and interdisciplinary services.
 
-
                 </p>
 
-
-
             </div>
-
 
             <div class="about-side">
 
@@ -2790,7 +2403,7 @@ SRIC activities are intended to strengthen the University's contribution towards
     <div class="governance-header">
         <h3>Governance Structure</h3>
         <p>
-            The Sponsored Research and Industrial Consultancy (SRIC) Cell operates under the statutory framework of the Chhattisgarh Swami Vivekanand Technical University (CSVTU) Act, No. 25 of 2004, and applicable University rules (Regulation-26), financial procedures, and Standard Operating Procedures (SOPs) to ensure transparent approval, quality assurance, and timely project execution. 
+            The Sponsored Research and Industrial Consultancy (SRIC) Cell operates under the statutory framework of the Chhattisgarh Swami Vivekanand Technical University (CSVTU) Act, No. 25 of 2004, and applicable University rules (Regulation-26), financial procedures, and Standard Operating Procedures (SOPs) to ensure transparent approval, quality assurance, and timely project execution.
         </p>
     </div>
 
@@ -2825,7 +2438,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 </div>
                 <ul class="gov-profile-list">
                     <li>Provides overarching institutional policy direction, statutory approvals, and alignment with University research and academic mandates.</li>
-                  
+
                 </ul>
             </div>
         </div>
@@ -2860,7 +2473,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 </div>
                 <ul class="gov-profile-list">
                     <li>Oversees official correspondence, agreements, invoicing, fund accounting, audit compliance, and adherence to testing and consultancy rules.</li>
-              
+
                 </ul>
             </div>
         </div>
@@ -2895,13 +2508,12 @@ SRIC activities are intended to strengthen the University's contribution towards
                 </div>
                 <ul class="gov-profile-list">
                     <li> Cross-departmental Coordination, Facilitates proposal vetting, multidisciplinary team formation, field/laboratory execution, technical reporting, and project closure.</li>
-                  
+
                 </ul>
             </div>
         </div>
     </div>
 
-    
     <div class="gov-roster-grid">
         <div class="gov-roster-panel">
             <h4>SRIC Committee</h4>
@@ -2971,31 +2583,22 @@ SRIC activities are intended to strengthen the University's contribution towards
                         </div>
                         <div class="gov-member-name"> Mr. Amit Prakash Multaniya</div>
                     </div>
-                    
+
                          <a href="https://ewre2005.github.io/apm/" target="_blank" class="download-btn">
-  
+
                     Scientific/Technical Officer
                 </a>
-
-                    
-           
 
                 </li>
             </ul>
         </div>
     </div>
 
-   
 </div>
-
 
     </div>
 
 </section>
-
-<!-- =========================================================
-     TECHNICAL SERVICES
-========================================================= -->
 
 <section id="services" class="section section-light">
 
@@ -3017,7 +2620,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
         </div>
 
-
         <div class="service-grid">
 
             <div class="service-card">
@@ -3034,7 +2636,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             </div>
 
-
             <div class="service-card">
 
                 <div class="service-icon">🚁</div>
@@ -3049,7 +2650,6 @@ SRIC activities are intended to strengthen the University's contribution towards
                 </p>
 
             </div>
-
 
             <div class="service-card">
 
@@ -3066,7 +2666,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             </div>
 
-
             <div class="service-card">
 
                 <div class="service-icon">🌊</div>
@@ -3081,7 +2680,6 @@ SRIC activities are intended to strengthen the University's contribution towards
                 </p>
 
             </div>
-
 
             <div class="service-card">
 
@@ -3098,7 +2696,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             </div>
 
-
             <div class="service-card">
 
                 <div class="service-icon">🏗️</div>
@@ -3109,7 +2706,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                 <p>
                     Structural vetting • Structural audit • Slope
-                    stability analysis • Infrastructure inspection 
+                    stability analysis • Infrastructure inspection
                     • Technical assessment
                 </p>
 
@@ -3129,7 +2726,6 @@ SRIC activities are intended to strengthen the University's contribution towards
             </div>
  <div class="service-card">
 
-
 <div class="service-icon">🧬</div>
  <h3>
                     Healthcare Systems Engineering
@@ -3140,7 +2736,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             </div>
 <div class="service-card">
-
 
 <div class="service-icon">🔬</div>
  <h3>
@@ -3157,13 +2752,6 @@ SRIC activities are intended to strengthen the University's contribution towards
     </div>
 
 </section>
-
-
-
-
-<!-- =========================================================
-     OUR EXPERTS / SUBJECT MATTER EXPERT DIRECTORY
-========================================================= -->
 
 <section id="sponsored" class="section">
 
@@ -3220,7 +2808,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             <div class="dl-bar">
                 <button type="button" class="dl-btn" onclick="downloadExperts('csv')">⬇ CSV (shown experts)</button>
-                <button type="button" class="dl-btn dl-xls" onclick="downloadExperts('xls')">⬇ Excel (shown experts)</button>
+                <button type="button" class="dl-btn dl-pdf" onclick="downloadExperts('pdf')">⬇ PDF (shown experts)</button>
             </div>
 
             <input
@@ -3238,10 +2826,6 @@ SRIC activities are intended to strengthen the University's contribution towards
     </div>
 
 </section>
-
-<!-- =========================================================
-     EXPERT PROFILE MODAL
-========================================================= -->
 
 <div class="expert-modal" id="expertProfileModal" aria-hidden="true">
     <div class="expert-modal-box">
@@ -3299,13 +2883,6 @@ SRIC activities are intended to strengthen the University's contribution towards
     </div>
 </div>
 
-
-
-
-<!-- =========================================================
-     QUICK STATISTICS
-========================================================= -->
-
 <section class="section section-light">
 
     <div class="container">
@@ -3321,7 +2898,6 @@ SRIC activities are intended to strengthen the University's contribution towards
             </h2>
 
         </div>
-
 
         <div class="stats">
 
@@ -3343,7 +2919,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
 </div>
 
-
             <div class="stat-card">
 
                 <div class="stat-icon">📈</div>
@@ -3356,11 +2931,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                     Gross Revenue Generated
                 </div>
 
-        
-
             </div>
-
-
 
 <div class="stat-card">
 
@@ -3403,11 +2974,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
 </section>
 
-
-<!-- =========================================================
-     RESEARCH & CONSULTANCY PROJECTS
-========================================================= -->
-
 <section id="projects" class="section">
 
     <div class="container">
@@ -3427,17 +2993,11 @@ SRIC activities are intended to strengthen the University's contribution towards
                 of consultancy and technical projects.
             </p>
 
-       
-
-        <!-- YEAR SUMMARY -->
-
         <div class="panel">
-
-           
 
             <div class="dl-bar">
                 <button type="button" class="dl-btn" onclick="downloadSummary('csv')">⬇ CSV</button>
-                <button type="button" class="dl-btn dl-xls" onclick="downloadSummary('xls')">⬇ Excel</button>
+                <button type="button" class="dl-btn dl-pdf" onclick="downloadSummary('pdf')">⬇ PDF</button>
             </div>
 
             <div class="table-responsive">
@@ -3470,19 +3030,11 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                     <tbody id="summaryBody"></tbody>
 
-                    
-
                 </table>
 
             </div>
 
-          
-
-
         </div>
-
-
-        <!-- COMPLETE PROJECT DATABASE -->
 
         <div class="panel">
 
@@ -3495,10 +3047,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                         financial year
                     </h3>
 
-                   
-
                 </div>
-
 
                 <div class="filters">
 
@@ -3526,14 +3075,12 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             </div>
 
-
             <div class="dl-bar">
                 <button type="button" class="dl-btn" onclick="downloadProjects('csv')">⬇ CSV (shown projects)</button>
-                <button type="button" class="dl-btn dl-xls" onclick="downloadProjects('xls')">⬇ Excel (shown projects)</button>
+                <button type="button" class="dl-btn dl-pdf" onclick="downloadProjects('pdf')">⬇ PDF (shown projects)</button>
             </div>
 
             <div class="project-count" id="projectCount"></div>
-
 
             <div class="table-responsive">
 
@@ -3557,7 +3104,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 				<th>
                                 Department Involved
                             </th>
-  
+
                             <th>
                                 Name of Sponsoring / Funding Agency
                             </th>
@@ -3589,12 +3136,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
 </section>
 
-
-
-<!-- =========================================================
-     DOWNLOADS
-========================================================= -->
-
 <section id="downloads" class="section section-light">
 
     <div class="container">
@@ -3615,11 +3156,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
         </div>
 
-
-        
-
-
-
 <div class="download-grid">
 
             <div class="download-item">
@@ -3637,7 +3173,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 </div>
 
                 <a href="https://drive.google.com/file/d/1a6mUWHBaDuV9AgVs8JZT_-u6KLYyzOAm/view?usp=sharing" target="_blank" class="download-btn">
-  
+
                     PDF
                 </a>
 
@@ -3648,7 +3184,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <div>
 
                     <h4>
-                        Standard Operation Procedure 
+                        Standard Operation Procedure
                     </h4>
 
                     <p>
@@ -3680,7 +3216,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                  <a href="https://docs.google.com/document/d/17G-gDSEMR1VVraYODCf9ocJ6ztuNRmTZ/edit?usp=sharing&ouid=110883981909639407039&rtpof=true&sd=true" target="_blank" class="download-btn">
 
-
                     DOC
                 </a>
 
@@ -3701,7 +3236,6 @@ SRIC activities are intended to strengthen the University's contribution towards
                 </div>
 
                  <a href="https://drive.google.com/file/d/17IeD-DwWYiVnqDl4fZPZ3z8dTf55i5DG/view?usp=sharing" target="_blank" class="download-btn">
-
 
                     PDF
                 </a>
@@ -3749,20 +3283,11 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             </div>
 
-                   
-
-
-            
         </div>
 
     </div>
 
 </section>
-
-
-<!-- =========================================================
-     NOTICES
-========================================================= -->
 
 <section id="notices" class="section">
 
@@ -3777,15 +3302,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 Latest Information
             </h2>
 
-   
-
         </div>
-
-
-       
-
-                        
-
 
             <div class="tech-notice">
                 <span class="tn-corner" aria-hidden="true"></span>
@@ -3827,11 +3344,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
 </section>
 
-
-<!-- =========================================================
-     CONTACT
-========================================================= -->
-
 <section id="contact" class="section section-light">
 
     <div class="container">
@@ -3853,7 +3365,6 @@ SRIC activities are intended to strengthen the University's contribution towards
 
         </div>
 
-
         <div class="contact-grid">
 
             <div class="contact-card">
@@ -3861,7 +3372,6 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <h3>
                     SRIC Cell, CSVTU
                 </h3>
-
 
                 <div class="contact-row">
 
@@ -3878,13 +3388,12 @@ SRIC activities are intended to strengthen the University's contribution towards
                         <p>         Registrar </p>    <p>       Sponsored Research & Industrial Consultancy Cell </p>
 
  <p>    Chhattisgarh Swami Vivekanand Technical University, Newai, P.O.-Newai, District-Durg,
-Chhattisgarh, India PIN-491107. 
+Chhattisgarh, India PIN-491107.
                         </p>
 
                     </div>
 
                 </div>
-
 
                 <div class="contact-row">
 
@@ -3903,7 +3412,6 @@ Chhattisgarh, India PIN-491107.
                     </div>
 
                 </div>
-
 
                 <div class="contact-row">
 
@@ -3932,7 +3440,6 @@ Chhattisgarh, India PIN-491107.
 
             </div>
 
-
             <div class="contact-card contact-map-card">
 
                 <h3>
@@ -3953,8 +3460,7 @@ Chhattisgarh, India PIN-491107.
         referrerpolicy="no-referrer-when-downgrade">
     </iframe>
 
-</div> 
-                    
+</div>
 
                 </div>
 
@@ -3966,18 +3472,10 @@ Chhattisgarh, India PIN-491107.
 
 </section>
 
-
-<!-- =========================================================
-     FOOTER
-========================================================= -->
-
 <footer>
 
     <div class="container">
 
-    
-
-   
         <div class="footer-visitors">
             <span class="fv-label">Visitors to this portal</span>
             <div class="odometer" id="visitorOdometer" aria-live="polite" aria-label="Total visitors"></div>
@@ -3993,9 +3491,6 @@ Chhattisgarh, India PIN-491107.
 
 </footer>
 
-
-<!-- BACK TO TOP -->
-
 <button
     id="topButton"
     onclick="window.scrollTo({top:0,behavior:'smooth'})"
@@ -4004,20 +3499,7 @@ Chhattisgarh, India PIN-491107.
     ↑
 </button>
 
-
-<!-- =========================================================
-     JAVASCRIPT
-========================================================= -->
-
 <script>
-
-/* =========================================================
-   PROJECT DATA
-   Row format (6 fields):
-   [S.No., Project Name, Financial Year, Department Involved, Sponsoring Agency, Net Fee (₹)]
-   Older 5-field rows [S.No., Name, Year, Sponsoring Agency, Net Fee]
-   are still accepted and are normalised below (department shows "—").
-========================================================= */
 
 const rawProjects = [
 [
@@ -4436,34 +3918,17 @@ const rawProjects = [
 
 ];
 
-
-/* =========================================================
-   NORMALISE ROWS -> always
-   [0]=S.No. [1]=Name [2]=Year [3]=Department [4]=Agency [5]=Fee (₹)
-========================================================= */
-
 const projects = rawProjects.map(function(r){
 
     if(r.length >= 6){
         return [r[0], r[1], r[2], r[3], r[4], Number(r[5]) || 0];
     }
 
-    /* legacy 5-field row: [S.No., Name, Year, Agency, Fee] */
     return [r[0], r[1], r[2], "—", r[3], Number(r[4]) || 0];
 
 });
 
-
-/* =========================================================
-   YEARS
-========================================================= */
-
 const years = Array.from(new Set(projects.map(function(p){ return p[2]; }))).sort();
-
-
-/* =========================================================
-   MONEY FORMAT
-========================================================= */
 
 function money(value){
 
@@ -4486,9 +3951,6 @@ document.getElementById("totalYears").textContent = years.length;
 
 document.getElementById("yearRange").textContent =
     years[0] + " to " + years[years.length - 1];
-/* =========================================================
-   YEAR DATA
-========================================================= */
 
 function yearTotals(){
 
@@ -4508,7 +3970,6 @@ function yearTotals(){
 
 }
 
-
 function yearProjectCount(year){
 
     return projects.filter(function(project){
@@ -4518,11 +3979,6 @@ function yearProjectCount(year){
     }).length;
 
 }
-
-
-/* =========================================================
-   SUMMARY TABLE
-========================================================= */
 
 function lakh(value){
     return "₹" + Math.round((value || 0) / 100000) + " Lakh";
@@ -4578,11 +4034,6 @@ function renderSummary(){
 
 }
 
-
-/* =========================================================
-   YEAR FILTER
-========================================================= */
-
 function populateYears(){
 
     const select =
@@ -4601,11 +4052,6 @@ function populateYears(){
     });
 
 }
-
-
-/* =========================================================
-   PROJECT DATABASE
-========================================================= */
 
 function lakh2(value){
     return "₹" + ((value || 0) / 100000).toFixed(2) + " Lakh";
@@ -4628,7 +4074,6 @@ function renderProjects(){
     const filtered =
         projects.filter(function(project){
 
-            /* search in name, year, department and sponsoring agency */
             const searchable =
                 project
                 .slice(1,5)
@@ -4647,14 +4092,12 @@ function renderProjects(){
 
         });
 
-
     window.currentFiltered = filtered;
 
     const body =
         document.getElementById("projectBody");
 
     body.innerHTML = "";
-
 
     let filteredTotal = 0;
 
@@ -4680,7 +4123,6 @@ function renderProjects(){
         totalCell.textContent = lakh2(filteredTotal);
     }
 
-
     document.getElementById("projectCount").textContent =
         "Showing " +
         filtered.length +
@@ -4690,20 +4132,13 @@ function renderProjects(){
 
 }
 
-
-/* =========================================================
-   CHART
-========================================================= */
-
 let feeChart = null;
-
 
 function drawChart(){
 
     const typeEl = document.getElementById("chartType");
     const canvasEl = document.getElementById("feeChart");
 
-    /* chart markup is not on the page; skip safely */
     if(!typeEl || !canvasEl || typeof Chart === "undefined"){
         return;
     }
@@ -4712,11 +4147,9 @@ function drawChart(){
 
     const ctx = canvasEl.getContext("2d");
 
-
     if(feeChart){
         feeChart.destroy();
     }
-
 
     feeChart = new Chart(ctx,{
 
@@ -4743,7 +4176,6 @@ function drawChart(){
             }]
 
         },
-
 
         options:{
 
@@ -4774,7 +4206,6 @@ function drawChart(){
 
             },
 
-
             scales:{
 
                 y:{
@@ -4803,11 +4234,6 @@ function drawChart(){
 
 }
 
-
-/* =========================================================
-   DOWNLOAD HELPERS (CSV / Excel)
-========================================================= */
-
 function saveFile(name, content, mime){
     const blob = new Blob(["\ufeff" + content], {type: mime + ";charset=utf-8"});
     const url = URL.createObjectURL(blob);
@@ -4827,25 +4253,119 @@ function toCSV(headers, rows){
     return [headers].concat(rows).map(function(r){ return r.map(q).join(","); }).join("\r\n");
 }
 
-function toXLS(title, headers, rows){
-    const e = function(v){
-        return String(v === null || v === undefined ? "" : v)
-            .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-    };
-    return '<html xmlns:x="urn:schemas-microsoft-com:office:excel"><head><meta charset="UTF-8">' +
-        '<!--[if gte mso 9]><xml><x:ExcelWorkbook><x:ExcelWorksheets><x:ExcelWorksheet><x:Name>' + e(title) +
-        '</x:Name></x:ExcelWorksheet></x:ExcelWorksheets></x:ExcelWorkbook></xml><![endif]--></head><body><table border="1">' +
-        '<tr>' + headers.map(function(h){ return "<th>" + e(h) + "</th>"; }).join("") + "</tr>" +
-        rows.map(function(r){
-            return "<tr>" + r.map(function(c){
-                return typeof c === "number" ? "<td>" + c + "</td>" : '<td style="mso-number-format:\'\\@\'">' + e(c) + "</td>";
-            }).join("") + "</tr>";
-        }).join("") + "</table></body></html>";
+var PDF_LIBS = null;
+
+function loadScript(src){
+    return new Promise(function(resolve, reject){
+        const s = document.createElement("script");
+        s.src = src;
+        s.onload = resolve;
+        s.onerror = function(){ reject(new Error("Could not load " + src)); };
+        document.head.appendChild(s);
+    });
 }
 
-function downloadTable(base, title, headers, rows, fmt){
-    if(fmt === "xls"){
-        saveFile(base + ".xls", toXLS(title, headers, rows), "application/vnd.ms-excel");
+function loadPdfLibs(){
+    if(window.jspdf && window.jspdf.jsPDF && typeof window.jspdf.jsPDF.API.autoTable === "function"){
+        return Promise.resolve();
+    }
+    if(!PDF_LIBS){
+        PDF_LIBS = loadScript("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js")
+            .then(function(){
+                return loadScript("https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js");
+            })
+            .catch(function(err){ PDF_LIBS = null; throw err; });
+    }
+    return PDF_LIBS;
+}
+
+function pdfCells(headers, rows){
+    return rows.map(function(r){
+        return r.map(function(c, i){
+            if(typeof c === "number" && /Fee|Charges|Rs\./i.test(headers[i])){
+                return c.toLocaleString("en-IN");
+            }
+            return c === null || c === undefined ? "" : String(c);
+        });
+    });
+}
+
+function savePDF(base, title, headers, rows, opts){
+    opts = opts || {};
+    const body = pdfCells(headers, rows);
+    loadPdfLibs().then(function(){
+        const doc = new window.jspdf.jsPDF({orientation: "landscape", unit: "pt", format: opts.format || "a4"});
+        const pageW = doc.internal.pageSize.getWidth();
+        const pageH = doc.internal.pageSize.getHeight();
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(15);
+        doc.setTextColor(18, 89, 170);
+        doc.text("SRIC, CSVTU Bhilai - " + title, 30, 38);
+        doc.setFont("helvetica", "normal");
+        doc.setFontSize(9);
+        doc.setTextColor(100);
+        doc.text("Generated on " + new Date().toLocaleDateString("en-IN"), 30, 54);
+        doc.autoTable({
+            head: [headers],
+            body: body,
+            startY: 66,
+            theme: "grid",
+            margin: {left: 30, right: 30, bottom: 36},
+            styles: {fontSize: opts.fontSize || 8, cellPadding: 3, overflow: "linebreak", valign: "middle"},
+            headStyles: {fillColor: [18, 89, 170], textColor: 255},
+            alternateRowStyles: {fillColor: [243, 247, 252]},
+            didParseCell: function(d){
+                if(opts.totalRow && d.section === "body" && d.row.index === body.length - 1){
+                    d.cell.styles.fontStyle = "bold";
+                    d.cell.styles.fillColor = [225, 235, 247];
+                }
+            }
+        });
+        const pages = doc.getNumberOfPages();
+        for(let i = 1; i <= pages; i++){
+            doc.setPage(i);
+            doc.setFontSize(8);
+            doc.setTextColor(120);
+            doc.text("Page " + i + " of " + pages, pageW - 30, pageH - 16, {align: "right"});
+        }
+        doc.save(base + ".pdf");
+    }).catch(function(){
+        printPDF(title, headers, body, opts);
+    });
+}
+
+function printPDF(title, headers, body, opts){
+    const e = function(v){
+        return String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+    };
+    const win = window.open("", "_blank");
+    if(!win){
+        alert("Please allow pop-ups for this site, then click PDF again.");
+        return;
+    }
+    win.document.write(
+        "<!DOCTYPE html><html><head><meta charset='UTF-8'><title>SRIC - " + e(title) + "</title><style>" +
+        "@page{size:landscape;margin:12mm}body{font-family:Arial,sans-serif;color:#222}" +
+        "h1{font-size:18px;color:#1259aa;margin:0 0 4px}p{font-size:11px;color:#666;margin:0 0 12px}" +
+        "table{width:100%;border-collapse:collapse;font-size:" + (opts && opts.fontSize ? opts.fontSize + 1 : 10) + "px}" +
+        "th{background:#1259aa;color:#fff;text-align:left}th,td{border:1px solid #bbb;padding:4px 6px;vertical-align:top}" +
+        "tr:nth-child(even) td{background:#f3f7fc}thead{display:table-header-group}tr{page-break-inside:avoid}" +
+        (opts && opts.totalRow ? "tbody tr:last-child td{font-weight:bold;background:#e1ebf7}" : "") +
+        "</style></head><body><h1>SRIC, CSVTU Bhilai - " + e(title) + "</h1><p>Generated on " +
+        new Date().toLocaleDateString("en-IN") + "</p><table><thead><tr>" +
+        headers.map(function(h){ return "<th>" + e(h) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+        body.map(function(r){
+            return "<tr>" + r.map(function(c){ return "<td>" + e(c) + "</td>"; }).join("") + "</tr>";
+        }).join("") + "</tbody></table></body></html>"
+    );
+    win.document.close();
+    win.focus();
+    setTimeout(function(){ win.print(); }, 400);
+}
+
+function downloadTable(base, title, headers, rows, fmt, opts){
+    if(fmt === "pdf"){
+        savePDF(base, title, headers, rows, opts);
     }else{
         saveFile(base + ".csv", toCSV(headers, rows), "text/csv");
     }
@@ -4862,7 +4382,7 @@ function downloadSummary(fmt){
     });
     rows.push(["", "Total", count, grand, 100]);
     downloadTable("SRIC_Year_wise_Summary", "Summary",
-        ["S.No.", "Year", "No. of Projects", "Net Fee / Charges (Rs.)", "Share (%)"], rows, fmt);
+        ["S.No.", "Year", "No. of Projects", "Net Fee / Charges (Rs.)", "Share (%)"], rows, fmt, {totalRow: true});
 }
 
 function downloadProjects(fmt){
@@ -4875,7 +4395,7 @@ function downloadProjects(fmt){
     rows.push(["", "Total of listed projects", "", "", "", total]);
     downloadTable("SRIC_Projects", "Projects",
         ["S.No.", "Name of Project", "Year", "Department Involved", "Name of Sponsoring / Funding Agency", "Net Fee / Charges (Rs.)"],
-        rows, fmt);
+        rows, fmt, {totalRow: true});
 }
 
 function downloadExperts(fmt){
@@ -4889,13 +4409,8 @@ function downloadExperts(fmt){
     downloadTable("SRIC_Experts", "Experts",
         ["S.No.", "Name", "Designation", "Department", "University", "Email", "Phone", "Areas of Expertise",
          "Sponsored Research", "Industry Research", "Consultancy", "Total Projects",
-         "Journals", "Conferences", "Book Chapters", "Blogs"], rows, fmt);
+         "Journals", "Conferences", "Book Chapters", "Blogs"], rows, fmt, {format: "a3", fontSize: 6.5});
 }
-
-
-/* =========================================================
-   MOBILE MENU
-========================================================= */
 
 function toggleMenu(){
 
@@ -4904,9 +4419,6 @@ function toggleMenu(){
         .classList.toggle("show");
 
 }
-
-
-/* Close mobile menu after click */
 
 document
     .querySelectorAll(".nav-links a")
@@ -4924,11 +4436,6 @@ document
         );
 
     });
-
-
-/* =========================================================
-   BACK TO TOP
-========================================================= */
 
 window.addEventListener(
     "scroll",
@@ -4950,12 +4457,6 @@ window.addEventListener(
     }
 );
 
-
-
-/* =========================================================
-   INTEGRATED SUBJECT MATTER EXPERT DIRECTORY
-========================================================= */
-
 const experts = [
 
 { id: 1, name: "Dr.-Ing. Manish Kumar Sinha", initials: "MKS", photo: "https://media.licdn.com/dms/image/v2/D4D03AQFzdarWsw36ew/profile-displayphoto-crop_800_800/B4DaElZICiIYAI-/0/1791628709922?e=1798070400&v=beta&t=Aa_ooh_OH0KJWUonRa55KAytYTd8M6jK5nyR7hM3mc0", designation: "Assistant Professor", department: "Environmental & Water Resources Engineering", university: "University Teaching Department, CSVTU Bhilai", email: "mksinha@csvtu.ac.in", phone: "+91 9584216188", expertise: [ "Urban Hydrology", "Water Management", "Hydrological Modelling", "Surface & Groundwater Hydrology", "Extreme Weather", "Remote Sensing & GIS" ], qualifications: [ "Ph.D., Faculty of Georesources and Materials Engineering, RWTH Aachen University, Germany", "M.Tech. (Gold Medal), Water Resources Development & Irrigation Engineering, NIT Raipur", "B.E. Civil Engineering, Bhilai Institute of Technology, Durg" ], experience: ["HoD In-Charge, EWRE, UTD, CSVTU Bhilai",  "Assistant Professor, CSVTU Bhilai", "Research Assistant, RWTH Aachen University, Germany", "Visiting Research Fellow, CSIR-NEERI, Nagpur" ], projects: { sponsoredResearch: 2, industryResearch: 5, consultancy: 16 }, publications: { journals: 47, conferences: 0, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar:"https://scholar.google.de/citations?user=JAOXuYoAAAAJ&hl", scopus:"https://www.scopus.com/authid/detail.uri?authorId=59411044200" } },
@@ -4964,7 +4465,7 @@ const experts = [
   name: "Ms. Sandhya Ganwer",
   initials: "SG",
 photo:"https://csvtu.ac.in/images/utd/civil/sandhya.jpg",
- 
+
  designation: "Assistant Professor",
   department: "Environmental & Water Resources Engineering",
   university: "University Teaching Department, CSVTU Bhilai",
@@ -4988,8 +4489,6 @@ photo:"https://csvtu.ac.in/images/utd/civil/sandhya.jpg",
   ],
 projects:{sponsoredResearch:0,industryResearch:1,consultancy:1},
 
-  
-
   publications: {
     journals: 1,
     conferences: 0,
@@ -4998,7 +4497,7 @@ projects:{sponsoredResearch:0,industryResearch:1,consultancy:1},
   },
 profileLinks:{googleScholar:"https://scholar.google.com/citations?hl=en&user=6Fs2JiwAAAAJ"}
 },
- 
+
 {
 id:8,
 name:"Mr. Shubham",
@@ -5136,13 +4635,11 @@ profileLinks:{googleScholar:"https://scholar.google.com/citations?user=ewo96doAA
   }
 },
 {
-  
-
 
   id: 9,
     name: "Dr. Tushar Khankhoje",
     initials: "TK",
- photo: "https://media.licdn.com/dms/image/v2/C5603AQFNnYwx64ucZg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1651906051906?e=1787184000&v=beta&t=J5-96QPGjKaLA4JkiWCWEnVmQafGjuYnVFTLaXYF6-k",    
+ photo: "https://media.licdn.com/dms/image/v2/C5603AQFNnYwx64ucZg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1651906051906?e=1787184000&v=beta&t=J5-96QPGjKaLA4JkiWCWEnVmQafGjuYnVFTLaXYF6-k",
 designation: "Assistant Professor",
     department: "Environmental & Water Resources Engineering",
     university: "University Teaching Department, CSVTU Bhilai",
@@ -5188,7 +4685,7 @@ designation: "Assistant Professor",
     name: "Mrs. Ankita Srivastava",
     initials: "AS",
  photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=kcSBVaYAAAAJ&citpid=1",
-   
+
 designation: "Assistant Professor",
     department: "Civil Engineering",
     university: "University Teaching Department, CSVTU Bhilai",
@@ -5265,15 +4762,12 @@ function updateExpertSummary(){
     document.getElementById("expertExpertise").textContent = uniqueExpertise.size;
     document.getElementById("expertIndustry").textContent = uniqueDepartments.size;
     document.getElementById("expertProjects").textContent = projects.length;
-// Update "SRIC at a Glance" Projects Card
 const expertProjects = document.getElementById("expertProjects");
 const totalProjectsCard = document.getElementById("totalProjects");
 
 if (expertProjects && totalProjectsCard) {
     totalProjectsCard.textContent = expertProjects.textContent;
 }
-    // Revenue Created = sum of Net Fee / Charges (₹)
-    // Normalised project row: [S.No., Name, Year, Department, Agency, Net Fee / Charges]
     const revenueCreated = projects.reduce((sum, project) => {
         const amount = Number(project[5]) || 0;
         return sum + amount;
@@ -5284,7 +4778,6 @@ if (expertProjects && totalProjectsCard) {
         revenueElement.textContent =
             "₹" + Math.round(revenueCreated / 100000) + " Lakh";
     }
-// Update "SRIC at a Glance" Revenue Card (rounded to nearest lakh)
 const totalRevenueCard = document.getElementById("totalRevenue");
 
 if (totalRevenueCard) {
@@ -5501,15 +4994,6 @@ updateExpertSummary();
 document.getElementById("expertToggleText").textContent = "View Subject Matter Experts";
 renderExperts();
 
-
-
-/* =========================================================
-   INITIALIZE
-========================================================= */
-
-/* Sponsoring agencies = truly unique organisations in the project table.
-   Different spellings / offices of the same organisation are merged below
-   (display names in the table are not changed). Add a rule here if needed. */
 (function(){
     const rules = [
         [/kalpataru/,                     "kalpataru"],
@@ -5550,7 +5034,6 @@ drawChart();
 
 </script>
 
-
 <script id="sric-collapsible-projects-js">
 (function(){
   const btn = document.getElementById('projectCollapseBtn');
@@ -5563,7 +5046,6 @@ drawChart();
   });
 })();
 </script>
-
 
 <script id="sric-governance-profile-js">
 function toggleGovProfile(panelId, btn){
@@ -5582,7 +5064,6 @@ function toggleGovProfile(panelId, btn){
 
 <script id="sric-visitor-globe">
 (function(){
-  /* ---------- Visitor counter (backed by existing Apps Script VISITOR_API + CountAPI fallback) ---------- */
   var box = document.getElementById("visitorOdometer");
   if (!box) return;
 
@@ -5694,7 +5175,6 @@ function toggleGovProfile(panelId, btn){
 <script id="sric-real-globe">
 (function(){
   var D=Math.PI/180;
-  /* Simplified continent outlines [lon,lat] */
   var LAND=[
   [[-168,66],[-162,70],[-156,71],[-141,70],[-128,70],[-115,68],[-95,72],[-85,69],[-82,63],[-93,58],[-94,53],[-85,55],[-79,52],[-78,62],[-70,60],[-62,57],[-56,52],[-60,47],[-66,44],[-70,42],[-74,40],[-76,35],[-81,31],[-80,26],[-83,29],[-90,30],[-97,28],[-97,22],[-92,18],[-87,21],[-88,16],[-83,15],[-83,10],[-78,8],[-80,7],[-86,12],[-92,15],[-98,16],[-105,20],[-110,27],[-114,31],[-117,32],[-122,37],[-124,42],[-124,48],[-130,54],[-138,59],[-148,60],[-155,58],[-165,55],[-158,58],[-165,62]],
   [[-73,78],[-60,82],[-30,83],[-20,80],[-20,70],[-40,62],[-48,61],[-55,68],[-68,76]],
@@ -5746,13 +5226,8 @@ function toggleGovProfile(panelId, btn){
   }
   function ll(lat,lon){var a=lat*D,o=lon*D;return [Math.cos(a)*Math.sin(o),Math.sin(a),Math.cos(a)*Math.cos(o)];}
 
-  /* Visitor location (approximate, from IP lookup; never stored) */
-  /* ===== SHARED VISITOR MAP =====
-     Paste your deployed Google Apps Script web-app URL here (see SRIC_Visitor_Map_Backend.gs).
-     Leave empty to show only the current visitor's own location. */
   var VISITOR_API="https://script.google.com/macros/s/AKfycbwUPZ7Xf6z_IpgTKCF9OZvTBGdswwQ4V10M2I8KdOtbut9YS-WESA8QaG5z0ZF0P7Td/exec";
   var ALL=[], FLAGS=[];
-  /* ---- Country resolver: uses the country code from the backend when present, otherwise the nearest anchor point ---- */
   var ANCH=(function(){return "AF 33 66|AL 41 20|DZ 28 3|DZ 36.7 3|AO -12 18|AR -34 -64|AR -50 -70|AM 40 45|AU -25 134|AU -33.9 151.2|AU -37.8 145|AU -32 116|AU -27.5 153|AT 47.5 14|AZ 40.4 47.5|BS 25 -77|BH 26 50.5|BD 23.7 90.3|BY 53.7 28|BE 50.6 4.6|BZ 17.2 -88.7|BJ 9.5 2.3|BT 27.5 90.4|BO -17 -65|BA 44 17.8|BW -22 24|BR -10 -52|BR -23.5 -46.6|BR -3 -60|BR -8 -35|BR -30 -53|BN 4.5 114.7|BG 42.7 25.5|BF 12.2 -1.6|BI -3.4 29.9|KH 12.6 105|CM 6 12.7|CA 56 -106|CA 45.5 -73.6|CA 43.7 -79.4|CA 51 -114|CA 49.2 -123|CA 64 -120|CF 6.6 20.9|TD 15.4 18.7|CL -33.5 -70.7|CL -39 -72|CN 35 103|CN 31.2 121.5|CN 23 113.3|CN 39.9 116.4|CN 30.6 104|CN 43.8 87.6|CN 29.6 91|CO 4 -73|CG -0.7 15.3|CD -3 23|CR 9.9 -84|CI 7.5 -5.5|HR 45.1 15.2|CU 21.5 -79.5|CY 35 33|CZ 49.8 15.5|DK 56 9.5|DJ 11.8 42.6|DO 18.7 -70.2|EC -1.8 -78|EG 26.8 30.8|SV 13.7 -88.9|GQ 1.7 10.3|ER 15.2 39.8|EE 58.6 25|SZ -26.5 31.5|ET 9 39.5|FJ -17.7 178|FI 64 26|FR 46.6 2.4|GA -0.8 11.6|GM 13.4 -15.4|GE 42.3 43.4|DE 51 10|GH 7.9 -1|GR 39 22|GT 15.5 -90.3|GN 10.9 -10.9|GW 12 -15|GY 4.9 -58.9|HT 19 -72.4|HN 14.8 -86.6|HK 22.3 114.2|HU 47 19.5|IS 65 -18|IN 21 78|IN 28.6 77.2|IN 13 78|IN 19 73|IN 26 92|IN 24 94|IN 31 75.5|IN 23 88|IN 34 76.5|IN 11 76.5|IN 17.4 78.5|IN 22.3 70.8|IN 26.9 75.8|ID -2 118|ID -6.2 106.8|ID -7.5 112|ID 3.6 98.7|IR 32 53|IQ 33 44|IE 53.4 -8|IL 31.5 35|IT 42.8 12.5|IT 45.5 9.2|JM 18.2 -77.3|JP 36 138|JP 35.7 139.7|JP 34.7 135.5|JP 43 141.3|JO 31 36.5|KZ 48 68|KZ 43.2 76.9|KE 0.2 38|KP 40 127|KR 36.5 127.8|KW 29.3 47.7|KG 41.5 74.6|LA 19.8 102.5|LV 57 25|LB 33.9 35.9|LS -29.6 28.2|LR 6.4 -9.4|LY 27 17|LT 55.3 23.9|LU 49.8 6.1|MO 22.2 113.5|MG -19 46.7|MW -13.2 34.3|MY 4.2 102|MY 3.1 101.7|MV 3.2 73.2|ML 17.6 -3.9|MT 35.9 14.4|MR 20.3 -10.4|MU -20.3 57.6|MX 23.6 -102.5|MX 19.4 -99.1|MX 25.7 -100.3|MD 47.4 28.4|MN 46.9 103.8|ME 42.7 19.4|MA 31.8 -7|MZ -18.7 35.5|MM 21 96|NA -22 17|NP 28.4 84|NL 52.2 5.3|NZ -41 174|NZ -37 175|NI 12.9 -85|NE 17.6 8|NG 9 8|NG 6.5 3.4|MK 41.6 21.7|NO 61 9|NO 69.6 18.9|OM 21.5 56|PK 30 70|PK 25 67|PK 33.7 73|PK 31.5 74.3|PS 31.9 35.2|PA 8.5 -80|PG -6.3 145|PY -23.4 -58.4|PE -9.2 -75|PH 12.9 121.8|PH 14.6 121|PL 52 19.4|PT 39.6 -8|PR 18.2 -66.5|QA 25.3 51.2|RO 45.9 25|RU 61 100|RU 55.75 37.6|RU 59.9 30.3|RU 56 60|RU 55 83|RU 43 132|RW -2 29.9|SA 24 45|SA 21.5 39.2|SN 14.5 -14.5|RS 44 21|SL 8.5 -11.8|SG 1.35 103.8|SK 48.7 19.7|SI 46.1 14.8|SO 5.2 46.2|ZA -29 24|ZA -26.2 28|ZA -33.9 18.4|SS 7 30|ES 40 -3.7|ES 41.4 2.2|LK 7.8 80.7|SD 15.6 30|SR 4 -56|SE 62 15|SE 59.3 18|CH 46.8 8.2|SY 35 38.5|TW 23.7 121|TJ 38.9 71|TZ -6.4 34.9|TH 15 101|TH 13.7 100.5|TL -8.8 125.7|TG 8.6 0.8|TT 10.5 -61.3|TN 34 9|TR 39 35|TR 41 29|TM 39 59.5|UG 1.4 32.3|UA 49 32|AE 24 54|AE 25.2 55.3|GB 54 -2|GB 51.5 -0.1|GB 55.9 -3.2|US 39 -98|US 40.7 -74|US 34 -118|US 41.9 -87.6|US 29.8 -95.4|US 37.8 -122.4|US 47.6 -122.3|US 33.7 -84.4|US 25.8 -80.2|US 61 -150|US 21.3 -157.8|UY -33 -56|UZ 41.4 64.6|VE 7 -66|VN 16 107|VN 10.8 106.7|YE 15.5 47.5|ZM -13.1 27.8|ZW -19 29.9|XK 42.6 20.9".split("|").map(function(t){var a=t.split(" ");return {cc:a[0],p:ll(+a[1],+a[2])};});})();
   function guessCC(lat,lon){
     var P=ll(lat,lon),best=-2,cc="";
@@ -5833,35 +5308,28 @@ function toggleGovProfile(panelId, btn){
       if(start===null)start=ts;
       var ry=base+(reduce?0:(ts-start)*o.spin);
       ctx.clearRect(0,0,W,H);
-      // atmosphere
       var halo=ctx.createRadialGradient(cx,cy,R*.97,cx,cy,R*1.2);
       halo.addColorStop(0,"rgba(46,196,214,"+o.halo+")");halo.addColorStop(1,"rgba(46,196,214,0)");
       ctx.beginPath();ctx.arc(cx,cy,R*1.2,0,7);ctx.fillStyle=halo;ctx.fill();
-      // ocean
       var g=ctx.createRadialGradient(cx-R*.35,cy-R*.4,R*.1,cx,cy,R*1.05);
       g.addColorStop(0,"rgba(20,92,140,"+o.ocean+")");g.addColorStop(1,"rgba(3,16,36,"+o.ocean+")");
       ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fillStyle=g;ctx.fill();
-      // graticule
       var gc="rgba(120,215,235,"+o.grid+")";
       for(var la=-60;la<=60;la+=30)(function(la){line(function(u){return ll(la,u*360-180);},120,ry,gc);})(la);
       for(var lo=-180;lo<180;lo+=30)(function(lo){line(function(u){return ll(u*180-90,lo);},60,ry,gc);})(lo);
-      // land + ocean dots
       for(var i=0;i<pts.length;i++){
         var p=pts[i],q=proj(p,ry); if(q[2]<=0)continue;
         var d=q[2];
         if(p[3]){ctx.fillStyle="rgba(120,230,225,"+(o.landA*(0.35+0.65*d))+")";ctx.fillRect(q[0]-o.dot/2,q[1]-o.dot/2,o.dot,o.dot);}
         else if(o.seaA){ctx.fillStyle="rgba(90,170,210,"+(o.seaA*d)+")";ctx.fillRect(q[0],q[1],1,1);}
       }
-      // rim
       ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.strokeStyle="rgba(46,196,214,.7)";ctx.lineWidth=1.5;ctx.stroke();
-      // marker
       var m=proj(bhilai,ry);
       if(m[2]>0){
         var ph=(ts/1300)%1, s=W/520;
         ctx.beginPath();ctx.arc(m[0],m[1],(4+ph*22)*s,0,7);ctx.strokeStyle="rgba(242,185,59,"+(1-ph)+")";ctx.lineWidth=2*s;ctx.stroke();
         ctx.beginPath();ctx.arc(m[0],m[1],5*s,0,7);ctx.fillStyle="#f2b93b";ctx.fill();ctx.strokeStyle="#fff";ctx.lineWidth=1.5*s;ctx.stroke();
       }
-      // all visitors (shared map)
       for(var vi=0;vi<ALL.length;vi++){
         var av=proj(ALL[vi].p,ry); if(av[2]<=0)continue;
         var rr=(2.2+Math.min(5,Math.log(ALL[vi].n+1)*1.2))*(W/520);
@@ -5870,7 +5338,6 @@ function toggleGovProfile(panelId, btn){
         ctx.beginPath();ctx.arc(av[0],av[1],rr*3,0,7);ctx.fillStyle=gg;ctx.fill();
         ctx.beginPath();ctx.arc(av[0],av[1],rr,0,7);ctx.fillStyle="#7ff0ff";ctx.fill();
       }
-      // one flag per visitor country
       var fs=W/520;
       for(var fi=0;fi<FLAGS.length;fi++){
         var F=FLAGS[fi]; if(VIS&&VIS.cc===F.cc)continue;
@@ -5881,12 +5348,11 @@ function toggleGovProfile(panelId, btn){
         ctx.beginPath();ctx.moveTo(fp[0],fp[1]);ctx.lineTo(fp[0],fy2+fh2);ctx.stroke();
         ctx.fillStyle="#fff";ctx.fillRect(fx2-1.5*fs,fy2-1.5*fs,fw2+3*fs,fh2+3*fs);
         if(fim&&fim.complete&&fim.naturalWidth){ctx.drawImage(fim,fx2,fy2,fw2,fh2);}
-        else{ctx.fillStyle="#0a2a52";ctx.fillRect(fx2,fy2,fw2,fh2);ctx.fillStyle="#bff0f6";
+        else{ctx.fillStyle="#1259aa";ctx.fillRect(fx2,fy2,fw2,fh2);ctx.fillStyle="#bff0f6";
           ctx.font="600 "+(9*fs)+"px 'IBM Plex Mono',monospace";ctx.textAlign="center";ctx.textBaseline="middle";
           ctx.fillText(F.cc,fx2+fw2/2,fy2+fh2/2);ctx.textAlign="start";}
         ctx.globalAlpha=1;
       }
-      // visitor location + arc to SRIC
       if(VIS){
         var s2=W/520, steps=60, A=VIS.p, B=bhilai;
         var dot=A[0]*B[0]+A[1]*B[1]+A[2]*B[2]; dot=Math.max(-1,Math.min(1,dot));
@@ -5907,12 +5373,11 @@ function toggleGovProfile(panelId, btn){
           ctx.beginPath();ctx.arc(v[0],v[1],5*s2,0,7);ctx.fillStyle="#2ec4d6";ctx.fill();ctx.strokeStyle="#fff";ctx.lineWidth=1.5*s2;ctx.stroke();
           var fw=34*s2, fh=23*s2, fx=v[0]+10*s2, fy=v[1]-fh-12*s2;
           if(fx+fw+6*s2>W)fx=v[0]-fw-16*s2;
-          // pole
           ctx.strokeStyle="rgba(255,255,255,.85)";ctx.lineWidth=1.5*s2;
           ctx.beginPath();ctx.moveTo(v[0],v[1]);ctx.lineTo(fx<v[0]?fx+fw:fx,fy+fh);ctx.stroke();
           ctx.fillStyle="#fff";ctx.fillRect(fx-2*s2,fy-2*s2,fw+4*s2,fh+4*s2);
           if(VIS.flag){ctx.drawImage(VIS.flag,fx,fy,fw,fh);}
-          else{ctx.fillStyle="#0a2a52";ctx.fillRect(fx,fy,fw,fh);ctx.fillStyle="#bff0f6";
+          else{ctx.fillStyle="#1259aa";ctx.fillRect(fx,fy,fw,fh);ctx.fillStyle="#bff0f6";
             ctx.font="600 "+(12*s2)+"px 'IBM Plex Mono',monospace";ctx.textBaseline="middle";ctx.textAlign="center";
             ctx.fillText(VIS.cc||"•",fx+fw/2,fy+fh/2);ctx.textAlign="start";}
         }
