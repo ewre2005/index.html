@@ -2158,7 +2158,67 @@ footer .footer-bottom{padding-right:60px !important;}
 .gov-roster-grid .gov-roster-panel:after{opacity:.55}
 </style>
 
-</head>
+<style id="sric-roster-light-uniform">
+/* Same light colour as the rest of the Governance section; globe/atom graphic and grid kept */
+.gov-roster-grid .gov-roster-panel{
+  border:1px solid #d8e2ee !important;
+  background:
+    linear-gradient(90deg,transparent,rgba(46,196,214,.8),rgba(232,185,74,.9),transparent) top/70% 3px no-repeat,
+    #f8fbff !important;
+  background-position:center top,0 0 !important;
+  box-shadow:0 1px 2px rgba(10,42,82,.06),0 8px 22px rgba(10,42,82,.08) !important;
+}
+.gov-roster-grid .gov-roster-panel:before{opacity:.55}
+.gov-roster-grid .gov-roster-panel:after{opacity:.45}
+.gov-roster-grid .gov-roster-panel h4{color:#1259aa !important;text-shadow:none}
+.gov-roster-grid .gov-member-item{
+  background:#fff !important;
+  border:1px solid #e3eaf3 !important;
+  box-shadow:0 1px 3px rgba(10,42,82,.08);
+}
+.gov-roster-grid .gov-member-item:hover{
+  border-color:#b9cde3 !important;
+  box-shadow:0 6px 16px rgba(10,42,82,.12);
+}
+</style>
+
+<style id="sric-experts-hero-light">
+/* Experts banner: same light colour as the governance panels; graphic, grid and animations kept */
+#sponsored .expert-hero{
+  color:#1d2733;
+  border:1px solid #d8e2ee;
+  background:
+    linear-gradient(90deg,transparent,rgba(46,196,214,.8),rgba(232,185,74,.9),transparent) top/70% 3px no-repeat,
+    #f8fbff;
+  background-position:center top,0 0;
+  box-shadow:0 1px 2px rgba(10,42,82,.06),0 8px 22px rgba(10,42,82,.08);
+}
+#sponsored .expert-hero:before{opacity:.55}
+#sponsored .expert-hero:after{opacity:.45}
+#sponsored .expert-hero .small-title{
+  background:#eef5fc;border:1px solid #cfe0f1;color:#1259aa;
+}
+#sponsored .expert-hero .small-title:before{color:#c8962b}
+#sponsored .expert-hero h2{color:#1259aa;text-shadow:none}
+#sponsored .expert-hero .section-title p{color:#5d6876}
+#sponsored .expert-hero .expert-toggle-btn{
+  background:linear-gradient(135deg,#1b6fc0,#1259aa);color:#fff;
+  border:1px solid #1259aa;
+  box-shadow:0 2px 6px rgba(10,42,82,.25);
+}
+#sponsored .expert-hero .expert-toggle-btn:hover{
+  background:linear-gradient(135deg,#1259aa,#0a3b7c);border-color:#0a3b7c;
+  box-shadow:0 6px 16px rgba(10,42,82,.3);
+}
+#sponsored .expert-hero .expert-toggle-icon{color:#ffd15c}
+#sponsored .expert-hero .expert-section-toggle:after{color:#5d6876}
+@keyframes expPulse{
+  0%,100%{box-shadow:0 0 0 3px rgba(27,111,192,.12),0 2px 6px rgba(10,42,82,.25)}
+  50%{box-shadow:0 0 0 8px rgba(27,111,192,.08),0 4px 14px rgba(10,42,82,.3)}
+}
+</style>
+
+<script src="./SRIC_11122026_files/jspdf.umd.min.js.download"></script><script src="./SRIC_11122026_files/jspdf.plugin.autotable.min.js.download"></script></head>
 
 <body>
 
@@ -2183,7 +2243,7 @@ footer .footer-bottom{padding-right:60px !important;}
 
     <div class="header-inner">
 
-        <img class="logo" src="./SRIC_11122026_files/OIP.T-s3YP-nfV1uBmdPrayQiAHaHm" onerror="this.style.display='none'">
+        <img class="logo" src="./SRIC_11122026_files/OIP.T-s3YP-nfV1uBmdPrayQiAHaHm" onerror="this.style.display='none'" style="display: none;">
 
         <div class="brand">
 
@@ -2403,7 +2463,7 @@ SRIC activities are intended to strengthen the University's contribution towards
             <span class="gov-tier-badge">Apex Oversight</span>
             <div class="gov-card-top">
                 <div class="gov-photo" aria-hidden="true">
-                    <img src="https://ewre2005.github.io/index.html/" alt="Executive &amp; Academic Authorities profile photo" onerror="this.style.display='none'" style="display: none;">
+                    <img src="./SRIC_11122026_files/SRIC_11122026.html" alt="Executive &amp; Academic Authorities profile photo" onerror="this.style.display='none'" style="display: none;">
                     <span>VC</span>
                 </div>
                 <div class="gov-card-headings">
@@ -2432,7 +2492,7 @@ SRIC activities are intended to strengthen the University's contribution towards
             <span class="gov-tier-badge">Administrative &amp; Financial Control</span>
             <div class="gov-card-top">
                 <div class="gov-photo" aria-hidden="true">
-                    <img src="https://ewre2005.github.io/index.html/" alt="Registrar &amp; Finance Wing profile photo" onerror="this.style.display='none'" style="display: none;">
+                    <img src="./SRIC_11122026_files/SRIC_11122026.html" alt="Registrar &amp; Finance Wing profile photo" onerror="this.style.display='none'" style="display: none;">
                     <span>R</span>
                 </div>
                 <div class="gov-card-headings">
@@ -2461,7 +2521,7 @@ SRIC activities are intended to strengthen the University's contribution towards
             <span class="gov-tier-badge">Execution &amp; Technical Delivery</span>
             <div class="gov-card-top">
                 <div class="gov-photo" aria-hidden="true">
-                    <img src="https://ewre2005.github.io/index.html/" alt="SRIC Cell, Principal Investigators &amp; Experts profile photo" onerror="this.style.display='none'" style="display: none;">
+                    <img src="./SRIC_11122026_files/SRIC_11122026.html" alt="SRIC Cell, Principal Investigators &amp; Experts profile photo" onerror="this.style.display='none'" style="display: none;">
                     <span>SRIC</span>
                 </div>
                 <div class="gov-card-headings">
@@ -2505,7 +2565,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                     <div class="gov-member-left">
                         <div class="gov-member-photo" aria-hidden="true">
                             <img src="https://i1.rgstatic.net/ii/profile.image/906187310632966-1593063299197_Q512/Rajesh-Lalwani-2.jpg" alt="Registrar, CSVTU photo" onerror="this.style.display='none'">
-                            <span>RG</span>
+                            <span>R</span>
                         </div>
                         <div class="gov-member-name"> Dr. Rajesh Lalwani, Registrar, CSVTU</div>
                     </div>
@@ -2514,7 +2574,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <li class="gov-member-item">
                     <div class="gov-member-left">
                         <div class="gov-member-photo" aria-hidden="true">
-                            <img src="https://ewre2005.github.io/index.html/" alt="Shri. A. K Sahu, CE, PHED, Jagdalpur, CG photo" onerror="this.style.display='none'" style="display: none;">
+                            <img src="./SRIC_11122026_files/SRIC_11122026.html" alt="Shri. A. K Sahu, CE, PHED, Jagdalpur, CG photo" onerror="this.style.display='none'" style="display: none;">
                             <span>AKS</span>
                         </div>
                         <div class="gov-member-name"> Shri. A. K Sahu, CE, PHED, Jagdalpur, CG</div>
@@ -2524,7 +2584,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <li class="gov-member-item">
                     <div class="gov-member-left">
                         <div class="gov-member-photo" aria-hidden="true">
-                            <img src="https://ewre2005.github.io/index.html/" alt="Shri. B. K Dey, Retd. CGM, BSP photo" onerror="this.style.display='none'" style="display: none;">
+                            <img src="./SRIC_11122026_files/SRIC_11122026.html" alt="Shri. B. K Dey, Retd. CGM, BSP photo" onerror="this.style.display='none'" style="display: none;">
                             <span>BKD</span>
                         </div>
                         <div class="gov-member-name">Shri. B. K Dey, Retd. CGM, BSP</div>
@@ -2540,12 +2600,12 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <li class="gov-member-item">
                     <div class="gov-member-left">
                         <div class="gov-member-photo" aria-hidden="true">
-                            <img src="https://media.licdn.com/dms/image/v2/D4D03AQFzdarWsw36ew/profile-displayphoto-crop_800_800/B4DaElZICiIYAI-/0/1791628709922?e=1798070400&v=beta&t=Aa_ooh_OH0KJWUonRa55KAytYTd8M6jK5nyR7hM3mc0" onerror="this.style.display='none'">
+                            <img src="./SRIC_11122026_files/1791628709922" onerror="this.style.display='none'">
                             <span>MKS</span>
                         </div>
                         <div class="gov-member-name"> Dr.-ing. Manish Kumar Sinha</div>
                     </div>
-<a href="https://sites.google.com/view/dr-manish-kumar-sinha/bio?authuser=0" target="_blank" class="download-btn">
+<a href="https://media.licdn.com/dms/image/v2/D4D03AQFzdarWsw36ew/profile-displayphoto-crop_800_800/B4DaElZICiIYAI-/0/1791628709922?e=1798070400&v=beta&t=Aa_ooh_OH0KJWUonRa55KAytYTd8M6jK5nyR7hM3mc0" target="_blank" class="download-btn">
                     SRIC Prof. In-Charge  </a>
                 </li>
                 <li class="gov-member-item">
@@ -3100,7 +3160,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 </div>
 
                 <div class="expert-tags">
-                    <span class="expert-tag">Hydrogeology</span><span class="expert-tag">Engineering Geology</span><span class="expert-tag">Geophysics</span><span class="expert-tag">Geospatial Technology</span><span class="expert-tag">Geomatics/UAV/DGPS</span><span class="expert-tag">Marine and Atmospheric Sciences</span>
+                    <span class="expert-tag">Hydrogeology</span><span class="expert-tag">Engineering Geology</span><span class="expert-tag">Engineering Geology</span><span class="expert-tag">Geophysics</span><span class="expert-tag">Geospatial Technology</span><span class="expert-tag">Geomatics/UAV/DGPS</span><span class="expert-tag">Marine and Atmospheric Sciences</span>
                 </div>
 
                 <div class="expert-project-mini">
@@ -3135,7 +3195,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
         <div class="expert-modal-head">
             <div class="expert-modal-photo">
-                <img id="expertModalPhoto" src="https://ewre2005.github.io/index.html/" alt="">
+                <img id="expertModalPhoto" src="./SRIC_11122026_files/SRIC_11122026.html" alt="">
             </div>
             <div>
                 <h2 id="expertModalName"></h2>
@@ -3462,7 +3522,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                             All Years
                         </option>
 
-                    <option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option></select>
+                    <option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option><option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option></select>
 
                 </div>
 
@@ -3473,7 +3533,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                 <button type="button" class="dl-btn dl-pdf" onclick="downloadProjects('pdf')">⬇ PDF (shown projects)</button>
             </div>
 
-            <div class="project-count" id="projectCount">Showing 46 of 46 projects</div>
+            <div class="project-count" id="projectCount">Showing 31 of 46 projects</div>
 
             <div class="table-responsive">
 
@@ -3782,141 +3842,6 @@ SRIC activities are intended to strengthen the University's contribution towards
             </tr>
         
             <tr>
-                <td><span class="sno">31</span></td>
-                <td class="proj-name">Proof Checking of Structural design &amp; Drawing for construction of Modern Registry Office for Sub-Registrar at Chhuikhadan Dist. K.C.G.</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">KALPATARU, Architects, Engineers &amp; Contractors, Rajnandgaon (C.G.)</td>
-                <td class="amount"><span class="fee-chip">₹0.15 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">32</span></td>
-                <td class="proj-name">Proof Checking of Structural Design &amp; Drawing of DIC Balod and DIC Mahasamund Building</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">M/s GT Design Studio, Raipur</td>
-                <td class="amount"><span class="fee-chip">₹0.48 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">33</span></td>
-                <td class="proj-name">Proof Checking of Structural Design and Drawings of MIG House (1 No.), LIG Houses (29 Nos.), EWS House (1 No.), Shops (8 Nos.) &amp; Gate (1 No.)</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">KALPATARU, Architects, Engineers &amp; Contractors, Rajnandgaon (C.G.)</td>
-                <td class="amount"><span class="fee-chip">₹1.07 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">34</span></td>
-                <td class="proj-name">Proof Checking of Structural Design &amp; Drawings for New Community Health Centre Building, Bhanupratappur, District-Kanker</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">Executive Engineer, Chhattisgarh Housing Board, Division- Kondagaon (C.G.)</td>
-                <td class="amount"><span class="fee-chip">₹0.87 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">35</span></td>
-                <td class="proj-name">Proof Checking of Structural design &amp; Drawing for construction of Modern Registry Office for Sub-Registrar at kanker (C.G.)</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">S. D. Construction Bhilai (C.G.)</td>
-                <td class="amount"><span class="fee-chip">₹0.15 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">36</span></td>
-                <td class="proj-name">Proof Checking of Architectural &amp; Structural Drawing of Warehouse 1800 MT, 2500 MT and 3600 MT</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">Executive Engineer, CG State Warehousing Corporation, District-Raipur (C. G.)</td>
-                <td class="amount"><span class="fee-chip">₹3.65 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">37</span></td>
-                <td class="proj-name">Proof Checking of Structural Design and Drawings of DIC Kondagaon and CFC Rajnandgaon Building.</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">M/s GT Design Studio, Raipur</td>
-                <td class="amount"><span class="fee-chip">₹0.83 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">38</span></td>
-                <td class="proj-name">Proof Checking of Structural Design &amp; Drawing for Cooling Tower Foundation at S. V. Airport, Raipur</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">Snowmex Engineers Ltd., Parliament Street, New Delhi</td>
-                <td class="amount"><span class="fee-chip">₹0.24 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">39</span></td>
-                <td class="proj-name">Proof Checking of Architectural &amp; Structural Drawing of Warehouse 1800 MT, 2500 MT and 3600 MT (SBC 180-200 kN/m2)</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">Executive Engineer, CG State Warehousing Corporation, District-Raipur (C. G.)</td>
-                <td class="amount"><span class="fee-chip">₹3.65 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">40</span></td>
-                <td class="proj-name">Proof Checking of the Structural Design &amp; Drawings for the proposed Samudayik Bhawan, Nagar Panchayat, Gunderdehi</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">Nagar Panchayat, Gunderdehi</td>
-                <td class="amount"><span class="fee-chip">₹0.89 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">41</span></td>
-                <td class="proj-name">Proof Checking of Structural Design &amp; Drawings for the Proposed Construction of the Modern Registry Building at Pandariya, District K.C.G.</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)</td>
-                <td class="amount"><span class="fee-chip">₹0.15 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">42</span></td>
-                <td class="proj-name">Structural Drawing of Proposed Construction of Shop and EWS building at Khamriya-Khurd, Dist. K.C.G.</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)</td>
-                <td class="amount"><span class="fee-chip">₹0.24 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">43</span></td>
-                <td class="proj-name">Proof Checking of Structural Design &amp; Drawings for the Proposed Construction of the Modern Registry Building at Dongargarh, District- Rajnandgaon</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)</td>
-                <td class="amount"><span class="fee-chip">₹0.15 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">44</span></td>
-                <td class="proj-name">Proof Checking of the Structural Design &amp; Drawings for the Multilevel Parking Building at Indira Market, Durg (C.G.)</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">Executive Engineer, Nagar Palik Nigam, Durg</td>
-                <td class="amount"><span class="fee-chip">₹3.69 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">45</span></td>
-                <td class="proj-name">Proof Checking of Civil/Structural Drawing of proposed construction of Commercial Cum residential Complex at Talpuri Block-B, Bhilai, Dist-Durg (C.G.)</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">STRE</td>
-                <td class="proj-agency">Executive Engineer, Chhattisgarh Housing and Infrastructure Development Board, Division Durg (C.G.)</td>
-                <td class="amount"><span class="fee-chip">₹2.49 Lakh</span></td>
-            </tr>
-        
-            <tr>
                 <td><span class="sno">46</span></td>
                 <td class="proj-name">Advanced Surveying &amp; Slope Stability Analysis of Lotlota Ash Dyke, Hasdeo Thermal Power Station, CSPGCL, Korba, Chhattisgarh, India</td>
                 <td><span class="fy-pill">2026</span></td>
@@ -3929,7 +3854,7 @@ SRIC activities are intended to strengthen the University's contribution towards
                     <tfoot>
                         <tr>
                             <td colspan="5" class="detail-total-label">Total of listed projects</td>
-                            <td class="detail-total-value" id="projectTotalFee">₹426.55 Lakh</td>
+                            <td class="detail-total-value" id="projectTotalFee">₹407.86 Lakh</td>
                         </tr>
                     </tfoot>
 
@@ -4278,7 +4203,7 @@ Chhattisgarh, India PIN-491107.
 
         <div class="footer-visitors">
             <span class="fv-label">Visitors to this portal</span>
-            <div class="odometer" id="visitorOdometer" aria-live="polite" aria-label="Total visitors: 156"><span class="digit">1</span><span class="digit">5</span><span class="digit">6</span></div>
+            <div class="odometer" id="visitorOdometer" aria-live="polite" aria-label="Visitor count unavailable"><span class="fv-label" style="font-size: 13px; opacity: 0.85;">Counter unavailable</span></div>
         </div>
 
         <div class="footer-bottom">
@@ -4291,7 +4216,7 @@ Chhattisgarh, India PIN-491107.
 
 </footer>
 
-<button id="topButton" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top" style="display: none;">
+<button id="topButton" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top" style="display: block;">
     ↑
 </button>
 
@@ -6318,5 +6243,6 @@ function toggleGovProfile(panelId, btn){
   }, { passive: true });
 })();
 </script>
+
 
 </body></html>
