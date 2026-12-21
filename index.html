@@ -2218,7 +2218,15 @@ footer .footer-bottom{padding-right:60px !important;}
 }
 </style>
 
-<script src="./SRIC_11122026_files/jspdf.umd.min.js.download"></script><script src="./SRIC_11122026_files/jspdf.plugin.autotable.min.js.download"></script></head>
+<script src="./SRIC_11122026_files/jspdf.umd.min.js.download"></script><script src="./SRIC_11122026_files/jspdf.plugin.autotable.min.js.download"></script>
+<style id="sric-csv-sync-style">
+.csv-status{font-size:12.5px;color:#5d6876;margin:6px 0 0;}
+.dl-btn.csv-refresh{border-color:#0f766e;color:#0f766e;}
+.dl-btn.csv-refresh:hover{background:#0f766e;color:#fff;}
+.dl-btn:disabled{opacity:.6;cursor:wait;}
+</style>
+
+</head>
 
 <body>
 
@@ -2811,23 +2819,23 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             <div class="expert-summary">
                 <div class="expert-stat">
-                    <strong id="expertTotal">9</strong>
+                    <strong id="expertTotal">—</strong>
                     <span>Total Experts</span>
                 </div>
                 <div class="expert-stat">
-                    <strong id="expertExpertise">40</strong>
+                    <strong id="expertExpertise">—</strong>
                     <span>Expertise</span>
                 </div>
                 <div class="expert-stat">
-                    <strong id="expertIndustry">5</strong>
+                    <strong id="expertIndustry">—</strong>
                     <span>Departments</span>
                 </div>
                 <div class="expert-stat">
-                    <strong id="expertProjects">46</strong>
+                    <strong id="expertProjects">—</strong>
                     <span>Total Projects</span>
                 </div>
                 <div class="expert-stat">
-                    <strong id="expertRevenue">₹427 Lakh</strong>
+                    <strong id="expertRevenue">—</strong>
                     <span>Revenue Created</span>
                 </div>
             </div>
@@ -2839,349 +2847,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
             <input class="expert-search" id="expertSearchBox" type="search" placeholder="Search by name, department, expertise or designation..." aria-label="Search Subject Matter Experts">
 
-            <div class="expert-grid" id="expertGrid"><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/1791628709922" alt="Dr.-Ing. Manish Kumar Sinha" onerror="this.style.display='none'">
-                </div>
-                <div>
-                    <h3>Dr.-Ing. Manish Kumar Sinha</h3>
-                    <div class="expert-designation">Assistant Professor</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Environmental &amp; Water Resources Engineering
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Urban Hydrology</span><span class="expert-tag">Water Management</span><span class="expert-tag">Hydrological Modelling</span><span class="expert-tag">Surface &amp; Groundwater Hydrology</span><span class="expert-tag">Extreme Weather</span><span class="expert-tag">Remote Sensing &amp; GIS</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>2</strong><span>Sponsored Research</span></div>
-                    <div><strong>5</strong><span>Industry Research</span></div>
-                    <div><strong>16</strong><span>Consultancy</span></div>
-                    <div><strong>23</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 47</span>
-                    <span>Conferences: 0</span>
-                    <span>Book Chapters: 0</span>
-                    <span>Blogs: 0</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(1)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/sandhya.jpg" alt="Ms. Sandhya Ganwer" onerror="this.style.display='none'">
-                </div>
-                <div>
-                    <h3>Ms. Sandhya Ganwer</h3>
-                    <div class="expert-designation">Assistant Professor</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Environmental &amp; Water Resources Engineering
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Hydroinformatics</span><span class="expert-tag">Groundwater &amp; Surface Water</span><span class="expert-tag">Remote Sensing &amp; GIS</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>0</strong><span>Sponsored Research</span></div>
-                    <div><strong>1</strong><span>Industry Research</span></div>
-                    <div><strong>1</strong><span>Consultancy</span></div>
-                    <div><strong>2</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 1</span>
-                    <span>Conferences: 0</span>
-                    <span>Book Chapters: 0</span>
-                    <span>Blogs: 0</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(2)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/brajesh.jpeg" alt="Dr. R G Brajesh" onerror="this.style.display='none'">
-                </div>
-                <div>
-                    <h3>Dr. R G Brajesh</h3>
-                    <div class="expert-designation">Assistant Professor</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Biotechnology
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Computational Biology</span><span class="expert-tag">Evolutionary Biology</span><span class="expert-tag">Bioinformatics</span><span class="expert-tag">System Biology</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>4</strong><span>Sponsored Research</span></div>
-                    <div><strong>0</strong><span>Industry Research</span></div>
-                    <div><strong>0</strong><span>Consultancy</span></div>
-                    <div><strong>4</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 14</span>
-                    <span>Conferences: 9</span>
-                    <span>Book Chapters: 0</span>
-                    <span>Blogs: 0</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(3)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/citations(1)" alt="Dr. Nachiket Tapas" onerror="this.style.display='none'">
-                </div>
-                <div>
-                    <h3>Dr. Nachiket Tapas</h3>
-                    <div class="expert-designation">Assistant Professor</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Computer Science and Engineering
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Blockchain</span><span class="expert-tag">Internet of Things</span><span class="expert-tag">Cybersecurity</span><span class="expert-tag">Distributed Computing</span><span class="expert-tag">Artificial Intelligence</span><span class="expert-tag">Machine Learning</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>0</strong><span>Sponsored Research</span></div>
-                    <div><strong>0</strong><span>Industry Research</span></div>
-                    <div><strong>5</strong><span>Consultancy</span></div>
-                    <div><strong>5</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 7</span>
-                    <span>Conferences: 8</span>
-                    <span>Book Chapters: 0</span>
-                    <span>Blogs: 3</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(4)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/citations(2)" alt="Mr. Vivek Kumar Mishra" onerror="this.style.display='none'">
-                </div>
-                <div>
-                    <h3>Mr. Vivek Kumar Mishra</h3>
-                    <div class="expert-designation">Assistant Professor</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Structural Engineering
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Earthquake Engineering</span><span class="expert-tag">Concrete Technology</span><span class="expert-tag">Composite Materials</span><span class="expert-tag">Structural Engineering</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>0</strong><span>Sponsored Research</span></div>
-                    <div><strong>0</strong><span>Industry Research</span></div>
-                    <div><strong>10</strong><span>Consultancy</span></div>
-                    <div><strong>10</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 5</span>
-                    <span>Conferences: 1</span>
-                    <span>Book Chapters: 1</span>
-                    <span>Blogs: 0</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(5)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/Shubham.jpg" alt="Mr. Shubham" onerror="this.style.display='none'">
-                </div>
-                <div>
-                    <h3>Mr. Shubham</h3>
-                    <div class="expert-designation">Assistant Professor</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Environmental &amp; Water Resources Engineering
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Water Resources</span><span class="expert-tag">Climate Change</span><span class="expert-tag">Extreme Weather</span><span class="expert-tag">Remote Sensing &amp; GIS</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>2</strong><span>Sponsored Research</span></div>
-                    <div><strong>4</strong><span>Industry Research</span></div>
-                    <div><strong>16</strong><span>Consultancy</span></div>
-                    <div><strong>22</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 0</span>
-                    <span>Conferences: 2</span>
-                    <span>Book Chapters: 2</span>
-                    <span>Blogs: 0</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(8)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/1651906051906" alt="Dr. Tushar Khankhoje" onerror="this.style.display='none'" style="display: none;">
-                </div>
-                <div>
-                    <h3>Dr. Tushar Khankhoje</h3>
-                    <div class="expert-designation">Assistant Professor</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Environmental &amp; Water Resources Engineering
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Sediment/River Flow Modeling</span><span class="expert-tag">Engineering Hydrology</span><span class="expert-tag">Artificial Neural Networks</span><span class="expert-tag">Fluid Mechanics/Hydraulics</span><span class="expert-tag">Data-driven modeling</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>0</strong><span>Sponsored Research</span></div>
-                    <div><strong>0</strong><span>Industry Research</span></div>
-                    <div><strong>2</strong><span>Consultancy</span></div>
-                    <div><strong>2</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 4</span>
-                    <span>Conferences: 0</span>
-                    <span>Book Chapters: 2</span>
-                    <span>Blogs: 0</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(9)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/citations(3)" alt="Mrs. Ankita Srivastava" onerror="this.style.display='none'">
-                </div>
-                <div>
-                    <h3>Mrs. Ankita Srivastava</h3>
-                    <div class="expert-designation">Assistant Professor</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Civil Engineering
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Environmental Engineering</span><span class="expert-tag">Solid Waste Management</span><span class="expert-tag">Air Pollution and Control</span><span class="expert-tag">Industrial Wastewater</span><span class="expert-tag">Life Cycle Analysis</span><span class="expert-tag">Environmental Management System</span><span class="expert-tag">Circular Economy</span><span class="expert-tag">Sustainable Development</span><span class="expert-tag">Environmental Social Governance (ESG)</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>0</strong><span>Sponsored Research</span></div>
-                    <div><strong>0</strong><span>Industry Research</span></div>
-                    <div><strong>0</strong><span>Consultancy</span></div>
-                    <div><strong>0</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 1</span>
-                    <span>Conferences: 2</span>
-                    <span>Book Chapters: 0</span>
-                    <span>Blogs: 0</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(10)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article><article class="expert-card">
-            <div class="expert-card-top">
-                <div class="expert-photo">
-                    <img src="./SRIC_11122026_files/citations" alt="Mr. Amit Prakash Multaniya" onerror="this.style.display='none'">
-                </div>
-                <div>
-                    <h3>Mr. Amit Prakash Multaniya</h3>
-                    <div class="expert-designation">Scientific Officer</div>
-                </div>
-            </div>
-
-            <div class="expert-card-body">
-                <div class="expert-department">
-                    <strong>Department:</strong> Environmental &amp; Water Resources Engineering
-                </div>
-
-                <div class="expert-tags">
-                    <span class="expert-tag">Hydrogeology</span><span class="expert-tag">Engineering Geology</span><span class="expert-tag">Engineering Geology</span><span class="expert-tag">Geophysics</span><span class="expert-tag">Geospatial Technology</span><span class="expert-tag">Geomatics/UAV/DGPS</span><span class="expert-tag">Marine and Atmospheric Sciences</span>
-                </div>
-
-                <div class="expert-project-mini">
-                    <div><strong>6</strong><span>Sponsored Research</span></div>
-                    <div><strong>10</strong><span>Industry Research</span></div>
-                    <div><strong>94</strong><span>Consultancy</span></div>
-                    <div><strong>110</strong><span>Total Projects</span></div>
-                </div>
-
-                <div class="expert-publication-mini">
-                    <span>Journals: 7</span>
-                    <span>Conferences: 4</span>
-                    <span>Book Chapters: 2</span>
-                    <span>Blogs: 0</span>
-                </div>
-
-                <button class="expert-view-btn" onclick="openExpertModal(99)">
-                    View Complete Profile →
-                </button>
-            </div>
-        </article></div>
+            <div class="expert-grid" id="expertGrid"><div class="expert-no-results">Loading experts…</div></div>
 
         </div>
 
@@ -3267,7 +2933,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
     <div class="stat-icon">📁</div>
 
-    <div class="stat-number" id="totalProjects">46</div>
+    <div class="stat-number" id="totalProjects">—</div>
 
     <div class="stat-label">
         Projects Listed
@@ -3283,7 +2949,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                 <div class="stat-icon">📈</div>
 
-                <div class="stat-number" id="totalRevenue">₹427 Lakh</div>
+                <div class="stat-number" id="totalRevenue">—</div>
 
                 <div class="stat-label">
                     Gross Revenue Generated
@@ -3295,20 +2961,20 @@ SRIC activities are intended to strengthen the University's contribution towards
 
     <div class="stat-icon">📅</div>
 
-    <div class="stat-number" id="totalYears">7</div>
+    <div class="stat-number" id="totalYears">—</div>
 
     <div class="stat-label">
         Financial Years
     </div>
 
-    <div class="stat-note" id="yearRange">2020 to 2026</div>
+    <div class="stat-note" id="yearRange">—</div>
 
 </div>
             <div class="stat-card">
 
                 <div class="stat-icon">🧩</div>
 
-                <div class="stat-number" id="totalAgencies">21</div>
+                <div class="stat-number" id="totalAgencies">—</div>
 
                 <div class="stat-label">
                     Sponsoring Agencies
@@ -3380,118 +3046,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                     </thead>
 
-                    <tbody id="summaryBody">
-            <tr>
-                <td><span class="sno">1</span></td>
-                <td>
-                    <span class="fy-pill">2020</span>
-                </td>
-                <td><span class="count-badge">4</span></td>
-                <td class="fee-cell">
-                    <div class="fee-top">
-                        <span class="fee-value">₹53 Lakh</span>
-                        <span class="fee-share">12.3%</span>
-                    </div>
-                    <div class="fee-bar"><span style="--w:24%"></span></div>
-                </td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">2</span></td>
-                <td>
-                    <span class="fy-pill">2021</span>
-                </td>
-                <td><span class="count-badge">3</span></td>
-                <td class="fee-cell">
-                    <div class="fee-top">
-                        <span class="fee-value">₹21 Lakh</span>
-                        <span class="fee-share">4.9%</span>
-                    </div>
-                    <div class="fee-bar"><span style="--w:9%"></span></div>
-                </td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">3</span></td>
-                <td>
-                    <span class="fy-pill">2022</span>
-                </td>
-                <td><span class="count-badge">12</span></td>
-                <td class="fee-cell">
-                    <div class="fee-top">
-                        <span class="fee-value">₹218 Lakh</span>
-                        <span class="fee-share">51.1%</span>
-                    </div>
-                    <div class="fee-bar"><span style="--w:100%"></span></div>
-                </td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">4</span></td>
-                <td>
-                    <span class="fy-pill">2023</span>
-                </td>
-                <td><span class="count-badge">5</span></td>
-                <td class="fee-cell">
-                    <div class="fee-top">
-                        <span class="fee-value">₹87 Lakh</span>
-                        <span class="fee-share">20.3%</span>
-                    </div>
-                    <div class="fee-bar"><span style="--w:40%"></span></div>
-                </td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">5</span></td>
-                <td>
-                    <span class="fy-pill">2024</span>
-                </td>
-                <td><span class="count-badge">1</span></td>
-                <td class="fee-cell">
-                    <div class="fee-top">
-                        <span class="fee-value">₹1 Lakh</span>
-                        <span class="fee-share">0.2%</span>
-                    </div>
-                    <div class="fee-bar"><span style="--w:0%"></span></div>
-                </td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">6</span></td>
-                <td>
-                    <span class="fy-pill">2025</span>
-                </td>
-                <td><span class="count-badge">3</span></td>
-                <td class="fee-cell">
-                    <div class="fee-top">
-                        <span class="fee-value">₹14 Lakh</span>
-                        <span class="fee-share">3.3%</span>
-                    </div>
-                    <div class="fee-bar"><span style="--w:6%"></span></div>
-                </td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">7</span></td>
-                <td>
-                    <span class="fy-pill">2026</span>
-                </td>
-                <td><span class="count-badge">18</span></td>
-                <td class="fee-cell">
-                    <div class="fee-top">
-                        <span class="fee-value">₹34 Lakh</span>
-                        <span class="fee-share">7.9%</span>
-                    </div>
-                    <div class="fee-bar"><span style="--w:15%"></span></div>
-                </td>
-            </tr>
-        
-        <tr class="summary-total">
-            <td colspan="2">Total (7 Years)</td>
-            <td><span class="count-badge">46</span></td>
-            <td class="fee-cell"><span class="fee-value">₹427 Lakh</span></td>
-        </tr>
-    </tbody>
+                    <tbody id="summaryBody"></tbody>
 
                 </table>
 
@@ -3516,24 +3071,20 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                     <input type="search" class="search-box" id="search" placeholder="Search project / agency / year..." oninput="renderProjects()">
 
-                    <select class="year-select" id="yearFilter" onchange="renderProjects()">
-
-                        <option value="">
-                            All Years
-                        </option>
-
-                    <option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option><option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option></select>
+                    <select class="year-select" id="yearFilter" onchange="renderProjects()"><option value="">All Years</option></select>
 
                 </div>
 
             </div>
 
             <div class="dl-bar">
+                <button type="button" class="dl-btn csv-refresh" id="csvRefreshBtn" onclick="loadProjectsFromCSV(true)">↻ Refresh CSV</button>
                 <button type="button" class="dl-btn" onclick="downloadProjects('csv')">⬇ CSV (shown projects)</button>
                 <button type="button" class="dl-btn dl-pdf" onclick="downloadProjects('pdf')">⬇ PDF (shown projects)</button>
             </div>
+            <div class="csv-status" id="csvStatus">Loading projects from CSV…</div>
 
-            <div class="project-count" id="projectCount">Showing 31 of 46 projects</div>
+            <div class="project-count" id="projectCount">Loading projects…</div>
 
             <div class="table-responsive">
 
@@ -3551,8 +3102,10 @@ SRIC activities are intended to strengthen the University's contribution towards
                                 Name of Project
                             </th>
 
-                            <th>
-                                Year of Completion
+                            <th id="yearSortTh" aria-sort="none">
+                                <button type="button" id="yearSortBtn" title="Sort by year" style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer">
+                                    Year of Completion <span id="yearSortIcon" aria-hidden="true">↕</span>
+                                </button>
                             </th>
 				<th>
                                 Department Involved
@@ -3570,286 +3123,7 @@ SRIC activities are intended to strengthen the University's contribution towards
 
                     </thead>
 
-                    <tbody id="projectBody">
-            <tr>
-                <td><span class="sno">1</span></td>
-                <td class="proj-name">A Study on the Recent Floods in the Territories of Chhattisgarh Upstream of Hirakud Dam.</td>
-                <td><span class="fy-pill">2020</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Water Resources Department Raipur</td>
-                <td class="amount"><span class="fee-chip">₹9.44 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">2</span></td>
-                <td class="proj-name">Assessment of Proposed Ahiran to Gajrinalah Link Project (project cost ~750Cr.) for drinking water supply to Bilaspur Smart City, Chhattisgarh.</td>
-                <td><span class="fy-pill">2020</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Water Resources Department Bilaspur, Chhattisgarh Govt.</td>
-                <td class="amount"><span class="fee-chip">₹14.16 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">3</span></td>
-                <td class="proj-name">Design Calculation and Network Planning of Under Ground Pipe Line Irrigation System with Aerial Mapping using UAV in Masturi block, Chhattisgarh.</td>
-                <td><span class="fy-pill">2020</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">M B Construction, Ahmedabad</td>
-                <td class="amount"><span class="fee-chip">₹19.47 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">4</span></td>
-                <td class="proj-name">A Study on the Recent Floods in the Territories of Chhattisgarh Upstream of Hirakud Dam.</td>
-                <td><span class="fy-pill">2020</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Water Resources Department Raipur</td>
-                <td class="amount"><span class="fee-chip">₹9.44 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">5</span></td>
-                <td class="proj-name">Preparation of Detailed Project Report (Designs, Estimates &amp; Drawings) of Group Water Supply Scheme Using Aerial Survey in Saloni Block of Dhamtari district.</td>
-                <td><span class="fy-pill">2021</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Dhamtari, JJM, PHED, Chhattisgarh Govt.</td>
-                <td class="amount"><span class="fee-chip">₹5.17 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">6</span></td>
-                <td class="proj-name">Preparation of Detailed Project Report (Designs, Estimates &amp; Drawings) of Group Water Supply Scheme Using Aerial Survey in Deopur Block of Dhamtari district.</td>
-                <td><span class="fy-pill">2021</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Dhamtari, JJM, PHED, Chhattisgarh Govt.</td>
-                <td class="amount"><span class="fee-chip">₹3.66 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">7</span></td>
-                <td class="proj-name">3D UAV Mapping and Designing-Estimation of Watershed Restoration Plan in Patan Block, Durg.</td>
-                <td><span class="fy-pill">2021</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">MGNREGA, Zila Panchayat, Durg</td>
-                <td class="amount"><span class="fee-chip">₹11.86 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">8</span></td>
-                <td class="proj-name">Preparation of Detailed Project Report (Designs, Estimates &amp; Drawings) of Group Water Supply Scheme Using Aerial Survey in Jungera Block of Balod district.</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Balod, JJM, PHED, Chhattisgarh Govt.</td>
-                <td class="amount"><span class="fee-chip">₹39.60 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">9</span></td>
-                <td class="proj-name">Preparation of Detailed Project Report (Designs, Estimates &amp; Drawings) of Group Water Supply Scheme Using Aerial Survey in Hirapur Block of Balod district.</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Balod, JJM, PHED, Chhattisgarh Govt.</td>
-                <td class="amount"><span class="fee-chip">₹50.84 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">10</span></td>
-                <td class="proj-name">Preparation of Detailed Project Report (Designs, Estimates &amp; Drawings) of Group Water Supply Scheme Using Aerial Survey in Lohara Block of Balod district.</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Balod, JJM, PHED, Chhattisgarh Govt.</td>
-                <td class="amount"><span class="fee-chip">₹41.15 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">11</span></td>
-                <td class="proj-name">Assessment of Critical Ground water Potential zones of Kharun River Basin using integrated approach of geospatial techniques</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">TEQIP-III, CSVTU Bhilai (CSVTU/CRP/TEQIP-III/48)</td>
-                <td class="amount"><span class="fee-chip">₹2.30 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">12</span></td>
-                <td class="proj-name">Testing of the Akashganga Rainwater Harvesting Filters</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Poorab Times (Chitlangia), Raipur Chhattisgarh</td>
-                <td class="amount"><span class="fee-chip">₹0.24 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">13</span></td>
-                <td class="proj-name">Preparation of Detailed Project Report of Green Field Project (Jhiriya West O/C) including UAV Survey and Mapping in Madhya Pradesh.</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">SECL, Hasdeo Area</td>
-                <td class="amount"><span class="fee-chip">₹11.18 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">14</span></td>
-                <td class="proj-name">Preparation of Detailed Master Plan of Pt. Ravi Shankar University Raipur using Aerial mapping.</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Pt. Ravi Shankar University, Raipur, Chhattisgarh</td>
-                <td class="amount"><span class="fee-chip">₹3.54 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">15</span></td>
-                <td class="proj-name">Study the slope stability analysis with advanced surveying of Lotlota Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹12.55 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">16</span></td>
-                <td class="proj-name">Study the slope stability analysis with advanced surveying of Podimar Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹21.92 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">17</span></td>
-                <td class="proj-name">Study the slope stability analysis with advanced surveying of Daganiyakhar Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹14.60 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">18</span></td>
-                <td class="proj-name">Improving Urban Flood Hazard Vulnerability Assessment with GDR using MCDM Approach</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">TEQIP-III, CSVTU Bhilai (CSVTU/CRP/TEQIP-III/103)</td>
-                <td class="amount"><span class="fee-chip">₹2.50 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">19</span></td>
-                <td class="proj-name">Integrated Hydrological study on the impact of coal mining on the base flows in the downstream of the Jhiria West OCP (1.50 MTY) as per ToR accorded by MoEF&amp;CC</td>
-                <td><span class="fy-pill">2022</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">SECL, Hasdeo Area</td>
-                <td class="amount"><span class="fee-chip">₹17.62 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">20</span></td>
-                <td class="proj-name">Environmental Audit, Vandana Global Ltd. Raipur</td>
-                <td><span class="fy-pill">2023</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Vandna Global Pvt. Ltd., Siltara Raipur</td>
-                <td class="amount"><span class="fee-chip">₹3.93 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">21</span></td>
-                <td class="proj-name">Annual certification and slope stability analysis of Dindolbhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&amp;CC, GoI.</td>
-                <td><span class="fy-pill">2023</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹19.18 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">22</span></td>
-                <td class="proj-name">Annual certification and slope stability analysis of Jhabu Ash Pond and Dyke in pursuance of the latest notification of MoEF&amp;CC, GoI.</td>
-                <td><span class="fy-pill">2023</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹19.15 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">23</span></td>
-                <td class="proj-name">Annual certification and slope stability analysis of Gorhi/Pandripani Ash Pond and Dyke in pursuance of the latest notification of MoEF&amp;CC, GoI.</td>
-                <td><span class="fy-pill">2023</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹19.59 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">24</span></td>
-                <td class="proj-name">Annual certification and slope stability analysis of ABVTPS, Marwa-Tendubhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&amp;CC, GoI.</td>
-                <td><span class="fy-pill">2023</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹24.85 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">25</span></td>
-                <td class="proj-name">Proof of concept of UAV survey for Dholera City, Gujrat</td>
-                <td><span class="fy-pill">2024</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Raghunath Construction</td>
-                <td class="amount"><span class="fee-chip">₹1.00 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">26</span></td>
-                <td class="proj-name">Advance survey and mapping with supersession to all the instructions issued by NCSM and GoCG for Astro Science Centre in 1 hectare Campus</td>
-                <td><span class="fy-pill">2025</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CRSC Raipur</td>
-                <td class="amount"><span class="fee-chip">₹3.00 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">27</span></td>
-                <td class="proj-name">Inspection of Lotlota ash dyke for Strengthening/buttressing at HTPS,CSPGCL, Korba West</td>
-                <td><span class="fy-pill">2025</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹0.40 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">28</span></td>
-                <td class="proj-name">GIS study and preparation of report and catchment area treatment plan for Rowghat Iron Ore Mine of Bhilai Steel Plant.</td>
-                <td><span class="fy-pill">2025</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Rowghat, BSP</td>
-                <td class="amount"><span class="fee-chip">₹10.52 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">29</span></td>
-                <td class="proj-name">Boundary Demarcation and 3d Geospatial mapping of Solid Waste Dump Site in Bhilai Township</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">TSD-PHD BSP</td>
-                <td class="amount"><span class="fee-chip">₹1.42 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">30</span></td>
-                <td class="proj-name">UAV Mapping of Solapur, Maharashtra</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">Raghunath Construction</td>
-                <td class="amount"><span class="fee-chip">₹3.07 Lakh</span></td>
-            </tr>
-        
-            <tr>
-                <td><span class="sno">46</span></td>
-                <td class="proj-name">Advanced Surveying &amp; Slope Stability Analysis of Lotlota Ash Dyke, Hasdeo Thermal Power Station, CSPGCL, Korba, Chhattisgarh, India</td>
-                <td><span class="fy-pill">2026</span></td>
-                <td class="proj-dept">EWRE</td>
-                <td class="proj-agency">CSPGCL Korba</td>
-                <td class="amount"><span class="fee-chip">₹10.50 Lakh</span></td>
-            </tr>
-        </tbody>
+                    <tbody id="projectBody"></tbody>
 
                     <tfoot>
                         <tr>
@@ -4223,434 +3497,180 @@ Chhattisgarh, India PIN-491107.
 
 <script>
 
-const rawProjects = [
-[
-1,
-"A Study on the Recent Floods in the Territories of Chhattisgarh Upstream of Hirakud Dam.",
-"2020",
-"EWRE",
-"Water Resources Department Raipur",
-944000
-],
+/* === SRIC CSV Data Manager === */
+const CSV_URL = "https://raw.githubusercontent.com/ewre2005/index.html/main/projects.csv";
+const CSV_SOURCE_LABEL = "GitHub projects.csv";
 
-[
-2,
-"Assessment of Proposed Ahiran to Gajrinalah Link Project (project cost ~750Cr.) for drinking water supply to Bilaspur Smart City, Chhattisgarh.",
-"2020",
-"EWRE",
-"Water Resources Department Bilaspur, Chhattisgarh Govt.",
-1416000
-],
+function parseCSVRows(text) {
+    const rows = [];
+    let row = [];
+    let cell = "";
+    let quoted = false;
 
-[
-3,
-"Design Calculation and Network Planning of Under Ground Pipe Line Irrigation System with Aerial Mapping using UAV in Masturi block, Chhattisgarh.",
-"2020",
-"EWRE",
-"M B Construction, Ahmedabad",
-1947000
-],
+    for (let i = 0; i < text.length; i++) {
+        const c = text[i];
+        if (c === '"' && quoted && text[i + 1] === '"') {
+            cell += '"';
+            i++;
+        } else if (c === '"') {
+            quoted = !quoted;
+        } else if (c === "," && !quoted) {
+            row.push(cell.trim());
+            cell = "";
+        } else if ((c === "\n" || c === "\r") && !quoted) {
+            if (c === "\r" && text[i + 1] === "\n") i++;
+            row.push(cell.trim());
+            if (row.some(v => v !== "")) rows.push(row);
+            row = [];
+            cell = "";
+        } else {
+            cell += c;
+        }
+    }
+    row.push(cell.trim());
+    if (row.some(v => v !== "")) rows.push(row);
+    return rows;
+}
 
-[
-4,
-"A Study on the Recent Floods in the Territories of Chhattisgarh Upstream of Hirakud Dam.",
-"2020",
-"EWRE",
-"Water Resources Department Raipur",
-944000
-],
+function parseFeeNumber(val) {
+    const cleaned = String(val ?? "").replace(/[₹,\s]/g, "");
+    const num = Number(cleaned);
+    return Number.isFinite(num) ? num : 0;
+}
 
-[
-5,
-"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Saloni Block of Dhamtari district.",
-"2021",
-"EWRE",
-"Dhamtari, JJM, PHED, Chhattisgarh Govt.",
-517121
-],
+function normalizeProjectRows(rows) {
+    return rows
+        .filter(r => Array.isArray(r) && r.some(v => String(v ?? "").trim() !== ""))
+        .map((r, idx) => {
+            return [
+                    r[0] || idx + 1,
+                    String(r[1] || "").trim(),
+                    String(r[2] || "").trim(),
+                    String(r[3] || "—").trim() || "—",
+                    String(r[4] || "").trim(),
+                    parseFeeNumber(r[5]),
+            String(r[6] || "")
+                ];
+        });
+}
 
-[
-6,
-"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Deopur Block of Dhamtari district.",
-"2021",
-"EWRE",
-"Dhamtari, JJM, PHED, Chhattisgarh Govt.",
-366299
-],
+function setCsvStatus(msg) {
+    const el = document.getElementById("csvStatus");
+    if (el) el.textContent = msg;
+}
 
-[
-7,
-"3D UAV Mapping and Designing-Estimation of Watershed Restoration Plan in Patan Block, Durg.",
-"2021",
-"EWRE",
-"MGNREGA, Zila Panchayat, Durg",
-1185900
-],
+function recalculateAgencies() {
+    const rules = [
+        [/kalpataru/,                  "kalpataru"],
+        [/jjm/,                        "jjm phed chhattisgarh"],
+        [/teqip/,                      "teqip-iii csvtu"],
+        [/\bbsp\b|bhilai steel/,       "bhilai steel plant"],
+        [/chhattisgarh housing/,       "chhattisgarh housing board"],
+        [/water resources department/, "water resources department"],
+        [/raghunath/,                  "raghunath construction"],
+        [/cspgcl/,                     "cspgcl"],
+        [/secl/,                       "secl"],
+        [/gt design studio/,           "gt design studio"],
+        [/ravi shankar university/,    "pt. ravi shankar university"]
+    ];
+    function agencyKey(name) {
+        const n = String(name || "").toLowerCase();
+        for (let i = 0; i < rules.length; i++) {
+            if (rules[i][0].test(n)) return rules[i][1];
+        }
+        return n.replace(/[^a-z0-9]+/g, " ").trim();
+    }
+    const seen = new Set();
+    projects.forEach(p => {
+        const key = agencyKey(p[4]);
+        if (key) seen.add(key);
+    });
+    const el = document.getElementById("totalAgencies");
+    if (el) el.textContent = seen.size;
+}
 
-[
-8,
-"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Jungera Block of Balod district.",
-"2022",
-"EWRE",
-"Balod, JJM, PHED, Chhattisgarh Govt.",
-3960472
-],
+function applyProjectsDataset(rows, sourceLabel) {
+    projects.length = 0;
+    normalizeProjectRows(rows).forEach(item => projects.push(item));
 
-[
-9,
-"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Hirapur Block of Balod district.",
-"2022",
-"EWRE",
-"Balod, JJM, PHED, Chhattisgarh Govt.",
-5084068
-],
+    years.length = 0;
+    Array.from(new Set(projects.map(p => p[2]).filter(Boolean)))
+        .sort()
+        .forEach(y => years.push(y));
 
-[
-10,
-"Preparation of Detailed Project Report (Designs, Estimates & Drawings) of Group Water Supply Scheme Using Aerial Survey in Lohara Block of Balod district.",
-"2022",
-"EWRE",
-"Balod, JJM, PHED, Chhattisgarh Govt.",
-4114816
-],
-
-[
-11,
-"Assessment of Critical Ground water Potential zones of Kharun River Basin using integrated approach of geospatial techniques",
-"2022",
-"EWRE",
-"TEQIP-III, CSVTU Bhilai (CSVTU/CRP/TEQIP-III/48)",
-230000
-],
-
-[
-12,
-"Testing of the Akashganga Rainwater Harvesting Filters",
-"2022",
-"EWRE",
-"Poorab Times (Chitlangia), Raipur Chhattisgarh",
-23600
-],
-
-[
-13,
-"Preparation of Detailed Project Report of Green Field Project (Jhiriya West O/C) including UAV Survey and Mapping in Madhya Pradesh.",
-"2022",
-"EWRE",
-"SECL, Hasdeo Area",
-1118275
-],
-
-[
-14,
-"Preparation of Detailed Master Plan of Pt. Ravi Shankar University Raipur using Aerial mapping.",
-"2022",
-"EWRE",
-"Pt. Ravi Shankar University, Raipur, Chhattisgarh",
-354000
-],
-
-[
-15,
-"Study the slope stability analysis with advanced surveying of Lotlota Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
-"2022",
-"EWRE",
-"CSPGCL Korba",
-1255048
-],
-
-[
-16,
-"Study the slope stability analysis with advanced surveying of Podimar Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
-"2022",
-"EWRE",
-"CSPGCL Korba",
-2192324
-],
-
-[
-17,
-"Study the slope stability analysis with advanced surveying of Daganiyakhar Ash Dyke at Hasdeo Thermal Power Station, CSPGCL, Korba, C.G., India",
-"2022",
-"EWRE",
-"CSPGCL Korba",
-1459897
-],
-
-[
-18,
-"Improving Urban Flood Hazard Vulnerability Assessment with GDR using MCDM Approach",
-"2022",
-"EWRE",
-"TEQIP-III, CSVTU Bhilai (CSVTU/CRP/TEQIP-III/103)",
-250000
-],
-
-[
-19,
-"Integrated Hydrological study on the impact of coal mining on the base flows in the downstream of the Jhiria West OCP (1.50 MTY) as per ToR accorded by MoEF&CC",
-"2022",
-"EWRE",
-"SECL, Hasdeo Area",
-1761740
-],
-
-[
-20,
-"Environmental Audit, Vandana Global Ltd. Raipur",
-"2023",
-"EWRE",
-"Vandna Global Pvt. Ltd., Siltara Raipur",
-393352
-],
-
-[
-21,
-"Annual certification and slope stability analysis of Dindolbhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
-"2023",
-"EWRE",
-"CSPGCL Korba",
-1918090
-],
-
-[
-22,
-"Annual certification and slope stability analysis of Jhabu Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
-"2023",
-"EWRE",
-"CSPGCL Korba",
-1915174
-],
-
-[
-23,
-"Annual certification and slope stability analysis of Gorhi/Pandripani Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
-"2023",
-"EWRE",
-"CSPGCL Korba",
-1958516
-],
-
-[
-24,
-"Annual certification and slope stability analysis of ABVTPS, Marwa-Tendubhata Ash Pond and Dyke in pursuance of the latest notification of MoEF&CC, GoI.",
-"2023",
-"EWRE",
-"CSPGCL Korba",
-2485274
-],
-
-[
-25,
-"Proof of concept of UAV survey for Dholera City, Gujrat",
-"2024",
-"EWRE",
-"Raghunath Construction",
-100000
-],
-
-[
-26,
-"Advance survey and mapping with supersession to all the instructions issued by NCSM and GoCG for Astro Science Centre in 1 hectare Campus",
-"2025",
-"EWRE",
-"CRSC Raipur",
-300459
-],
-
-[
-27,
-"Inspection of Lotlota ash dyke for Strengthening/buttressing at HTPS,CSPGCL, Korba West",
-"2025",
-"EWRE",
-"CSPGCL Korba",
-40000
-],
-
-[
-28,
-"GIS study and preparation of report and catchment area treatment plan for Rowghat Iron Ore Mine of Bhilai Steel Plant.",
-"2025",
-"EWRE",
-"Rowghat, BSP",
-1052112
-],
-
-[
-29,
-"Boundary Demarcation and 3d Geospatial mapping of Solid Waste Dump Site in Bhilai Township",
-"2026",
-"EWRE",
-"TSD-PHD BSP",
-141600
-],
-
-[
-30,
-"UAV Mapping of Solapur, Maharashtra",
-"2026",
-"EWRE",
-"Raghunath Construction",
-306800
-],
-
-[
-31,
-"Proof Checking of Structural design & Drawing for construction of Modern Registry Office for Sub-Registrar at Chhuikhadan Dist. K.C.G.",
-"2026",
-"STRE",
-"KALPATARU, Architects, Engineers & Contractors, Rajnandgaon (C.G.)",
-15046
-],
-
-[
-32,
-"Proof Checking of Structural Design & Drawing of DIC Balod and DIC Mahasamund Building",
-"2026",
-"STRE",
-"M/s GT Design Studio, Raipur",
-48364
-],
-
-[
-33,
-"Proof Checking of Structural Design and Drawings of MIG House (1 No.), LIG Houses (29 Nos.), EWS House (1 No.), Shops (8 Nos.) & Gate (1 No.)",
-"2026",
-"STRE",
-"KALPATARU, Architects, Engineers & Contractors, Rajnandgaon (C.G.)",
-107086
-],
-
-[
-34,
-"Proof Checking of Structural Design & Drawings for New Community Health Centre Building, Bhanupratappur, District-Kanker",
-"2026",
-"STRE",
-"Executive Engineer, Chhattisgarh Housing Board, Division- Kondagaon (C.G.)",
-86730
-],
-
-[
-35,
-"Proof Checking of Structural design & Drawing for construction of Modern Registry Office for Sub-Registrar at kanker (C.G.)",
-"2026",
-"STRE",
-"S. D. Construction Bhilai (C.G.)",
-14750
-],
-
-[
-36,
-"Proof Checking of Architectural & Structural Drawing of Warehouse 1800 MT, 2500 MT and 3600 MT",
-"2026",
-"STRE",
-"Executive Engineer, CG State Warehousing Corporation, District-Raipur (C. G.)",
-365115
-],
-
-[
-37,
-"Proof Checking of Structural Design and Drawings of DIC Kondagaon and CFC Rajnandgaon Building.",
-"2026",
-"STRE",
-"M/s GT Design Studio, Raipur",
-82710
-],
-
-[
-38,
-"Proof Checking of Structural Design & Drawing for Cooling Tower Foundation at S. V. Airport, Raipur",
-"2026",
-"STRE",
-"Snowmex Engineers Ltd., Parliament Street, New Delhi",
-23600
-],
-
-[
-39,
-"Proof Checking of Architectural & Structural Drawing of Warehouse 1800 MT, 2500 MT and 3600 MT (SBC 180-200 kN/m2)",
-"2026",
-"STRE",
-"Executive Engineer, CG State Warehousing Corporation, District-Raipur (C. G.)",
-365115
-],
-
-[
-40,
-"Proof Checking of the Structural Design & Drawings for the proposed Samudayik Bhawan, Nagar Panchayat, Gunderdehi",
-"2026",
-"STRE",
-"Nagar Panchayat, Gunderdehi",
-88500
-],
-
-[
-41,
-"Proof Checking of Structural Design & Drawings for the Proposed Construction of the Modern Registry Building at Pandariya, District K.C.G.",
-"2026",
-"STRE",
-"M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)",
-15046
-],
-
-[
-42,
-"Structural Drawing of Proposed Construction of Shop and EWS building at Khamriya-Khurd, Dist. K.C.G.",
-"2026",
-"STRE",
-"M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)",
-23600
-],
-
-[
-43,
-"Proof Checking of Structural Design & Drawings for the Proposed Construction of the Modern Registry Building at Dongargarh, District- Rajnandgaon",
-"2026",
-"STRE",
-"M/s. Kalpataru, C/o. Kalapuram, Gaushalapar, Rajnandgaon (C.G.)",
-15046
-],
-
-[
-44,
-"Proof Checking of the Structural Design & Drawings for the Multilevel Parking Building at Indira Market, Durg (C.G.)",
-"2026",
-"STRE",
-"Executive Engineer, Nagar Palik Nigam, Durg",
-368750
-],
-
-[
-45,
-"Proof Checking of Civil/Structural Drawing of proposed construction of Commercial Cum residential Complex at Talpuri Block-B, Bhilai, Dist-Durg (C.G.)",
-"2026",
-"STRE",
-"Executive Engineer, Chhattisgarh Housing and Infrastructure Development Board, Division Durg (C.G.)",
-249346
-],
-
-[
-46,
-"Advanced Surveying & Slope Stability Analysis of Lotlota Ash Dyke, Hasdeo Thermal Power Station, CSPGCL, Korba, Chhattisgarh, India",
-"2026",
-"EWRE",
-"CSPGCL Korba",
-1050024
-],
-
-];
-
-const projects = rawProjects.map(function(r){
-
-    if(r.length >= 6){
-        return [r[0], r[1], r[2], r[3], r[4], Number(r[5]) || 0];
+    const yearsEl = document.getElementById("totalYears");
+    const rangeEl = document.getElementById("yearRange");
+    if (yearsEl) yearsEl.textContent = years.length;
+    if (rangeEl) {
+        rangeEl.textContent = years.length
+            ? `${years[0]} to ${years[years.length - 1]}`
+            : "—";
     }
 
-    return [r[0], r[1], r[2], "—", r[3], Number(r[4]) || 0];
+    populateYears();
+    recalculateAgencies();
+    if (typeof updateExpertSummary === "function") updateExpertSummary();
+    if (typeof renderSummary === "function") renderSummary();
+    if (typeof renderProjects === "function") renderProjects();
+    if (typeof drawChart === "function") drawChart();
 
+    setCsvStatus(`Loaded ${projects.length} projects from ${sourceLabel} (${new Date().toLocaleTimeString("en-IN")}).`);
+}
+
+async function loadProjectsFromCSV(forceRefresh = false) {
+    const btn = document.getElementById("csvRefreshBtn");
+    if (btn) btn.disabled = true;
+    setCsvStatus(forceRefresh ? "Refreshing from GitHub CSV..." : "Checking GitHub CSV...");
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 10000);
+
+    try {
+        const url = forceRefresh ? `${CSV_URL}?t=${Date.now()}` : CSV_URL;
+        const res = await fetch(url, {
+            signal: controller.signal,
+            cache: forceRefresh ? "reload" : "default"
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+        const buf = await res.arrayBuffer();
+        let text;
+        try {
+            text = new TextDecoder("utf-8", { fatal: true }).decode(buf);
+        } catch (e) {
+            text = new TextDecoder("windows-1252").decode(buf); // Excel-saved CSV
+        }
+        if (/^\s*<(?:!doctype|html)/i.test(text)) {
+            throw new Error("Received HTML instead of CSV");
+        }
+
+        const parsed = parseCSVRows(text);
+        if (parsed.length < 2) throw new Error("CSV has no data rows");
+
+        const header = parsed[0].map(h => h.toLowerCase());
+        const hasHeader = header.some(h => h.includes("project") || h.includes("year") || h.includes("fee"));
+        // projects.csv columns 2, 6, 10, 11, 12: name, year, department, agency, net fee
+        const dataRows = (hasHeader ? parsed.slice(1) : parsed)
+            .filter(r => r[1])
+            .map((r, i) => [i + 1, r[1], r[5], r[9], r[10], r[11], financialYear(r[4])]);
+
+        applyProjectsDataset(dataRows, CSV_SOURCE_LABEL);
+    } catch (err) {
+        setCsvStatus(`Failed to load CSV: ${err.message || "Unknown error"}`);
+        document.getElementById("projectCount").textContent = "Project list could not be loaded. Please refresh the page.";
+    } finally {
+        clearTimeout(timer);
+        if (btn) btn.disabled = false;
+    }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    loadProjectsFromCSV(false);
 });
+/* === End SRIC CSV Data Manager === */
 
-const years = Array.from(new Set(projects.map(function(p){ return p[2]; }))).sort();
+const projects = [];  // filled from projects.csv
+const years = [];
 
 function money(value){
 
@@ -4669,10 +3689,6 @@ function money(value){
 
 }
 
-document.getElementById("totalYears").textContent = years.length;
-
-document.getElementById("yearRange").textContent =
-    years[0] + " to " + years[years.length - 1];
 
 function yearTotals(){
 
@@ -4760,6 +3776,8 @@ function populateYears(){
 
     const select =
         document.getElementById("yearFilter");
+    if(!select) return;
+    select.innerHTML = '<option value="">All Years</option>';
 
     years.forEach(function(year){
 
@@ -4779,6 +3797,32 @@ function lakh2(value){
     return "₹" + ((value || 0) / 100000).toFixed(2) + " Lakh";
 }
 
+let yearSort = 0;   // 0 = CSV order, 1 = oldest first, -1 = newest first
+
+document.getElementById("yearSortBtn").addEventListener("click", function(){
+    yearSort = yearSort === 1 ? -1 : 1;
+    document.getElementById("yearSortIcon").textContent = yearSort === 1 ? "▲" : "▼";
+    document.getElementById("yearSortTh").setAttribute("aria-sort", yearSort === 1 ? "ascending" : "descending");
+    renderProjects();
+});
+
+// April-March financial year of a completion date (dd-mm-yyyy or Excel day number)
+function financialYear(value){
+    const text = String(value || "").trim();
+    const m = text.match(/^\d{1,2}[-\/.](\d{1,2})[-\/.](\d{4})$/);
+    let month, year;
+    if(m){
+        month = +m[1]; year = +m[2];
+    } else if(/^\d{5}$/.test(text)){
+        const d = new Date(Date.UTC(1899, 11, 30) + text * 86400000);
+        month = d.getUTCMonth() + 1; year = d.getUTCFullYear();
+    } else {
+        return "";
+    }
+    const start = month >= 4 ? year : year - 1;
+    return start + "-" + String(start + 1).slice(2);
+}
+
 function renderProjects(){
 
     const search =
@@ -4787,6 +3831,10 @@ function renderProjects(){
         .value
         .toLowerCase()
         .trim();
+
+    // "2025-26", "2025-2026" or "FY 2025-26"
+    const fy = search.match(/^(?:fy\s*)?(\d{4})\s*[-–\/]\s*(?:\d{2})?(\d{2})$/);
+    const wantedFY = fy ? fy[1] + "-" + fy[2] : "";
 
     const year =
         document
@@ -4803,8 +3851,8 @@ function renderProjects(){
                 .toLowerCase();
 
             const matchSearch =
-                !search ||
-                searchable.includes(search);
+                wantedFY ? project[6] === wantedFY :
+                (!search || searchable.includes(search));
 
             const matchYear =
                 !year ||
@@ -4813,6 +3861,13 @@ function renderProjects(){
             return matchSearch && matchYear;
 
         });
+
+    if(yearSort){
+        filtered.sort(function(a,b){ return yearSort * String(a[2]).localeCompare(String(b[2])); });
+        filtered.forEach(function(project,i){
+            filtered[i] = [i + 1].concat(project.slice(1));
+        });
+    }
 
     window.currentFiltered = filtered;
 
@@ -5179,285 +4234,50 @@ window.addEventListener(
     }
 );
 
-const experts = [
+const experts = [];  // filled from experts.csv
 
-{ id: 1, name: "Dr.-Ing. Manish Kumar Sinha", initials: "MKS", photo: "https://media.licdn.com/dms/image/v2/D4D03AQFzdarWsw36ew/profile-displayphoto-crop_800_800/B4DaElZICiIYAI-/0/1791628709922?e=1798070400&v=beta&t=Aa_ooh_OH0KJWUonRa55KAytYTd8M6jK5nyR7hM3mc0", designation: "Assistant Professor", department: "Environmental & Water Resources Engineering", university: "University Teaching Department, CSVTU Bhilai", email: "mksinha@csvtu.ac.in", phone: "+91 9584216188", expertise: [ "Urban Hydrology", "Water Management", "Hydrological Modelling", "Surface & Groundwater Hydrology", "Extreme Weather", "Remote Sensing & GIS" ], qualifications: [ "Ph.D., Faculty of Georesources and Materials Engineering, RWTH Aachen University, Germany", "M.Tech. (Gold Medal), Water Resources Development & Irrigation Engineering, NIT Raipur", "B.E. Civil Engineering, Bhilai Institute of Technology, Durg" ], experience: ["HoD In-Charge, EWRE, UTD, CSVTU Bhilai",  "Assistant Professor, CSVTU Bhilai", "Research Assistant, RWTH Aachen University, Germany", "Visiting Research Fellow, CSIR-NEERI, Nagpur" ], projects: { sponsoredResearch: 2, industryResearch: 5, consultancy: 16 }, publications: { journals: 47, conferences: 0, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar:"https://scholar.google.de/citations?user=JAOXuYoAAAAJ&hl", scopus:"https://www.scopus.com/authid/detail.uri?authorId=59411044200" } },
-{
-  id: 2,
-  name: "Ms. Sandhya Ganwer",
-  initials: "SG",
-photo:"https://csvtu.ac.in/images/utd/civil/sandhya.jpg",
+/* === SRIC Experts CSV === */
+const EXPERTS_CSV_URL = "https://raw.githubusercontent.com/ewre2005/index.html/main/experts.csv";
 
- designation: "Assistant Professor",
-  department: "Environmental & Water Resources Engineering",
-  university: "University Teaching Department, CSVTU Bhilai",
-  email: "sganwer@csvtu.ac.in",
-  phone: "+91 7089073408",
+function expertsFromCSV(text) {
+    const [head, ...rows] = parseCSVRows(text);
+    return rows.map(r => {
+        const o = Object.fromEntries(head.map((h, i) => [h, r[i] || ""]));
+        const list = k => (o[k] || "").split("|").map(v => v.trim()).filter(Boolean);
+        const counts = keys => Object.fromEntries(keys.map(k => [k, Number(o[k]) || 0]));
+        return {
+            id: Number(o.id), name: o.name, initials: o.initials, photo: o.photo,
+            designation: o.designation, department: o.department, university: o.university,
+            email: o.email, phone: o.phone,
+            expertise: list("expertise"), qualifications: list("qualifications"), experience: list("experience"),
+            projects: counts(["sponsoredResearch","industryResearch","consultancy"]),
+            publications: counts(["journals","conferences","bookChapters","blogs"]),
+            profileLinks: Object.fromEntries(["googleScholar","scopus"].map(k => [k, o[k]]))
+        };
+    }).filter(e => e.id && e.name);
+}
 
-  expertise: [
-    "Hydroinformatics",
-    "Groundwater & Surface Water",
-    "Remote Sensing & GIS"
-  ],
-
-  qualifications: [
-    "Ph.D. (Pursuing), National Institute of Technology (NIT), Raipur",
-    "M.Tech. in Environmental & Water Resources Engineering, UTD, CSVTU Bhilai",
-    "B.E. in Civil Engineering, Government Engineering College, Jagdalpur, CSVTU"
-  ],
-
-  experience: [
-    "Assistant Professor, University Teaching Department, CSVTU Bhilai"
-  ],
-projects:{sponsoredResearch:0,industryResearch:1,consultancy:1},
-
-  publications: {
-    journals: 1,
-    conferences: 0,
-    bookChapters: 0,
-    blogs: 0
-  },
-profileLinks:{googleScholar:"https://scholar.google.com/citations?hl=en&user=6Fs2JiwAAAAJ"}
-},
-
-{
-id:8,
-name:"Mr. Shubham",
-initials:"S",
-photo:"https://lh3.googleusercontent.com/d/15cXqrurYbUQEn9J3GBcKLsZQu4Wdl8Hd=s220?authuser=2",
-designation:"Assistant Professor",
-department:"Environmental & Water Resources Engineering",
-university:"University Teaching Department, CSVTU Bhilai",
-email:"shubhamchandrakar386@gmail.com",
-phone:"91 7987219972",
-expertise:["Water Resources","Climate Change","Extreme Weather","Remote Sensing & GIS"],
-qualifications:[
-"Ph.D.(Pursuing), Civil Engineering Department, University Teaching Department, CSVTU Bhilai",
-"M.Tech., Environmental and Water Resources Engineering, University Teaching Department, CSVTU Bhilai",
-"B.E. Civil Engineering, Chhattisgarh Institute of Technology, Rajnandgaon"
-],
-experience:[
-"Assistant Professor, CSVTU Bhilai",
-"Project Associate, CSVTU Bhilai"
-],
-projects:{sponsoredResearch:2,industryResearch:4,consultancy:16},
-publications:{journals:0,conferences:2,bookChapters:2,blogs:0},
-profileLinks:{googleScholar:"https://scholar.google.com/citations?user=J8YQT3cAAAAJ&hl=en"}
-},
-{
-id:99,
-name:"Mr. Amit Prakash Multaniya",
-initials:"APM",
- photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=ewo96doAAAAJ&citpid=1",
-designation:"Scientific Officer",
-department:"Environmental & Water Resources Engineering",
-university:"University Teaching Department, CSVTU Bhilai",
-email:"scientificofficer@csvtu.ac.in",
-phone:"917777879919",
-expertise:["Hydrogeology","Engineering Geology","Engineering Geology","Geophysics","Geospatial Technology","Geomatics/UAV/DGPS","Marine and Atmospheric Sciences"],
-qualifications:[
-"DGCA Certification Course for Remote Pilot (Category-Rotorcraft VLOS, Class-Small), Chhattisgarh Swami Vivekanand Technical University (CSVTU), Bhilai, C.G.",
-"Post Graduate Diploma in RS & GIS Application for Natural Resources Management, IIRS, ISRO",
-"Master of Science in Geology, Department of Geology, Ranchi University",
-"Bachelor of Science in Geology, St. Xavier College, Ranchi University"
-],
-experience:[
-"Scientific Officer, CSVTU Bhilai",
-"Project Scientist, Chhattisgarh Council of Science and Technology, Chhattisgarh",
-"Geophysicist (Operations and processing), Tojo Vikas International Pvt. Ltd., Delhi",
-"Senior Executive (Operations and processing), Paras Equipment’s and Engineering Pvt. Ltd., Delhi"
-],
-projects:{sponsoredResearch:6,industryResearch:10,consultancy:94},
-publications:{journals:7,conferences:4,bookChapters:2,blogs:0},
-profileLinks:{googleScholar:"https://scholar.google.com/citations?user=ewo96doAAAAJ&hl=en&authuser=2"}
-},
-{ id: 3, name: "Dr. R G Brajesh", initials: "RGB", photo: "https://csvtu.ac.in/images/utd/biomedical/brajesh.jpeg", designation: "Assistant Professor", department: "Biotechnology", university: "University Teaching Department, CSVTU Bhilai", email: "brajeshrg@csvtu.ac.in", phone: "7880273521", expertise: [ "Computational Biology", "Evolutionary Biology", "Bioinformatics", "System Biology" ], qualifications: [ "Post doctoral studies from Department of Biological Sciences, Virginia Tech, Virginia, US", "Doctoral studies from Department of Chemical Engineering, IIT Bombay", "M. Tech from Department of Biotechnology, Anna University, Chennai, TN", "B. Tech from Department of Biotechnology, NIT Raipur" ], experience: [ "Assistant Professor, UTD, CSVTU Bhilai", "Post-doctoral scholar", "SRF scholar", "DBT scholar" ], projects: { sponsoredResearch: 4, industryResearch: 0, consultancy: 0 }, publications: { journals: 14, conferences: 9, bookChapters: 0, blogs: 0 }, profileLinks: { googleScholar: "https://scholar.google.com/citations?hl=en&user=rkIRO5IAAAAJ&view_op=list_works" } },
-
-{
-  id: 04,
-  name: "Dr. Nachiket Tapas",
-  initials: "NT",
-  photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=A3cJNS8AAAAJ&citpid=3",
-  designation: "Assistant Professor",
-  department: "Computer Science and Engineering",
-  university: "University Teaching Department, CSVTU Bhilai",
-  email: "nachikettapas.cse@csvtu.ac.in",
-  phone: "6261597493",
-  expertise: [
-    "Blockchain",
-    "Internet of Things",
-    "Cybersecurity",
-    "Distributed Computing",
-    "Artificial Intelligence",
-    "Machine Learning"
-  ],
-  qualifications: [
-    "Ph.D. from Department of Computer Science and Engineering, University of Messina, Italy",
-    "M. Tech. from Department of Computer Science and Engineering, National Institute of Technology Goa",
-    "B.E. from Department of Computer Science and Engineering, Bhilai Institute of Technology Durg"
-  ],
-  experience: [
-    "Assistant Professor, University Teaching Department, Chhattisgarh Swami Vivekanand Technical University Bhilai",
-    "Project Associate - III, Department of Computer Science and Engineering, Indian Institute of Information Technology Allahabad",
-    "Assistant Professor (Part-Time), University Teaching Department, Chhattisgarh Swami Vivekanand Technical University Bhilai"
-  ],
-  projects: {
-    sponsoredResearch: 0,
-    industryResearch: 0,
-    consultancy: 5
-  },
-  publications: {
-    journals: 7,
-    conferences: 8,
-    bookChapters: 0,
-    blogs: 3
-  },
-  profileLinks: {
-    googleScholar: "https://scholar.google.com/citations?hl=en&user=A3cJNS8AAAAJ&view_op=list_works"
-  }
-},
-
-{
-  id: 5,
-  name: "Mr. Vivek Kumar Mishra",
-  initials: "VKM",
-  photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=4riIrWMAAAAJ&citpid=1",
-  designation: "Assistant Professor",
-  department: "Structural Engineering",
-  university: "University Teaching Department, CSVTU Bhilai",
-  email: "vivekkmishra@csvtu.ac.in",
-  phone: "7000249178",
-  expertise: [
-    "Earthquake Engineering",
-    "Concrete Technology",
-    "Composite Materials",
-    "Structural Engineering"
-  ],
-  qualifications: [
-    "Ph.D. in Civil Engineering (Pursuing), CSVTU Bhilai",
-    "M.Tech. in Structural Engineering, CSVTU Bhilai",
-    "B.Tech. in Civil Engineering, CSVTU Bhilai"
-  ],
-  experience: [
-    "Assistant Professor, Structural Engineering, UTD CSVTU Bhilai"
-  ],
-  projects: {
-    sponsoredResearch: 0,
-    industryResearch: 0,
-    consultancy: 10
-  },
-  publications: {
-    journals: 5,
-    conferences: 1,
-    bookChapters: 1,
-    blogs: 0
-  },
-  profileLinks: {
-    googleScholar: "https://scholar.google.com/citations?user=4riIrWMAAAAJ&hl=en&oi=ao"
-  }
-},
-{
-
-  id: 9,
-    name: "Dr. Tushar Khankhoje",
-    initials: "TK",
- photo: "https://media.licdn.com/dms/image/v2/C5603AQFNnYwx64ucZg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1651906051906?e=1787184000&v=beta&t=J5-96QPGjKaLA4JkiWCWEnVmQafGjuYnVFTLaXYF6-k",
-designation: "Assistant Professor",
-    department: "Environmental & Water Resources Engineering",
-    university: "University Teaching Department, CSVTU Bhilai",
-
-    email: "tkhankhoje39@gmail.com",
-    phone: "919691520304",
-
-    expertise: [
-        "Sediment/River Flow Modeling",
-        "Engineering Hydrology",
-        "Artificial Neural Networks",
-        "Fluid Mechanics/Hydraulics",
-        "Data-driven modeling"
-    ],
-
-    qualifications: [
-        "Doctor of Philosophy in Civil Engineering, NIT Silchar",
-        "Master of Technology in Water Resources Engineering, Department of Civil Engineering, NIT Silchar",
-        "Bachelor of Engineering in Civil Engineering, BIT Durg (CG)"
-    ],
-
-    experience: [
-        "Assistant Professor, UTD, CSVTU Bhilai"
-    ],
-
-    projects: {
-        sponsoredResearch: 0,
-        industryResearch: 0,
-        consultancy: 2
-    },
-
-    publications: {
-        journals: 4,
-        conferences: 0,
-        bookChapters: 2,
-        blogs: 0
-    },
-
-    profileLinks:     { googleScholar: "https://scholar.google.com/citations?user=B77iC8sAAAAJ&hl=en" } },
-
-{
-    id: 10,
-    name: "Mrs. Ankita Srivastava",
-    initials: "AS",
- photo: "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=kcSBVaYAAAAJ&citpid=1",
-
-designation: "Assistant Professor",
-    department: "Civil Engineering",
-    university: "University Teaching Department, CSVTU Bhilai",
-
-    email: "corrpy@gmail.com",
-    phone: "917895838777",
-
-    expertise: [
-        "Environmental Engineering",
-        "Solid Waste Management",
-        "Air Pollution and Control",
-        "Industrial Wastewater",
-        "Life Cycle Analysis",
-        "Environmental Management System",
-        "Circular Economy",
-        "Sustainable Development",
-        "Environmental Social Governance (ESG)"
-    ],
-
-    qualifications: [
-        "M.Tech Environmental Engineering, National Institute of Technology Warangal, Telangana",
-        "B.Tech Civil Engineering, Dehradun Institute of Technology, Dehradun, Uttarakhand"
-    ],
-
-    experience: [
-        "Assistant Professor, University Teaching Department, CSVTU Bhilai",
-        "Assistant Professor, Bhilai Institute of Technology, Durg, Bhilai, Chhattisgarh",
-        "Sustainability Consultant, Windhives Sustainability Solutions, Kochi, Kerala",
-        "Civil Supervisor, Maddhav Constructions, Haldwani, Uttarakhand"
-    ],
-
-    projects: {
-        sponsoredResearch: 0,
-        industryResearch: 0,
-        consultancy: 0
-    },
-
-    publications: {
-        journals: 1,
-        conferences: 2,
-        bookChapters: 0,
-        blogs: 0
-    },
-
-    profileLinks: {
-        googleScholar: "https://scholar.google.com/citations?user=kcSBVaYAAAAJ&hl=en&authuser=5"
+async function loadExpertsFromCSV() {
+    try {
+        const res = await fetch(EXPERTS_CSV_URL, { cache: "no-cache" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const buf = await res.arrayBuffer();
+        let text;
+        try { text = new TextDecoder("utf-8", { fatal: true }).decode(buf); }
+        catch (e) { text = new TextDecoder("windows-1252").decode(buf); }
+        const list = expertsFromCSV(text);
+        if (!list.length) throw new Error("no expert rows");
+        experts.splice(0, experts.length, ...list);
+        updateExpertSummary();
+        renderExperts();
+    } catch (err) {
+        console.warn("experts.csv not loaded:", err.message);
+        document.getElementById("expertGrid").innerHTML = '<div class="expert-no-results">Expert list could not be loaded. Please refresh the page.</div>';
     }
-},
+}
+document.addEventListener("DOMContentLoaded", loadExpertsFromCSV);
+/* === End SRIC Experts CSV === */
 
-];
 function expertEscapeHTML(v){
     return String(v)
         .replace(/&/g,"&amp;")
@@ -5734,47 +4554,9 @@ document.addEventListener("keydown", function(e){
     if(e.key === "Escape") closeExpertModal();
 });
 
-updateExpertSummary();
 document.getElementById("expertToggleText").textContent = "View Subject Matter Experts";
-renderExperts();
 
-(function(){
-    const rules = [
-        [/kalpataru/,                     "kalpataru"],
-        [/jjm/,                           "jjm phed chhattisgarh"],
-        [/teqip/,                         "teqip-iii csvtu"],
-        [/\bbsp\b|bhilai steel/,          "bhilai steel plant"],
-        [/chhattisgarh housing/,          "chhattisgarh housing board"],
-        [/water resources department/,    "water resources department"],
-        [/raghunath/,                     "raghunath construction"],
-        [/cspgcl/,                        "cspgcl"],
-        [/secl/,                          "secl"],
-        [/gt design studio/,              "gt design studio"],
-        [/ravi shankar university/,       "pt. ravi shankar university"]
-    ];
-    function agencyKey(name){
-        const n = String(name || "").toLowerCase();
-        for(let i = 0; i < rules.length; i++){
-            if(rules[i][0].test(n)) return rules[i][1];
-        }
-        return n.replace(/[^a-z0-9]+/g, " ").trim();
-    }
-    const seen = new Set();
-    projects.forEach(function(p){
-        const key = agencyKey(p[4]);
-        if(key) seen.add(key);
-    });
-    const el = document.getElementById("totalAgencies");
-    if(el) el.textContent = seen.size;
-})();
 
-renderSummary();
-
-populateYears();
-
-renderProjects();
-
-drawChart();
 
 </script>
 
@@ -6218,18 +5000,18 @@ function toggleGovProfile(panelId, btn){
 
     if (!scrollingDown || Date.now() < suppressUntil) return;
 
+    var projPanel = document.getElementById("projectDatabasePanel");
+    if (projPanel && projPanel.classList.contains("open") && isScrolledPast(projPanel.parentElement || projPanel)) {
+      collapseProjects(true);
+      return;
+    }
+
     var activeId = document.activeElement && document.activeElement.id;
-    if (activeId === "expertSearchBox" || activeId === "search") return;
+    if (activeId === "expertSearchBox") return;
 
     var expDir = document.getElementById("expertDirectory");
     if (expDir && expDir.classList.contains("is-open") && isScrolledPast(expDir.parentElement || expDir)) {
       collapseExperts(true);
-      return;
-    }
-
-    var projPanel = document.getElementById("projectDatabasePanel");
-    if (projPanel && projPanel.classList.contains("open") && isScrolledPast(projPanel.parentElement || projPanel)) {
-      collapseProjects(true);
       return;
     }
 
