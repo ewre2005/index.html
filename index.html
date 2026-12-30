@@ -4043,89 +4043,70 @@ function toggleGovProfile(panelId, btn){
 </script>
 <script id="sric-auto-collapse-js">
 (function () {
-  var lastY = window.scrollY || window.pageYOffset || 0;
-  var suppressUntil = 0;
-  document.addEventListener("click", function (e) {
-    if (e.target.closest("#expertToggleBtn, #projectCollapseBtn, .gov-expand-btn")) {
-      suppressUntil = Date.now() + 500;
-      lastY = window.scrollY || window.pageYOffset || 0;
-    }
-  }, true);
-  function getNavOffset() {
+  var root = document.documentElement;
+  var timer = null;
+
+  // We correct the scroll position ourselves, so stop the browser doing it too
+  root.style.overflowAnchor = "none";
+  document.body.style.overflowAnchor = "none";
+
+  // True only when the whole block is hidden above the sticky navbar
+  function isAbove(el) {
     var nav = document.querySelector(".navbar");
-    return (nav ? nav.offsetHeight : 60) + 12;
+    return el.getBoundingClientRect().bottom < (nav ? nav.offsetHeight : 60);
   }
-  function getNextSection(el) {
-    var sec = el ? el.closest("section") : null;
-    var next = sec ? sec.nextElementSibling : null;
-    while (next && next.tagName !== "SECTION") {
-      next = next.nextElementSibling;
-    }
-    return next;
+
+  // Close something above the screen without moving what the visitor sees
+  function closeQuietly(anchor, close) {
+    var before = anchor.getBoundingClientRect().top;
+    close();
+    var shift = anchor.getBoundingClientRect().top - before;
+    if (!shift) return;
+    var old = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";   // overrides html{scroll-behavior:smooth}
+    window.scrollBy(0, shift);
+    root.style.scrollBehavior = old;
   }
-  function scrollToNextSection(targetEl) {
-    var nextSec = getNextSection(targetEl);
-    if (!nextSec) return;
-    suppressUntil = Date.now() + 700;
-    var top = nextSec.getBoundingClientRect().top + (window.scrollY || window.pageYOffset || 0) - getNavOffset();
-    window.scrollTo({
-      top: Math.max(0, top),
-      behavior: "smooth"
-    });
-    setTimeout(function () {
-      lastY = window.scrollY || window.pageYOffset || 0;
-    }, 650);
-  }
-  function isScrolledPast(el) {
-    if (!el) return false;
-    var rect = el.getBoundingClientRect();
-    return rect.bottom < 80;
-  }
-  function collapseExperts(goToNext) {
+
+  function collapseFinished() {
+    // Subject Matter Experts
     var dir = document.getElementById("expertDirectory");
-    var btn = document.getElementById("expertToggleBtn");
-    var txt = document.getElementById("expertToggleText");
-    if (dir && dir.classList.contains("is-open")) {
-      dir.classList.remove("is-open");
-      if (btn) btn.setAttribute("aria-expanded", "false");
-      if (txt) txt.textContent = "View Subject Matter Experts";
-      if (goToNext) scrollToNextSection(dir);
+    if (dir && dir.classList.contains("is-open") &&
+        (!document.activeElement || document.activeElement.id !== "expertSearchBox") && isAbove(dir)) {
+      var expSec = dir.closest("section");
+      var expNext = expSec.nextElementSibling;
+      while (expNext && expNext.tagName !== "SECTION") expNext = expNext.nextElementSibling;
+      closeQuietly(expNext, function () {
+        dir.classList.remove("is-open");
+        document.getElementById("expertToggleBtn").setAttribute("aria-expanded", "false");
+        document.getElementById("expertToggleText").textContent = "View Subject Matter Experts";
+      });
     }
-  }
-  function collapseProjects(goToNext) {
+
+    // Project database
     var panel = document.getElementById("projectDatabasePanel");
-    var btn = document.getElementById("projectCollapseBtn");
-    if (panel && panel.classList.contains("open")) {
-      panel.classList.remove("open");
-      if (btn) btn.setAttribute("aria-expanded", "false");
-      if (goToNext) scrollToNextSection(panel);
-    }
-  }
-  window.addEventListener("scroll", function () {
-    var currentY = window.scrollY || window.pageYOffset || 0;
-    var scrollingDown = currentY > lastY + 4;
-    lastY = currentY;
-    if (!scrollingDown || Date.now() < suppressUntil) return;
-    var projPanel = document.getElementById("projectDatabasePanel");
-    if (projPanel && projPanel.classList.contains("open") && isScrolledPast(projPanel.parentElement || projPanel)) {
-      collapseProjects(true);
-      return;
-    }
-    var activeId = document.activeElement && document.activeElement.id;
-    if (activeId === "expertSearchBox") return;
-    var expDir = document.getElementById("expertDirectory");
-    if (expDir && expDir.classList.contains("is-open") && isScrolledPast(expDir.parentElement || expDir)) {
-      collapseExperts(true);
-      return;
-    }
-    document.querySelectorAll(".gov-profile-panel.open").forEach(function (panel) {
-      var card = panel.closest(".gov-tier-card") || panel;
-      if (isScrolledPast(card)) {
+    if (panel && panel.classList.contains("open") && isAbove(panel)) {
+      closeQuietly(document.getElementById("downloads"), function () {
         panel.classList.remove("open");
-        var btn = document.querySelector('[aria-controls="' + panel.id + '"]');
+        document.getElementById("projectCollapseBtn").setAttribute("aria-expanded", "false");
+      });
+    }
+
+    // Governance role panels
+    document.querySelectorAll(".gov-profile-panel.open").forEach(function (p) {
+      if (!isAbove(p.closest(".gov-tier-card"))) return;
+      closeQuietly(document.querySelector(".gov-roster-grid"), function () {
+        p.classList.remove("open");
+        var btn = document.querySelector('[aria-controls="' + p.id + '"]');
         if (btn) btn.setAttribute("aria-expanded", "false");
-      }
+      });
     });
+  }
+
+  // Wait until scrolling stops, so a swipe or wheel movement is never interrupted
+  window.addEventListener("scroll", function () {
+    clearTimeout(timer);
+    timer = setTimeout(collapseFinished, 200);
   }, { passive: true });
 })();
 </script>
